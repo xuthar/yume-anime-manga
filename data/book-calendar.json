@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T15:34:45.999697+01:00",
+  "updatedAt": "2026-11-29T15:30:09.065546+01:00",
   "timezone": "Europe/Rome",
   "sources": [
     {
@@ -23,7 +23,7 @@
       "name": "Seven Seas · EN",
       "url": "https://sevenseasentertainment.com/release-dates/",
       "language": "EN",
-      "checkedAt": "2026-11-28T15:34:45.999697+01:00",
+      "checkedAt": "2026-11-29T15:30:09.065546+01:00",
       "status": "ok"
     },
     {
@@ -31,7 +31,7 @@
       "name": "Yen Press · EN",
       "url": "https://yenpress.com/calendar",
       "language": "EN",
-      "checkedAt": "2026-11-28T15:34:45.999697+01:00",
+      "checkedAt": "2026-11-29T15:30:09.065546+01:00",
       "status": "ok"
     },
     {
@@ -39,7 +39,7 @@
       "name": "J-Novel Club · ebook EN",
       "url": "https://j-novel.club/calendar",
       "language": "EN",
-      "checkedAt": "2026-11-28T15:34:45.999697+01:00",
+      "checkedAt": "2026-11-29T15:30:09.065546+01:00",
       "status": "ok"
     }
   ],
@@ -8282,6 +8282,17 @@
       "kind": "novel",
       "edition": "Ebook completo · non prepubblicazione",
       "url": "https://j-novel.club/series/the-greatest-magicmaster-s-retirement-plan#volume-20",
+      "sourceId": "j-novel-club"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Record of Wortenia War: Volume 31",
+      "series": "Record of Wortenia War",
+      "publisher": "J-Novel Club",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Ebook completo · non prepubblicazione",
+      "url": "https://j-novel.club/series/record-of-wortenia-war#volume-31",
       "sourceId": "j-novel-club"
     },
     {
