@@ -1,6 +1,6 @@
 {
   "artist": "≒JOY",
-  "checkedAt": "2026-11-02",
+  "checkedAt": "2026-11-30",
   "groupImage": "https://idolrunwaycollection.jp/assets/images/lineup_nearly-equal-joy.jpg?v=20260625195856",
   "members": [
     {
@@ -168,13 +168,13 @@
       "title": "ロックスター様",
       "date": "2026-10-13",
       "kind": "single",
-      "note": "PUBBLICATO DIGITALMENTE il 13 ottobre 2026; 6° singolo CD ANNUNCIATO per il 25 novembre 2026. Cinque confezioni CD (Type A–E) sotto la stessa pubblicazione, non duplicate. La fonte ufficiale del 22 ottobre riporta ancora i titoli dei brani secondari come non definitivi: qui non sono inventati.",
+      "note": "Brano principale pubblicato digitalmente il 13 ottobre 2026; data ufficiale del 6° singolo CD e della distribuzione digitale integrale: 25 novembre 2026. Cinque confezioni CD Type A–E sotto la stessa pubblicazione. Tracklist secondaria da verificare. Fonte distribuzione integrale: https://nearly-equal-joy.jp/news/detail/4143",
       "source": "https://nearly-equal-joy.jp/news/detail/4062",
       "trackSource": "https://nearly-equal-joy.jp/news/detail/4062",
       "defaultEdition": 0,
       "editions": [
         {
-          "label": "Singolo digitale · pubblicato 13/10/2026",
+          "label": "Digitale · brano principale 13/10/2026 · distribuzione integrale 25/11/2026",
           "cover": "",
           "source": "https://nearly-equal-joy.jp/news/detail/4062",
           "sourceLabel": "Fonte della pubblicazione e della scaletta",
@@ -193,7 +193,7 @@
           ]
         },
         {
-          "label": "CD Type A–E · annunciato 25/11/2026 · tracklist parziale",
+          "label": "CD Type A–E · 25/11/2026 · tracklist parziale",
           "cover": "",
           "source": "https://nearly-equal-joy.jp/news/detail/4073",
           "sourceLabel": "Fonte della pubblicazione e della scaletta",
