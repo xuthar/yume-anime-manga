@@ -2,6 +2,15 @@
   "updatedBy": "scripts/build-magazine-pdf.py",
   "issues": [
     {
+      "number": "01",
+      "title": "La bellezza dei dettagli",
+      "date": "2026-11-30",
+      "articles": 6,
+      "pages": 16,
+      "pdf": "assets/yume-magazine-numero-01.pdf",
+      "source": "data/magazine/numero-01-2026-11.json"
+    },
+    {
       "number": "00",
       "title": "Tra pagine e mondi",
       "date": "2026-10-30",
