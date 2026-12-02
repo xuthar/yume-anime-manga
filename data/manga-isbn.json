@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T17:21:34.784870+00:00",
+  "updatedAt": "2026-12-02T00:14:58.859960+00:00",
   "note": "ISBN del volume nell’edizione commerciale a catalogo. La ristampa della copia fisica non è certificata. Corrispondenze ambigue escluse; nessun acquisto o possesso dedotto.",
   "records": [
     {
@@ -63,7 +63,7 @@
       "sourceEditionId": "3090885",
       "key": "20th century boys ultimate deluxe edition|4|panini comics",
       "isbnStatus": "Edizione ambigua",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-9544",
@@ -74,7 +74,7 @@
       "sourceEditionId": "3091261",
       "key": "20th century boys ultimate deluxe edition|5|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-9544",
@@ -163,7 +163,7 @@
       "sourceEditionId": "3095487",
       "key": "20th century boys spin off ultimate deluxe edition|unico|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-9851",
@@ -174,7 +174,7 @@
       "sourceEditionId": "3095018",
       "key": "21st century boys ultimate deluxe edition|unico|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-23315",
@@ -289,7 +289,7 @@
       "sourceEditionId": "3080658",
       "key": "anekomori|unico|magic press",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-61464",
@@ -300,7 +300,7 @@
       "sourceEditionId": "3104824",
       "key": "angeli tentatori|unico|magic press",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-11924",
@@ -311,7 +311,7 @@
       "sourceEditionId": "3089032",
       "key": "another collector box|unico|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-58739",
@@ -335,7 +335,7 @@
       "sourceEditionId": "3110919",
       "key": "appuntamento con il serial killer variant|1|dynit",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-58739",
@@ -372,7 +372,7 @@
       "sourceEditionId": "2174",
       "key": "aqua|1|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-9992",
@@ -383,7 +383,7 @@
       "sourceEditionId": "2175",
       "key": "aqua|2|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-10005",
@@ -433,7 +433,7 @@
       "sourceEditionId": "3100942",
       "key": "aria the masterpiece|5|star comics",
       "isbnStatus": "Edizione ambigua",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-10005",
@@ -457,7 +457,7 @@
       "sourceEditionId": "3102871",
       "key": "aria the masterpiece|7|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-12873",
@@ -468,7 +468,7 @@
       "sourceEditionId": "3094293",
       "key": "assassination classroom cofanetto pieno con variant|speciale|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-19730",
@@ -479,7 +479,7 @@
       "sourceEditionId": "3083080",
       "key": "astra lost in space|1|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-19730",
@@ -490,7 +490,7 @@
       "sourceEditionId": "3083409",
       "key": "astra lost in space|2|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-19730",
@@ -501,7 +501,7 @@
       "sourceEditionId": "3083556",
       "key": "astra lost in space|3|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-19730",
@@ -512,7 +512,7 @@
       "sourceEditionId": "3083898",
       "key": "astra lost in space|4|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-19730",
@@ -523,7 +523,7 @@
       "sourceEditionId": "3084168",
       "key": "astra lost in space|5|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-32738",
@@ -742,7 +742,7 @@
       "sourceEditionId": "3097630",
       "key": "ayashimon pack|unico|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-14465",
@@ -779,7 +779,7 @@
       "sourceEditionId": "3082736",
       "key": "bakemonogatari monster tale|1|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-24538",
@@ -790,7 +790,7 @@
       "sourceEditionId": "3082836",
       "key": "bakemonogatari monster tale variant cover edition|1|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-24538",
@@ -801,7 +801,7 @@
       "sourceEditionId": "3083075",
       "key": "bakemonogatari monster tale|2|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-24538",
@@ -812,7 +812,7 @@
       "sourceEditionId": "3083551",
       "key": "bakemonogatari monster tale|3|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-24538",
@@ -823,7 +823,7 @@
       "sourceEditionId": "3084316",
       "key": "bakemonogatari monster tale|4|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-24538",
@@ -834,7 +834,7 @@
       "sourceEditionId": "3085022",
       "key": "bakemonogatari monster tale|5|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-24538",
@@ -845,7 +845,7 @@
       "sourceEditionId": "3085488",
       "key": "bakemonogatari monster tale|6|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-24538",
@@ -856,7 +856,7 @@
       "sourceEditionId": "3086016",
       "key": "bakemonogatari monster tale|7|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-24538",
@@ -867,7 +867,7 @@
       "sourceEditionId": "3087080",
       "key": "bakemonogatari monster tale|8|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-24538",
@@ -878,7 +878,7 @@
       "sourceEditionId": "3087685",
       "key": "bakemonogatari monster tale|9|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-24538",
@@ -889,7 +889,7 @@
       "sourceEditionId": "3089014",
       "key": "bakemonogatari monster tale|10|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-24538",
@@ -900,7 +900,7 @@
       "sourceEditionId": "3089725",
       "key": "bakemonogatari monster tale|11|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-24538",
@@ -911,7 +911,7 @@
       "sourceEditionId": "3090433",
       "key": "bakemonogatari monster tale|12|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-24538",
@@ -922,7 +922,7 @@
       "sourceEditionId": "3091571",
       "key": "bakemonogatari monster tale|13|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-24538",
@@ -933,7 +933,7 @@
       "sourceEditionId": "3092317",
       "key": "bakemonogatari monster tale|14|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-24538",
@@ -944,7 +944,7 @@
       "sourceEditionId": "3092967",
       "key": "bakemonogatari monster tale|15|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-24538",
@@ -955,7 +955,7 @@
       "sourceEditionId": "3094144",
       "key": "bakemonogatari monster tale|16|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-24538",
@@ -966,7 +966,7 @@
       "sourceEditionId": "3094736",
       "key": "bakemonogatari monster tale|17|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-24538",
@@ -977,7 +977,7 @@
       "sourceEditionId": "3096104",
       "key": "bakemonogatari monster tale|18|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-24538",
@@ -988,7 +988,7 @@
       "sourceEditionId": "3097264",
       "key": "bakemonogatari monster tale|19|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-24538",
@@ -999,7 +999,7 @@
       "sourceEditionId": "3098421",
       "key": "bakemonogatari monster tale|20|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-24538",
@@ -1010,7 +1010,7 @@
       "sourceEditionId": "3099580",
       "key": "bakemonogatari monster tale|21|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-24538",
@@ -1021,7 +1021,7 @@
       "sourceEditionId": "3100676",
       "key": "bakemonogatari monster tale|22|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-56372",
@@ -1045,7 +1045,7 @@
       "sourceEditionId": "3097912",
       "key": "billy bat cofanetto|1|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-10297",
@@ -1056,7 +1056,7 @@
       "sourceEditionId": "3099310",
       "key": "billy bat cofanetto|2|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-10297",
@@ -1067,7 +1067,7 @@
       "sourceEditionId": "3100356",
       "key": "billy bat cofanetto|3|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-10297",
@@ -1078,7 +1078,7 @@
       "sourceEditionId": "3101589",
       "key": "billy bat cofanetto|4|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-10443",
@@ -1089,7 +1089,7 @@
       "sourceEditionId": "3087596",
       "key": "black jack osamushi collection|1|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-10443",
@@ -1100,7 +1100,7 @@
       "sourceEditionId": "3088485",
       "key": "black jack osamushi collection|2|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-10443",
@@ -1111,7 +1111,7 @@
       "sourceEditionId": "3089177",
       "key": "black jack osamushi collection|3|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-10443",
@@ -1122,7 +1122,7 @@
       "sourceEditionId": "3089462",
       "key": "black jack osamushi collection|4|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-10443",
@@ -1133,7 +1133,7 @@
       "sourceEditionId": "3090524",
       "key": "black jack osamushi collection|5|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-10443",
@@ -1144,7 +1144,7 @@
       "sourceEditionId": "3090937",
       "key": "black jack osamushi collection|6|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-10443",
@@ -1155,7 +1155,7 @@
       "sourceEditionId": "3091677",
       "key": "black jack osamushi collection|7|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-10443",
@@ -1166,7 +1166,7 @@
       "sourceEditionId": "3092417",
       "key": "black jack osamushi collection|8|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-10443",
@@ -1177,7 +1177,7 @@
       "sourceEditionId": "3092936",
       "key": "black jack osamushi collection|9|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-10443",
@@ -1188,7 +1188,7 @@
       "sourceEditionId": "3093766",
       "key": "black jack osamushi collection|10|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-10443",
@@ -1199,7 +1199,7 @@
       "sourceEditionId": "3094520",
       "key": "black jack osamushi collection|11|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-10443",
@@ -1210,7 +1210,7 @@
       "sourceEditionId": "3095367",
       "key": "black jack osamushi collection|12|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-10443",
@@ -1221,7 +1221,7 @@
       "sourceEditionId": "3096274",
       "key": "black jack osamushi collection|13|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-10443",
@@ -1232,7 +1232,7 @@
       "sourceEditionId": "3096998",
       "key": "black jack osamushi collection|14|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-10443",
@@ -1243,7 +1243,7 @@
       "sourceEditionId": "3097804",
       "key": "black jack osamushi collection|15|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-28155",
@@ -1254,7 +1254,7 @@
       "sourceEditionId": "3095074",
       "key": "blue lock variant panini|1|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-28155",
@@ -1265,7 +1265,7 @@
       "sourceEditionId": "3088380",
       "key": "blue lock|1|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-28155",
@@ -1783,7 +1783,7 @@
       "sourceEditionId": "3109672",
       "key": "blue lock noi prima della battaglia aryu baro yukimiya|unico|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-47858",
@@ -1794,7 +1794,7 @@
       "sourceEditionId": "3107446",
       "key": "blue lock noi prima della battaglia chigiri reo rin|unico|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-46726",
@@ -1805,7 +1805,7 @@
       "sourceEditionId": "3105716",
       "key": "blue lock noi prima della battaglia isagi nagi bachira|unico|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-28898",
@@ -1816,7 +1816,7 @@
       "sourceEditionId": "3103832",
       "key": "bocchi the rock celebration edition|1|ishi publishing",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-28898",
@@ -1827,7 +1827,7 @@
       "sourceEditionId": "3098985",
       "key": "bocchi the rock|1|ishi publishing",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-28898",
@@ -1838,7 +1838,7 @@
       "sourceEditionId": "3099634",
       "key": "bocchi the rock|2|ishi publishing",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-28898",
@@ -1849,7 +1849,7 @@
       "sourceEditionId": "3099717",
       "key": "bocchi the rock variant|2|ishi publishing",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-28898",
@@ -1860,7 +1860,7 @@
       "sourceEditionId": "3100939",
       "key": "bocchi the rock|3|ishi publishing",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-28898",
@@ -1871,7 +1871,7 @@
       "sourceEditionId": "3101702",
       "key": "bocchi the rock|4|ishi publishing",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-28898",
@@ -1882,7 +1882,7 @@
       "sourceEditionId": "3102586",
       "key": "bocchi the rock|5|ishi publishing",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-28898",
@@ -1893,7 +1893,7 @@
       "sourceEditionId": "3105835",
       "key": "bocchi the rock|6|ishi publishing",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-28898",
@@ -1904,7 +1904,7 @@
       "sourceEditionId": "3107566",
       "key": "bocchi the rock|7|ishi publishing",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-28898",
@@ -1915,7 +1915,7 @@
       "sourceEditionId": "3108366",
       "key": "bocchi the rock celebration edition|7|ishi publishing",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-53649",
@@ -1926,7 +1926,7 @@
       "sourceEditionId": "3103673",
       "key": "bocchi the rock extra diario alcolico di kikuri|1|ishi publishing",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-53649",
@@ -1937,7 +1937,7 @@
       "sourceEditionId": "3103830",
       "key": "bocchi the rock extra diario alcolico di kikuri variant|1|ishi publishing",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-53649",
@@ -1948,7 +1948,7 @@
       "sourceEditionId": "3103831",
       "key": "bocchi the rock extra diario alcolico di kikuri|2|ishi publishing",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-53649",
@@ -1959,7 +1959,7 @@
       "sourceEditionId": "3104055",
       "key": "bocchi the rock extra diario alcolico di kikuri con gadget|2|ishi publishing",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-58095",
@@ -1996,7 +1996,7 @@
       "sourceEditionId": "3078558",
       "key": "brivido e altre storie junji ito collection|unico|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-25707",
@@ -2007,7 +2007,7 @@
       "sourceEditionId": "3089468",
       "key": "bunny girl senpai petit devil kohai box|unico|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-30021",
@@ -2031,7 +2031,7 @@
       "sourceEditionId": "3102386",
       "key": "call of the night variant anime edition|1|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-30021",
@@ -2198,7 +2198,7 @@
       "sourceEditionId": "3100839",
       "key": "call of the night|14|jpop",
       "isbnStatus": "Edizione ambigua",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-30021",
@@ -2209,7 +2209,7 @@
       "sourceEditionId": "3101527",
       "key": "call of the night|15|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-30021",
@@ -2324,7 +2324,7 @@
       "sourceEditionId": "3089604",
       "key": "chainsaw man cofanetto vuoto|speciale|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-26858",
@@ -2374,7 +2374,7 @@
       "sourceEditionId": "3087328",
       "key": "chainsaw man|4|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-26858",
@@ -2385,7 +2385,7 @@
       "sourceEditionId": "3088117",
       "key": "chainsaw man|5|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-26858",
@@ -2409,7 +2409,7 @@
       "sourceEditionId": "3089572",
       "key": "chainsaw man|7|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-26858",
@@ -2420,7 +2420,7 @@
       "sourceEditionId": "3090146",
       "key": "chainsaw man|8|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-26858",
@@ -2483,7 +2483,7 @@
       "sourceEditionId": "3095473",
       "key": "chainsaw man variant|12|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-26858",
@@ -2793,7 +2793,7 @@
       "sourceEditionId": "3110745",
       "key": "city hunter spin off la vita non troppo tranquilla di umibozu|1|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-29091",
@@ -2804,7 +2804,7 @@
       "sourceEditionId": "3111175",
       "key": "city hunter spin off la vita non troppo tranquilla di umibozu|2|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-21469",
@@ -2815,7 +2815,7 @@
       "sourceEditionId": "3100424",
       "key": "classroom of the elite limited edition 4 4 5|speciale|dokusho edizioni",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-21469",
@@ -2826,7 +2826,7 @@
       "sourceEditionId": "3109371",
       "key": "classroom of the elite limited edition 7 7 5|speciale|dokusho edizioni",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-21469",
@@ -2915,7 +2915,7 @@
       "sourceEditionId": "3100418",
       "key": "classroom of the elite|4|dokusho edizioni",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-21469",
@@ -2926,7 +2926,7 @@
       "sourceEditionId": "3100423",
       "key": "classroom of the elite|4 5|dokusho edizioni",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-21469",
@@ -3145,7 +3145,7 @@
       "sourceEditionId": "3110964",
       "key": "cosi dolce|unico|magic press",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-37165",
@@ -3156,7 +3156,7 @@
       "sourceEditionId": "3100458",
       "key": "crazy food truck box|unico|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-27996",
@@ -3297,7 +3297,7 @@
       "sourceEditionId": "3092940",
       "key": "dandadan variant edition|1|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-38190",
@@ -3347,7 +3347,7 @@
       "sourceEditionId": "3094526",
       "key": "dandadan limited edition|4|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-38190",
@@ -3384,7 +3384,7 @@
       "sourceEditionId": "3096516",
       "key": "dandadan deluxe edition|6|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-38190",
@@ -3564,7 +3564,7 @@
       "sourceEditionId": "3106480",
       "key": "dandadan deluxe edition|19|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-38190",
@@ -3588,7 +3588,7 @@
       "sourceEditionId": "3107939",
       "key": "dandadan variant edition|20|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-38190",
@@ -4080,7 +4080,7 @@
       "sourceEditionId": "3090814",
       "key": "demon slave|1|panini comics",
       "isbnStatus": "Edizione ambigua",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-27016",
@@ -4091,7 +4091,7 @@
       "sourceEditionId": "3091250",
       "key": "demon slave|2|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-27016",
@@ -4128,7 +4128,7 @@
       "sourceEditionId": "3093211",
       "key": "demon slave|5|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-27016",
@@ -4139,7 +4139,7 @@
       "sourceEditionId": "3094260",
       "key": "demon slave|6|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-27016",
@@ -4150,7 +4150,7 @@
       "sourceEditionId": "3095052",
       "key": "demon slave|7|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-27016",
@@ -4161,7 +4161,7 @@
       "sourceEditionId": "3095902",
       "key": "demon slave|8|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-27016",
@@ -4172,7 +4172,7 @@
       "sourceEditionId": "3096826",
       "key": "demon slave|9|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-27016",
@@ -4183,7 +4183,7 @@
       "sourceEditionId": "3097394",
       "key": "demon slave|10|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-27016",
@@ -4194,7 +4194,7 @@
       "sourceEditionId": "3097957",
       "key": "demon slave|11|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-27016",
@@ -4205,7 +4205,7 @@
       "sourceEditionId": "3099353",
       "key": "demon slave|12|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-27016",
@@ -4216,7 +4216,7 @@
       "sourceEditionId": "3099550",
       "key": "demon slave|13|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-27016",
@@ -4227,7 +4227,7 @@
       "sourceEditionId": "3100534",
       "key": "demon slave|14|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-27016",
@@ -4238,7 +4238,7 @@
       "sourceEditionId": "3101620",
       "key": "demon slave|15|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-27016",
@@ -4249,7 +4249,7 @@
       "sourceEditionId": "3103075",
       "key": "demon slave|16|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-27016",
@@ -4260,7 +4260,7 @@
       "sourceEditionId": "3104747",
       "key": "demon slave|17|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-27016",
@@ -4271,7 +4271,7 @@
       "sourceEditionId": "3107636",
       "key": "demon slave|18|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-27016",
@@ -4282,7 +4282,7 @@
       "sourceEditionId": "3108968",
       "key": "demon slave|19|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-27016",
@@ -4293,7 +4293,7 @@
       "sourceEditionId": "3110780",
       "key": "demon slave|20|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-40028",
@@ -4304,7 +4304,7 @@
       "sourceEditionId": "3092019",
       "key": "due come noi sagawa the hero|unico|goen",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-9595",
@@ -4315,7 +4315,7 @@
       "sourceEditionId": "3091764",
       "key": "eden ultimate edition|1|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-9595",
@@ -4326,7 +4326,7 @@
       "sourceEditionId": "3092512",
       "key": "eden ultimate edition|2|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-9595",
@@ -4337,7 +4337,7 @@
       "sourceEditionId": "3093207",
       "key": "eden ultimate edition|3|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-9595",
@@ -4348,7 +4348,7 @@
       "sourceEditionId": "3094256",
       "key": "eden ultimate edition|4|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-9595",
@@ -4359,7 +4359,7 @@
       "sourceEditionId": "3095043",
       "key": "eden ultimate edition|5|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-9595",
@@ -4370,7 +4370,7 @@
       "sourceEditionId": "3095898",
       "key": "eden ultimate edition|6|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-9595",
@@ -4381,7 +4381,7 @@
       "sourceEditionId": "3096820",
       "key": "eden ultimate edition|7|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-9595",
@@ -4392,7 +4392,7 @@
       "sourceEditionId": "3097462",
       "key": "eden ultimate edition|8|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-9595",
@@ -4403,7 +4403,7 @@
       "sourceEditionId": "3097960",
       "key": "eden ultimate edition|9|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-25313",
@@ -4427,7 +4427,7 @@
       "sourceEditionId": "3081158",
       "key": "edens zero limited edition|1|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-25313",
@@ -4438,7 +4438,7 @@
       "sourceEditionId": "3097894",
       "key": "edens zero variant|1|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-25313",
@@ -4527,7 +4527,7 @@
       "sourceEditionId": "3086470",
       "key": "edens zero|8|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-25313",
@@ -4538,7 +4538,7 @@
       "sourceEditionId": "3087292",
       "key": "edens zero|9|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-25313",
@@ -4861,7 +4861,7 @@
       "sourceEditionId": "3104356",
       "key": "elfa xxl la dieta impossibile|1|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-28718",
@@ -4872,7 +4872,7 @@
       "sourceEditionId": "3104712",
       "key": "elfa xxl la dieta impossibile|2|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-28718",
@@ -4883,7 +4883,7 @@
       "sourceEditionId": "3105153",
       "key": "elfa xxl la dieta impossibile|3|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-28718",
@@ -4894,7 +4894,7 @@
       "sourceEditionId": "3105730",
       "key": "elfa xxl la dieta impossibile|4|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-28718",
@@ -4905,7 +4905,7 @@
       "sourceEditionId": "3106599",
       "key": "elfa xxl la dieta impossibile|5|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-28718",
@@ -4916,7 +4916,7 @@
       "sourceEditionId": "3106600",
       "key": "elfa xxl la dieta impossibile|6|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-28718",
@@ -4927,7 +4927,7 @@
       "sourceEditionId": "3107463",
       "key": "elfa xxl la dieta impossibile|7|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-28718",
@@ -4938,7 +4938,7 @@
       "sourceEditionId": "3107611",
       "key": "elfa xxl la dieta impossibile|8|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-56631",
@@ -4949,7 +4949,7 @@
       "sourceEditionId": "3101708",
       "key": "enko ojisan|unico|ishi publishing",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-23704",
@@ -5155,7 +5155,7 @@
       "sourceEditionId": "3108307",
       "key": "frieren oltre la fine del viaggio official fanbook|unico|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-32313",
@@ -5166,7 +5166,7 @@
       "sourceEditionId": "3089473",
       "key": "frieren oltre la fine del viaggio variant|1|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-32313",
@@ -5190,7 +5190,7 @@
       "sourceEditionId": "3102285",
       "key": "frieren oltre la fine del viaggio art works|1|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-32313",
@@ -5344,7 +5344,7 @@
       "sourceEditionId": "3100434",
       "key": "frieren oltre la fine del viaggio edizione deluxe|12|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-32313",
@@ -5381,7 +5381,7 @@
       "sourceEditionId": "3105373",
       "key": "frieren oltre la fine del viaggio edizione deluxe|14|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-32313",
@@ -5405,7 +5405,7 @@
       "sourceEditionId": "3110559",
       "key": "frieren oltre la fine del viaggio edizione deluxe|15|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-54568",
@@ -5416,7 +5416,7 @@
       "sourceEditionId": "3106324",
       "key": "frieren oltre la fine del viaggio anthology|unico|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-55602",
@@ -5427,7 +5427,7 @@
       "sourceEditionId": "3107801",
       "key": "frieren oltre la fine del viaggio preludio|unico|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-9592",
@@ -5438,7 +5438,7 @@
       "sourceEditionId": "940302",
       "key": "fruits basket big love edition|1|dynit",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-9592",
@@ -5449,7 +5449,7 @@
       "sourceEditionId": "1057965",
       "key": "fruits basket big love edition|2|dynit",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-9592",
@@ -5460,7 +5460,7 @@
       "sourceEditionId": "1057966",
       "key": "fruits basket big love edition|3|dynit",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-9592",
@@ -5471,7 +5471,7 @@
       "sourceEditionId": "1057967",
       "key": "fruits basket big love edition|4|dynit",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-9592",
@@ -5482,7 +5482,7 @@
       "sourceEditionId": "1057968",
       "key": "fruits basket big love edition|5|dynit",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-9592",
@@ -5493,7 +5493,7 @@
       "sourceEditionId": "1057969",
       "key": "fruits basket big love edition|6|dynit",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-9592",
@@ -5504,7 +5504,7 @@
       "sourceEditionId": "1057970",
       "key": "fruits basket big love edition|7|dynit",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-9592",
@@ -5515,7 +5515,7 @@
       "sourceEditionId": "1057971",
       "key": "fruits basket big love edition|8|dynit",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-9592",
@@ -5526,7 +5526,7 @@
       "sourceEditionId": "1057973",
       "key": "fruits basket big love edition|9|dynit",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-9592",
@@ -5537,7 +5537,7 @@
       "sourceEditionId": "1057974",
       "key": "fruits basket big love edition|10|dynit",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-9592",
@@ -5548,7 +5548,7 @@
       "sourceEditionId": "1057975",
       "key": "fruits basket big love edition|11|dynit",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-9592",
@@ -5559,7 +5559,7 @@
       "sourceEditionId": "1057976",
       "key": "fruits basket big love edition|12|dynit",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-29253",
@@ -5570,7 +5570,7 @@
       "sourceEditionId": "3103122",
       "key": "gaishu isshoku un gioco da ragazzi|1|dynit",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-29253",
@@ -5581,7 +5581,7 @@
       "sourceEditionId": "3103794",
       "key": "gaishu isshoku un gioco da ragazzi|2|dynit",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-29253",
@@ -5592,7 +5592,7 @@
       "sourceEditionId": "3104564",
       "key": "gaishu isshoku un gioco da ragazzi|3|dynit",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-29253",
@@ -5603,7 +5603,7 @@
       "sourceEditionId": "3104565",
       "key": "gaishu isshoku un gioco da ragazzi|4|dynit",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-29253",
@@ -5614,7 +5614,7 @@
       "sourceEditionId": "3105867",
       "key": "gaishu isshoku un gioco da ragazzi|5|dynit",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-29253",
@@ -5625,7 +5625,7 @@
       "sourceEditionId": "3107885",
       "key": "gaishu isshoku un gioco da ragazzi|6|dynit",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-33024",
@@ -5766,7 +5766,7 @@
       "sourceEditionId": "3103753",
       "key": "game of familia|11|jpop",
       "isbnStatus": "Edizione ambigua",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-33024",
@@ -5777,7 +5777,7 @@
       "sourceEditionId": "3105374",
       "key": "game of familia|12|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-33024",
@@ -5827,7 +5827,7 @@
       "sourceEditionId": "3109991",
       "key": "the ghost in the shell omnibus edition|unico|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-24274",
@@ -5838,7 +5838,7 @@
       "sourceEditionId": "3110741",
       "key": "gigant omnibus|1|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-10485",
@@ -5888,7 +5888,7 @@
       "sourceEditionId": "1771039",
       "key": "golden boy|6|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-10485",
@@ -5899,7 +5899,7 @@
       "sourceEditionId": "1825010",
       "key": "golden boy|7|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-10485",
@@ -5923,7 +5923,7 @@
       "sourceEditionId": "1986627",
       "key": "golden boy|9|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-10485",
@@ -5934,7 +5934,7 @@
       "sourceEditionId": "1986628",
       "key": "golden boy|10|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-11746",
@@ -5945,7 +5945,7 @@
       "sourceEditionId": "2100301",
       "key": "golden boy ii|1|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-18929",
@@ -5956,7 +5956,7 @@
       "sourceEditionId": "3101900",
       "key": "good night world box|unico|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-15753",
@@ -5980,7 +5980,7 @@
       "sourceEditionId": "3095848",
       "key": "grand blue variant|1|goen",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-15753",
@@ -5991,7 +5991,7 @@
       "sourceEditionId": "3096226",
       "key": "grand blue|2|goen",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-15753",
@@ -6015,7 +6015,7 @@
       "sourceEditionId": "3100289",
       "key": "greaseberries|1|magic press",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-54418",
@@ -6026,7 +6026,7 @@
       "sourceEditionId": "3101301",
       "key": "greaseberries|2|magic press",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-54418",
@@ -6037,7 +6037,7 @@
       "sourceEditionId": "3101922",
       "key": "greaseberries|3|magic press",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-19348",
@@ -6048,7 +6048,7 @@
       "sourceEditionId": "3085389",
       "key": "hanako kun i sette misteri dell accademia kamome|1|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-19348",
@@ -6059,7 +6059,7 @@
       "sourceEditionId": "3085886",
       "key": "hanako kun i sette misteri dell accademia kamome|2|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-19348",
@@ -6070,7 +6070,7 @@
       "sourceEditionId": "3086139",
       "key": "hanako kun i sette misteri dell accademia kamome|3|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-19348",
@@ -6081,7 +6081,7 @@
       "sourceEditionId": "3086713",
       "key": "hanako kun i sette misteri dell accademia kamome|4|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-19348",
@@ -6092,7 +6092,7 @@
       "sourceEditionId": "3087132",
       "key": "hanako kun i sette misteri dell accademia kamome|5|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-19348",
@@ -6103,7 +6103,7 @@
       "sourceEditionId": "3087590",
       "key": "hanako kun i sette misteri dell accademia kamome|6|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-19348",
@@ -6114,7 +6114,7 @@
       "sourceEditionId": "3087600",
       "key": "hanako kun i sette misteri dell accademia kamome|7|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-19348",
@@ -6125,7 +6125,7 @@
       "sourceEditionId": "3088089",
       "key": "hanako kun i sette misteri dell accademia kamome|8|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-19348",
@@ -6136,7 +6136,7 @@
       "sourceEditionId": "3088490",
       "key": "hanako kun i sette misteri dell accademia kamome|9|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-19348",
@@ -6147,7 +6147,7 @@
       "sourceEditionId": "3088682",
       "key": "hanako kun i sette misteri dell accademia kamome|10|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-19348",
@@ -6158,7 +6158,7 @@
       "sourceEditionId": "3089183",
       "key": "hanako kun i sette misteri dell accademia kamome|11|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-19348",
@@ -6169,7 +6169,7 @@
       "sourceEditionId": "3089262",
       "key": "hanako kun i sette misteri dell accademia kamome special edition ghost hotel s cafe picture book|11|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-19348",
@@ -6180,7 +6180,7 @@
       "sourceEditionId": "3089484",
       "key": "hanako kun i sette misteri dell accademia kamome|12|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-19348",
@@ -6191,7 +6191,7 @@
       "sourceEditionId": "3089485",
       "key": "hanako kun i sette misteri dell accademia kamome|13|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-19348",
@@ -6202,7 +6202,7 @@
       "sourceEditionId": "3090514",
       "key": "hanako kun i sette misteri dell accademia kamome|14|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-19348",
@@ -6213,7 +6213,7 @@
       "sourceEditionId": "3090940",
       "key": "hanako kun i sette misteri dell accademia kamome|15|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-19348",
@@ -6224,7 +6224,7 @@
       "sourceEditionId": "3091682",
       "key": "hanako kun i sette misteri dell accademia kamome|16|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-19348",
@@ -6235,7 +6235,7 @@
       "sourceEditionId": "3092422",
       "key": "hanako kun i sette misteri dell accademia kamome|17|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-19348",
@@ -6246,7 +6246,7 @@
       "sourceEditionId": "3095373",
       "key": "hanako kun i sette misteri dell accademia kamome|18|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-19348",
@@ -6257,7 +6257,7 @@
       "sourceEditionId": "3098270",
       "key": "hanako kun i sette misteri dell accademia kamome|19|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-19348",
@@ -6268,7 +6268,7 @@
       "sourceEditionId": "3099869",
       "key": "hanako kun i sette misteri dell accademia kamome|20|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-19348",
@@ -6279,7 +6279,7 @@
       "sourceEditionId": "3102287",
       "key": "hanako kun i sette misteri dell accademia kamome|21|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-19348",
@@ -6290,7 +6290,7 @@
       "sourceEditionId": "3104156",
       "key": "hanako kun i sette misteri dell accademia kamome|22|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-19348",
@@ -6301,7 +6301,7 @@
       "sourceEditionId": "3106343",
       "key": "hanako kun i sette misteri dell accademia kamome|23|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-19348",
@@ -6312,7 +6312,7 @@
       "sourceEditionId": "3108280",
       "key": "hanako kun i sette misteri dell accademia kamome|24|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-19348",
@@ -6323,7 +6323,7 @@
       "sourceEditionId": "3108282",
       "key": "hanako kun i sette misteri dell accademia kamome|25|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-41066",
@@ -6334,7 +6334,7 @@
       "sourceEditionId": "3090915",
       "key": "hanako kun i sette misteri dell accademia kamome 0|unico|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-30422",
@@ -6345,7 +6345,7 @@
       "sourceEditionId": "3091460",
       "key": "hanako kun il doposcuola dell accademia kamome|1|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-30422",
@@ -6356,7 +6356,7 @@
       "sourceEditionId": "3109718",
       "key": "hanako kun il doposcuola dell accademia kamome|2|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-23991",
@@ -6367,7 +6367,7 @@
       "sourceEditionId": "3082425",
       "key": "hell s paradise jigokuraku|1|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-23991",
@@ -6378,7 +6378,7 @@
       "sourceEditionId": "3083225",
       "key": "hell s paradise jigokuraku|2|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-23991",
@@ -6389,7 +6389,7 @@
       "sourceEditionId": "3083630",
       "key": "hell s paradise jigokuraku|3|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-23991",
@@ -6400,7 +6400,7 @@
       "sourceEditionId": "3084360",
       "key": "hell s paradise jigokuraku|4|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-23991",
@@ -6411,7 +6411,7 @@
       "sourceEditionId": "3084875",
       "key": "hell s paradise jigokuraku|5|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-23991",
@@ -6422,7 +6422,7 @@
       "sourceEditionId": "3085385",
       "key": "hell s paradise jigokuraku|6|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-23991",
@@ -6433,7 +6433,7 @@
       "sourceEditionId": "3085887",
       "key": "hell s paradise jigokuraku|7|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-23991",
@@ -6444,7 +6444,7 @@
       "sourceEditionId": "3086374",
       "key": "hell s paradise jigokuraku|8|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-23991",
@@ -6455,7 +6455,7 @@
       "sourceEditionId": "3087133",
       "key": "hell s paradise jigokuraku|9|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-23991",
@@ -6466,7 +6466,7 @@
       "sourceEditionId": "3087601",
       "key": "hell s paradise jigokuraku|10|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-23991",
@@ -6477,7 +6477,7 @@
       "sourceEditionId": "3088491",
       "key": "hell s paradise jigokuraku|11|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-23991",
@@ -6488,7 +6488,7 @@
       "sourceEditionId": "3089184",
       "key": "hell s paradise jigokuraku|12|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-23991",
@@ -6499,7 +6499,7 @@
       "sourceEditionId": "3089486",
       "key": "hell s paradise jigokuraku|13|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-28969",
@@ -6523,7 +6523,7 @@
       "sourceEditionId": "3102563",
       "key": "hideout|unico|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-11263",
@@ -6547,7 +6547,7 @@
       "sourceEditionId": "3091546",
       "key": "i am a hero nuova edizione variant mangayo|1|mangayo",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-11263",
@@ -7000,7 +7000,7 @@
       "sourceEditionId": "3102289",
       "key": "i diari della speziale deluxe edition|13|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-23236",
@@ -7024,7 +7024,7 @@
       "sourceEditionId": "3104500",
       "key": "i diari della speziale deluxe edition|14|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-23236",
@@ -7061,7 +7061,7 @@
       "sourceEditionId": "3090159",
       "key": "i nuovi viaggi di emanon encore|speciale|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-12705",
@@ -7072,7 +7072,7 @@
       "sourceEditionId": "2943929",
       "key": "i viaggi di emanon|speciale|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-12705",
@@ -7083,7 +7083,7 @@
       "sourceEditionId": "3090490",
       "key": "i viaggi di emanon|unico|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-52466",
@@ -7094,7 +7094,7 @@
       "sourceEditionId": "3098996",
       "key": "il club della ricerca sulla fellatio|unico|magic press",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-51916",
@@ -7118,7 +7118,7 @@
       "sourceEditionId": "3092017",
       "key": "il duca della morte e la domestica oscura|1|goen",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-25212",
@@ -7129,7 +7129,7 @@
       "sourceEditionId": "3093753",
       "key": "il duca della morte e la domestica oscura|2|goen",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-25212",
@@ -7140,7 +7140,7 @@
       "sourceEditionId": "3097157",
       "key": "il duca della morte e la domestica oscura|3|goen",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-25212",
@@ -7151,7 +7151,7 @@
       "sourceEditionId": "3097296",
       "key": "il duca della morte e la domestica oscura|4|goen",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-25212",
@@ -7162,7 +7162,7 @@
       "sourceEditionId": "3098078",
       "key": "il duca della morte e la domestica oscura|5|goen",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-25212",
@@ -7173,7 +7173,7 @@
       "sourceEditionId": "3100215",
       "key": "il duca della morte e la domestica oscura|6|goen",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-25212",
@@ -7184,7 +7184,7 @@
       "sourceEditionId": "3100366",
       "key": "il duca della morte e la domestica oscura|7|goen",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-34104",
@@ -7286,7 +7286,7 @@
       "sourceEditionId": "3089697",
       "key": "il metodo azato|unico|magic press",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-21548",
@@ -7297,7 +7297,7 @@
       "sourceEditionId": "3097158",
       "key": "il mondo della morale al rovescio|1|goen",
       "isbnStatus": "Edizione ambigua",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-21548",
@@ -7386,7 +7386,7 @@
       "sourceEditionId": "3099109",
       "key": "il monologo della speziale|3|dokusho edizioni",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-23235",
@@ -7423,7 +7423,7 @@
       "sourceEditionId": "3104571",
       "key": "il monologo della speziale|6|dokusho edizioni",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-23235",
@@ -7499,7 +7499,7 @@
       "sourceEditionId": "3106323",
       "key": "il primo amore di nezumi|1|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-54078",
@@ -7510,7 +7510,7 @@
       "sourceEditionId": "3107171",
       "key": "il primo amore di nezumi|2|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-54078",
@@ -7521,7 +7521,7 @@
       "sourceEditionId": "3107172",
       "key": "il primo amore di nezumi|3|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-54078",
@@ -7532,7 +7532,7 @@
       "sourceEditionId": "3108923",
       "key": "il primo amore di nezumi|4|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-54078",
@@ -7543,7 +7543,7 @@
       "sourceEditionId": "3109764",
       "key": "il primo amore di nezumi|5|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-54078",
@@ -7554,7 +7554,7 @@
       "sourceEditionId": "3109765",
       "key": "il primo amore di nezumi|6|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-54078",
@@ -7565,7 +7565,7 @@
       "sourceEditionId": "3111088",
       "key": "il primo amore di nezumi|7|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-54078",
@@ -7576,7 +7576,7 @@
       "sourceEditionId": "3111089",
       "key": "il primo amore di nezumi|8|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-49005",
@@ -7587,7 +7587,7 @@
       "sourceEditionId": "3108678",
       "key": "il tenue colore della fine mission in the apocalypse|1|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-49005",
@@ -7598,7 +7598,7 @@
       "sourceEditionId": "3108948",
       "key": "il tenue colore della fine mission in the apocalypse|2|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-49005",
@@ -7609,7 +7609,7 @@
       "sourceEditionId": "3109675",
       "key": "il tenue colore della fine mission in the apocalypse|3|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-49005",
@@ -7620,7 +7620,7 @@
       "sourceEditionId": "3110454",
       "key": "il tenue colore della fine mission in the apocalypse|4|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-10481",
@@ -7631,7 +7631,7 @@
       "sourceEditionId": "3097537",
       "key": "il viaggio di shuna|unico|bao publishing",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-46776",
@@ -7642,7 +7642,7 @@
       "sourceEditionId": "3095871",
       "key": "in gita alla spiaggia per nudisti|unico|ishi publishing",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-30505",
@@ -7666,7 +7666,7 @@
       "sourceEditionId": "3094553",
       "key": "insomniacs after school|1|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-28744",
@@ -7677,7 +7677,7 @@
       "sourceEditionId": "3094614",
       "key": "insomniacs after school variant edition|1|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-28744",
@@ -7857,7 +7857,7 @@
       "sourceEditionId": "3097412",
       "key": "jk haru sex worker in another world complete box set|unico|001 edizioni",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-49903",
@@ -7868,7 +7868,7 @@
       "sourceEditionId": "3096599",
       "key": "juny peperina inventatutto|unico|sprea editori",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-18820",
@@ -7879,7 +7879,7 @@
       "sourceEditionId": "3084320",
       "key": "kaguya sama love is war|1|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-18820",
@@ -7890,7 +7890,7 @@
       "sourceEditionId": "3084321",
       "key": "kaguya sama love is war|2|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-18820",
@@ -7901,7 +7901,7 @@
       "sourceEditionId": "3085484",
       "key": "kaguya sama love is war|3|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-18820",
@@ -7912,7 +7912,7 @@
       "sourceEditionId": "3086014",
       "key": "kaguya sama love is war|4|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-18820",
@@ -7923,7 +7923,7 @@
       "sourceEditionId": "3086501",
       "key": "kaguya sama love is war|5|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-18820",
@@ -7934,7 +7934,7 @@
       "sourceEditionId": "3087078",
       "key": "kaguya sama love is war|6|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-18820",
@@ -7945,7 +7945,7 @@
       "sourceEditionId": "3087684",
       "key": "kaguya sama love is war|7|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-18820",
@@ -7956,7 +7956,7 @@
       "sourceEditionId": "3088263",
       "key": "kaguya sama love is war|8|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-18820",
@@ -7967,7 +7967,7 @@
       "sourceEditionId": "3088634",
       "key": "kaguya sama love is war|9|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-18820",
@@ -7978,7 +7978,7 @@
       "sourceEditionId": "3089309",
       "key": "kaguya sama love is war|10|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-18820",
@@ -7989,7 +7989,7 @@
       "sourceEditionId": "3090021",
       "key": "kaguya sama love is war|11|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-18820",
@@ -8000,7 +8000,7 @@
       "sourceEditionId": "3090437",
       "key": "kaguya sama love is war|12|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-18820",
@@ -8011,7 +8011,7 @@
       "sourceEditionId": "3091336",
       "key": "kaguya sama love is war|13|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-18820",
@@ -8022,7 +8022,7 @@
       "sourceEditionId": "3091946",
       "key": "kaguya sama love is war|14|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-18820",
@@ -8033,7 +8033,7 @@
       "sourceEditionId": "3092567",
       "key": "kaguya sama love is war|15|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-18820",
@@ -8044,7 +8044,7 @@
       "sourceEditionId": "3093313",
       "key": "kaguya sama love is war|16|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-18820",
@@ -8055,7 +8055,7 @@
       "sourceEditionId": "3094146",
       "key": "kaguya sama love is war|17|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-18820",
@@ -8066,7 +8066,7 @@
       "sourceEditionId": "3095217",
       "key": "kaguya sama love is war|18|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-18820",
@@ -8077,7 +8077,7 @@
       "sourceEditionId": "3096108",
       "key": "kaguya sama love is war|19|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-18820",
@@ -8088,7 +8088,7 @@
       "sourceEditionId": "3096919",
       "key": "kaguya sama love is war|20|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-18820",
@@ -8099,7 +8099,7 @@
       "sourceEditionId": "3097565",
       "key": "kaguya sama love is war|21|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-18820",
@@ -8110,7 +8110,7 @@
       "sourceEditionId": "3098425",
       "key": "kaguya sama love is war|22|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-18820",
@@ -8121,7 +8121,7 @@
       "sourceEditionId": "3099171",
       "key": "kaguya sama love is war|23|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-18820",
@@ -8132,7 +8132,7 @@
       "sourceEditionId": "3099963",
       "key": "kaguya sama love is war|24|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-18820",
@@ -8143,7 +8143,7 @@
       "sourceEditionId": "3100678",
       "key": "kaguya sama love is war|25|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-18820",
@@ -8154,7 +8154,7 @@
       "sourceEditionId": "3101460",
       "key": "kaguya sama love is war|26|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-18820",
@@ -8165,7 +8165,7 @@
       "sourceEditionId": "3102091",
       "key": "kaguya sama love is war|27|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-18820",
@@ -8176,7 +8176,7 @@
       "sourceEditionId": "3102861",
       "key": "kaguya sama love is war|28|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-25801",
@@ -8187,7 +8187,7 @@
       "sourceEditionId": "3099500",
       "key": "kaiju girl caramelise variant cover edition|1|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-25801",
@@ -8289,7 +8289,7 @@
       "sourceEditionId": "3090643",
       "key": "kaiju no 8 monstrous box|unico|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-33736",
@@ -8300,7 +8300,7 @@
       "sourceEditionId": "3090641",
       "key": "kaiju no 8 limited edition|1|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-33736",
@@ -8350,7 +8350,7 @@
       "sourceEditionId": "3093040",
       "key": "kaiju no 8 variant cover edition|5|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-33736",
@@ -8439,7 +8439,7 @@
       "sourceEditionId": "3102138",
       "key": "kaiju no 8|12|star comics",
       "isbnStatus": "Edizione ambigua",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-33736",
@@ -8450,7 +8450,7 @@
       "sourceEditionId": "3103598",
       "key": "kaiju no 8|13|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-33736",
@@ -8500,7 +8500,7 @@
       "sourceEditionId": "3109658",
       "key": "kaiju no 8 celebration edition|16|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-54683",
@@ -8511,7 +8511,7 @@
       "sourceEditionId": "3108878",
       "key": "kaiju no 8 b side|1|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-54683",
@@ -8522,7 +8522,7 @@
       "sourceEditionId": "3109246",
       "key": "kaiju no 8 b side|2|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-10844",
@@ -8533,7 +8533,7 @@
       "sourceEditionId": "3107582",
       "key": "ken la leggenda raoh il conquistatore del cielo omnibus|unico|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-10845",
@@ -8544,7 +8544,7 @@
       "sourceEditionId": "3108883",
       "key": "ken la leggenda rei l oscuro lupo blu omnibus|unico|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-10846",
@@ -8555,7 +8555,7 @@
       "sourceEditionId": "3109294",
       "key": "ken la leggenda toki il santo d argento omnibus|unico|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-43705",
@@ -8566,7 +8566,7 @@
       "sourceEditionId": "3099473",
       "key": "l epica ascesa del domatore fuorilegge e della sua donna gatto avventuriera di classe s|1|magic press",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-43705",
@@ -8577,7 +8577,7 @@
       "sourceEditionId": "3100204",
       "key": "l epica ascesa del domatore fuorilegge e della sua donna gatto avventuriera di classe s|2|magic press",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-43705",
@@ -8588,7 +8588,7 @@
       "sourceEditionId": "3100644",
       "key": "l epica ascesa del domatore fuorilegge e della sua donna gatto avventuriera di classe s|3|magic press",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-43705",
@@ -8599,7 +8599,7 @@
       "sourceEditionId": "3101678",
       "key": "l epica ascesa del domatore fuorilegge e della sua donna gatto avventuriera di classe s|4|magic press",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-43705",
@@ -8610,7 +8610,7 @@
       "sourceEditionId": "3102360",
       "key": "l epica ascesa del domatore fuorilegge e della sua donna gatto avventuriera di classe s|5|magic press",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-43705",
@@ -8621,7 +8621,7 @@
       "sourceEditionId": "3104920",
       "key": "l epica ascesa del domatore fuorilegge e della sua donna gatto avventuriera di classe s|6|magic press",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-43705",
@@ -8632,7 +8632,7 @@
       "sourceEditionId": "3109019",
       "key": "l epica ascesa del domatore fuorilegge e della sua donna gatto avventuriera di classe s|7|magic press",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-22874",
@@ -8708,7 +8708,7 @@
       "sourceEditionId": "3095359",
       "key": "l harem alla fine dei mondi|6|magic press",
       "isbnStatus": "Edizione ambigua",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-22874",
@@ -8719,7 +8719,7 @@
       "sourceEditionId": "3096720",
       "key": "l harem alla fine dei mondi|7|magic press",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-22874",
@@ -8730,7 +8730,7 @@
       "sourceEditionId": "3097554",
       "key": "l harem alla fine dei mondi|8|magic press",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-22874",
@@ -8832,7 +8832,7 @@
       "sourceEditionId": "3085245",
       "key": "l innominabile sorella|4|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-21746",
@@ -8999,7 +8999,7 @@
       "sourceEditionId": "3104436",
       "key": "la strana casa variant|1|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-50441",
@@ -9010,7 +9010,7 @@
       "sourceEditionId": "3104495",
       "key": "la strana casa|1|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-50441",
@@ -9021,7 +9021,7 @@
       "sourceEditionId": "3104496",
       "key": "la strana casa|2|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-50441",
@@ -9032,7 +9032,7 @@
       "sourceEditionId": "3106347",
       "key": "la strana casa|3|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-50441",
@@ -9043,7 +9043,7 @@
       "sourceEditionId": "3106348",
       "key": "la strana casa|4|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-50441",
@@ -9054,7 +9054,7 @@
       "sourceEditionId": "3108822",
       "key": "la strana casa|5|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-50441",
@@ -9065,7 +9065,7 @@
       "sourceEditionId": "3109766",
       "key": "la strana casa|6|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-0",
@@ -9076,7 +9076,7 @@
       "sourceEditionId": "3098331",
       "key": "la super guida manga tutto sul fumetto giapponese dal sito italiano n 1 sulla pop culture nipponic|unico|rizzoli",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-59221",
@@ -9087,7 +9087,7 @@
       "sourceEditionId": "3103343",
       "key": "la tua verginita e mia|unico|magic press",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-32244",
@@ -9098,7 +9098,7 @@
       "sourceEditionId": "3102381",
       "key": "le 100 ragazze che ti amano tanto tanto tanto tanto tanto bundle 1 2|unico|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-32244",
@@ -9135,7 +9135,7 @@
       "sourceEditionId": "3102638",
       "key": "le 100 ragazze che ti amano tanto tanto tanto tanto tanto|5|jpop",
       "isbnStatus": "Edizione ambigua",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-32244",
@@ -9354,7 +9354,7 @@
       "sourceEditionId": "3090489",
       "key": "le memorie di emanon|unico|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-12687",
@@ -9365,7 +9365,7 @@
       "sourceEditionId": "2882279",
       "key": "le memorie di emanon|unico|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-38111",
@@ -9415,7 +9415,7 @@
       "sourceEditionId": "3105337",
       "key": "le milf della pallavolo|unico|magic press",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-44899",
@@ -9426,7 +9426,7 @@
       "sourceEditionId": "3099981",
       "key": "leviathan complete box|unico|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-19539",
@@ -9619,7 +9619,7 @@
       "sourceEditionId": "3105641",
       "key": "magic knight rayearth clamp premium collection box|unico|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-9640",
@@ -9630,7 +9630,7 @@
       "sourceEditionId": "3107396",
       "key": "magic knight rayearth 2 clamp premium collection box|unico|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-9859",
@@ -9771,7 +9771,7 @@
       "sourceEditionId": "3107190",
       "key": "makeine too many losing heroines|1|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-46042",
@@ -9782,7 +9782,7 @@
       "sourceEditionId": "3107191",
       "key": "makeine too many losing heroines|2|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-46042",
@@ -9793,7 +9793,7 @@
       "sourceEditionId": "3109084",
       "key": "makeine too many losing heroines|3|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-46042",
@@ -9804,7 +9804,7 @@
       "sourceEditionId": "3109085",
       "key": "makeine too many losing heroines|4|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-46042",
@@ -9815,7 +9815,7 @@
       "sourceEditionId": "3109086",
       "key": "makeine too many losing heroines|5|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-10158",
@@ -9826,7 +9826,7 @@
       "sourceEditionId": "3095020",
       "key": "marmalade boy ultimate deluxe edition|1|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-10158",
@@ -9837,7 +9837,7 @@
       "sourceEditionId": "3095498",
       "key": "marmalade boy ultimate deluxe edition|2|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-10158",
@@ -9848,7 +9848,7 @@
       "sourceEditionId": "3096421",
       "key": "marmalade boy ultimate deluxe edition|3|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-10158",
@@ -9859,7 +9859,7 @@
       "sourceEditionId": "3096811",
       "key": "marmalade boy ultimate deluxe edition|4|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-10158",
@@ -9870,7 +9870,7 @@
       "sourceEditionId": "3097112",
       "key": "marmalade boy ultimate deluxe edition|5|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-10158",
@@ -9881,7 +9881,7 @@
       "sourceEditionId": "3097451",
       "key": "marmalade boy ultimate deluxe edition|6|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-30857",
@@ -9905,7 +9905,7 @@
       "sourceEditionId": "3089044",
       "key": "mashle cream puff pack|unico|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-31327",
@@ -9916,7 +9916,7 @@
       "sourceEditionId": "3089045",
       "key": "mashle magic edition|1|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-31327",
@@ -9940,7 +9940,7 @@
       "sourceEditionId": "3089046",
       "key": "mashle muscle edition|2|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-31327",
@@ -10055,7 +10055,7 @@
       "sourceEditionId": "3095298",
       "key": "mashle variant cover edition|10|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-31327",
@@ -10196,7 +10196,7 @@
       "sourceEditionId": "3098665",
       "key": "metamorfosi|unico|magic press",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-19815",
@@ -10389,7 +10389,7 @@
       "sourceEditionId": "3090522",
       "key": "miss kobayashi s dragon maid variant|1|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-16494",
@@ -10400,7 +10400,7 @@
       "sourceEditionId": "3090543",
       "key": "miss kobayashi s dragon maid limited variant mangayo|1|mangayo",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-16494",
@@ -10437,7 +10437,7 @@
       "sourceEditionId": "3090956",
       "key": "miss kobayashi s dragon maid|4|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-16494",
@@ -10617,7 +10617,7 @@
       "sourceEditionId": "3089197",
       "key": "mission yozakura family|1|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-30067",
@@ -10979,7 +10979,7 @@
       "sourceEditionId": "551215",
       "key": "monster deluxe|1|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-9605",
@@ -10990,7 +10990,7 @@
       "sourceEditionId": "723336",
       "key": "monster deluxe|2|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-9605",
@@ -11001,7 +11001,7 @@
       "sourceEditionId": "827423",
       "key": "monster deluxe|3|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-9605",
@@ -11012,7 +11012,7 @@
       "sourceEditionId": "902296",
       "key": "monster deluxe|4|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-9605",
@@ -11023,7 +11023,7 @@
       "sourceEditionId": "991129",
       "key": "monster deluxe|5|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-9605",
@@ -11034,7 +11034,7 @@
       "sourceEditionId": "1085500",
       "key": "monster deluxe|6|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-9605",
@@ -11045,7 +11045,7 @@
       "sourceEditionId": "1211255",
       "key": "monster deluxe|7|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-9605",
@@ -11056,7 +11056,7 @@
       "sourceEditionId": "1297438",
       "key": "monster deluxe|8|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-9605",
@@ -11067,7 +11067,7 @@
       "sourceEditionId": "1413888",
       "key": "monster deluxe|9|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-64705",
@@ -11078,7 +11078,7 @@
       "sourceEditionId": "3108816",
       "key": "monster girls|unico|magic press",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-13363",
@@ -11349,7 +11349,7 @@
       "sourceEditionId": "3091484",
       "key": "moonlight invader box|unico|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-19628",
@@ -11724,7 +11724,7 @@
       "sourceEditionId": "3102699",
       "key": "my dress up darling bisque doll anime book|unico|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-26110",
@@ -11735,7 +11735,7 @@
       "sourceEditionId": "3090529",
       "key": "my dress up darling bisque doll|1|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-26110",
@@ -11746,7 +11746,7 @@
       "sourceEditionId": "3090784",
       "key": "my dress up darling bisque doll|2|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-26110",
@@ -11757,7 +11757,7 @@
       "sourceEditionId": "3091442",
       "key": "my dress up darling bisque doll|3|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-26110",
@@ -11768,7 +11768,7 @@
       "sourceEditionId": "3092177",
       "key": "my dress up darling bisque doll|4|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-26110",
@@ -11779,7 +11779,7 @@
       "sourceEditionId": "3092792",
       "key": "my dress up darling bisque doll|5|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-26110",
@@ -11790,7 +11790,7 @@
       "sourceEditionId": "3093489",
       "key": "my dress up darling bisque doll|6|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-26110",
@@ -11801,7 +11801,7 @@
       "sourceEditionId": "3094218",
       "key": "my dress up darling bisque doll|7|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-26110",
@@ -11812,7 +11812,7 @@
       "sourceEditionId": "3095092",
       "key": "my dress up darling bisque doll|8|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-26110",
@@ -11823,7 +11823,7 @@
       "sourceEditionId": "3095093",
       "key": "my dress up darling bisque doll edizione deluxe|8|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-26110",
@@ -11834,7 +11834,7 @@
       "sourceEditionId": "3096029",
       "key": "my dress up darling bisque doll|9|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-26110",
@@ -11845,7 +11845,7 @@
       "sourceEditionId": "3096744",
       "key": "my dress up darling bisque doll|10|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-26110",
@@ -11856,7 +11856,7 @@
       "sourceEditionId": "3097506",
       "key": "my dress up darling bisque doll|11|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-26110",
@@ -11867,7 +11867,7 @@
       "sourceEditionId": "3098967",
       "key": "my dress up darling bisque doll|12|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-26110",
@@ -11878,7 +11878,7 @@
       "sourceEditionId": "3104512",
       "key": "my dress up darling bisque doll|14|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-26110",
@@ -11889,7 +11889,7 @@
       "sourceEditionId": "3108293",
       "key": "my dress up darling bisque doll|15|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-26110",
@@ -11900,7 +11900,7 @@
       "sourceEditionId": "3108704",
       "key": "my dress up darling bisque doll edizione deluxe|15|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-60170",
@@ -12288,7 +12288,7 @@
       "sourceEditionId": "3099262",
       "key": "noyu girl box|unico|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-28102",
@@ -12299,7 +12299,7 @@
       "sourceEditionId": "3082991",
       "key": "oblio e altre storie junji ito collection|unico|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-9616",
@@ -12310,7 +12310,7 @@
       "sourceEditionId": "3083581",
       "key": "orange road|1|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-9616",
@@ -12321,7 +12321,7 @@
       "sourceEditionId": "3083583",
       "key": "orange road|2|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-9616",
@@ -12332,7 +12332,7 @@
       "sourceEditionId": "3083582",
       "key": "orange road|3|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-9616",
@@ -12343,7 +12343,7 @@
       "sourceEditionId": "3083584",
       "key": "orange road|4|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-9616",
@@ -12354,7 +12354,7 @@
       "sourceEditionId": "3083585",
       "key": "orange road|5|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-9616",
@@ -12365,7 +12365,7 @@
       "sourceEditionId": "3083586",
       "key": "orange road|6|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-9616",
@@ -12376,7 +12376,7 @@
       "sourceEditionId": "3083587",
       "key": "orange road|7|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-9616",
@@ -12387,7 +12387,7 @@
       "sourceEditionId": "3083588",
       "key": "orange road|8|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-9616",
@@ -12398,7 +12398,7 @@
       "sourceEditionId": "3083589",
       "key": "orange road|9|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-9616",
@@ -12409,7 +12409,7 @@
       "sourceEditionId": "3083590",
       "key": "orange road|10|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-40129",
@@ -12420,7 +12420,7 @@
       "sourceEditionId": "3095394",
       "key": "ottoman box|unico|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-55490",
@@ -12431,7 +12431,7 @@
       "sourceEditionId": "3101302",
       "key": "passione porno|unico|magic press",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-14836",
@@ -12455,7 +12455,7 @@
       "sourceEditionId": "3099264",
       "key": "peace hame limited edition|2|ishi publishing",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-10026",
@@ -12466,7 +12466,7 @@
       "sourceEditionId": "3084733",
       "key": "planetes complete edition|unico|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-46784",
@@ -12477,7 +12477,7 @@
       "sourceEditionId": "3097528",
       "key": "please freeze please|unico|ishi publishing",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-17301",
@@ -12488,7 +12488,7 @@
       "sourceEditionId": "3089409",
       "key": "prison experiment|1|goen",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-17301",
@@ -12512,7 +12512,7 @@
       "sourceEditionId": "3090267",
       "key": "prison experiment|3|goen",
       "isbnStatus": "Edizione ambigua",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-17301",
@@ -12562,7 +12562,7 @@
       "sourceEditionId": "3092023",
       "key": "prison experiment|7|goen",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-17301",
@@ -12690,7 +12690,7 @@
       "sourceEditionId": "3104470",
       "key": "pumpkin night|7|001 edizioni",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-30155",
@@ -12844,7 +12844,7 @@
       "sourceEditionId": "3090541",
       "key": "redo of healer|5|magic press",
       "isbnStatus": "Edizione ambigua",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-24588",
@@ -12855,7 +12855,7 @@
       "sourceEditionId": "3091119",
       "key": "redo of healer|6|magic press",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-24588",
@@ -13048,7 +13048,7 @@
       "sourceEditionId": "3105676",
       "key": "ring x mama|5|magic press",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-17786",
@@ -13280,7 +13280,7 @@
       "sourceEditionId": "3089964",
       "key": "school live|1|goen",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-14871",
@@ -13291,7 +13291,7 @@
       "sourceEditionId": "3090268",
       "key": "school live|2|goen",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-14871",
@@ -13302,7 +13302,7 @@
       "sourceEditionId": "3091415",
       "key": "school live|3|goen",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-14871",
@@ -13313,7 +13313,7 @@
       "sourceEditionId": "3091559",
       "key": "school live|4|goen",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-14871",
@@ -13324,7 +13324,7 @@
       "sourceEditionId": "3093018",
       "key": "school live|5|goen",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-14871",
@@ -13335,7 +13335,7 @@
       "sourceEditionId": "3093642",
       "key": "school live|6|goen",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-32921",
@@ -13346,7 +13346,7 @@
       "sourceEditionId": "3094181",
       "key": "sei s o sei m|1|goen",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-32921",
@@ -13357,7 +13357,7 @@
       "sourceEditionId": "3095345",
       "key": "sei s o sei m|2|goen",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-33276",
@@ -13368,7 +13368,7 @@
       "sourceEditionId": "3105683",
       "key": "sex friends sesso o amore|1|magic press",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-33276",
@@ -13379,7 +13379,7 @@
       "sourceEditionId": "3107042",
       "key": "sex friends sesso o amore|2|magic press",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-33276",
@@ -13390,7 +13390,7 @@
       "sourceEditionId": "3108134",
       "key": "sex friends sesso o amore|3|magic press",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-33276",
@@ -13401,7 +13401,7 @@
       "sourceEditionId": "3109021",
       "key": "sex friends sesso o amore|4|magic press",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-33276",
@@ -13412,7 +13412,7 @@
       "sourceEditionId": "3109797",
       "key": "sex friends sesso o amore|5|magic press",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-33276",
@@ -13423,7 +13423,7 @@
       "sourceEditionId": "3110162",
       "key": "sex friends sesso o amore|6|magic press",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-22504",
@@ -13434,7 +13434,7 @@
       "sourceEditionId": "3098366",
       "key": "shigahime|1|001 edizioni",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-22504",
@@ -13445,7 +13445,7 @@
       "sourceEditionId": "3099429",
       "key": "shigahime|2|001 edizioni",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-22504",
@@ -13456,7 +13456,7 @@
       "sourceEditionId": "3099430",
       "key": "shigahime|3|001 edizioni",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-22504",
@@ -13467,7 +13467,7 @@
       "sourceEditionId": "3099431",
       "key": "shigahime|4|001 edizioni",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-10070",
@@ -13478,7 +13478,7 @@
       "sourceEditionId": "3104905",
       "key": "silent mobius complete edition|1|magic press",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-10070",
@@ -13489,7 +13489,7 @@
       "sourceEditionId": "3105682",
       "key": "silent mobius complete edition|2|magic press",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-10070",
@@ -13500,7 +13500,7 @@
       "sourceEditionId": "3106371",
       "key": "silent mobius complete edition|3|magic press",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-10070",
@@ -13511,7 +13511,7 @@
       "sourceEditionId": "3108769",
       "key": "silent mobius complete edition|4|magic press",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-10070",
@@ -13522,7 +13522,7 @@
       "sourceEditionId": "3109023",
       "key": "silent mobius complete edition|5|magic press",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-10070",
@@ -13533,7 +13533,7 @@
       "sourceEditionId": "3109272",
       "key": "silent mobius complete edition|6|magic press",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-10070",
@@ -13544,7 +13544,7 @@
       "sourceEditionId": "3109791",
       "key": "silent mobius complete edition|7|magic press",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-10070",
@@ -13555,7 +13555,7 @@
       "sourceEditionId": "3109875",
       "key": "silent mobius complete edition|8|magic press",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-10070",
@@ -13566,7 +13566,7 @@
       "sourceEditionId": "3110152",
       "key": "silent mobius complete edition|9|magic press",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-10070",
@@ -13577,7 +13577,7 @@
       "sourceEditionId": "3110959",
       "key": "silent mobius complete edition|10|magic press",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-10070",
@@ -13588,7 +13588,7 @@
       "sourceEditionId": "3111661",
       "key": "silent mobius complete edition|11|magic press",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-22954",
@@ -13612,7 +13612,7 @@
       "sourceEditionId": "3092182",
       "key": "smile down the runway|2|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-22954",
@@ -14000,7 +14000,7 @@
       "sourceEditionId": "3083406",
       "key": "starving anonymous|3|star comics",
       "isbnStatus": "Edizione ambigua",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-19491",
@@ -14011,7 +14011,7 @@
       "sourceEditionId": "3084165",
       "key": "starving anonymous|4|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-19491",
@@ -14035,7 +14035,7 @@
       "sourceEditionId": "3086015",
       "key": "starving anonymous|6|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-19491",
@@ -14098,7 +14098,7 @@
       "sourceEditionId": "3091480",
       "key": "sword art online progressive barcarolle of froth box|unico|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-14901",
@@ -14109,7 +14109,7 @@
       "sourceEditionId": "3085188",
       "key": "sword art online progressive box|1|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-14901",
@@ -14120,7 +14120,7 @@
       "sourceEditionId": "3085189",
       "key": "sword art online progressive box|2|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-32720",
@@ -14131,7 +14131,7 @@
       "sourceEditionId": "3108131",
       "key": "takamine rimettiti le mutandine|1|magic press",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-32720",
@@ -14142,7 +14142,7 @@
       "sourceEditionId": "3108836",
       "key": "takamine rimettiti le mutandine variant|1|magic press",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-32720",
@@ -14153,7 +14153,7 @@
       "sourceEditionId": "3109024",
       "key": "takamine rimettiti le mutandine|2|magic press",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-32720",
@@ -14164,7 +14164,7 @@
       "sourceEditionId": "3109025",
       "key": "takamine rimettiti le mutandine variant|2|magic press",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-32720",
@@ -14175,7 +14175,7 @@
       "sourceEditionId": "3109789",
       "key": "takamine rimettiti le mutandine|3|magic press",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-32720",
@@ -14186,7 +14186,7 @@
       "sourceEditionId": "3109790",
       "key": "takamine rimettiti le mutandine variant|3|magic press",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-32720",
@@ -14197,7 +14197,7 @@
       "sourceEditionId": "3110153",
       "key": "takamine rimettiti le mutandine|4|magic press",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-32720",
@@ -14208,7 +14208,7 @@
       "sourceEditionId": "3110154",
       "key": "takamine rimettiti le mutandine variant|4|magic press",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-32720",
@@ -14219,7 +14219,7 @@
       "sourceEditionId": "3111259",
       "key": "takamine rimettiti le mutandine|5|magic press",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-32720",
@@ -14230,7 +14230,7 @@
       "sourceEditionId": "3111260",
       "key": "takamine rimettiti le mutandine variant|5|magic press",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-32720",
@@ -14241,7 +14241,7 @@
       "sourceEditionId": "3111931",
       "key": "takamine rimettiti le mutandine|6|magic press",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-32720",
@@ -14252,7 +14252,7 @@
       "sourceEditionId": "3111932",
       "key": "takamine rimettiti le mutandine variant|6|magic press",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-10908",
@@ -14263,7 +14263,7 @@
       "sourceEditionId": "3088801",
       "key": "tayu tayu nuova edizione|unico|magic press",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-27332",
@@ -14430,7 +14430,7 @@
       "sourceEditionId": "3107738",
       "key": "the dangers in my heart special edition|12|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-27332",
@@ -14454,7 +14454,7 @@
       "sourceEditionId": "3104896",
       "key": "the dungeon of black company starter pack|unico|saldapress",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-22091",
@@ -14478,7 +14478,7 @@
       "sourceEditionId": "3104973",
       "key": "the dungeon of black company variant exclusive|1|saldapress",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-22091",
@@ -14645,7 +14645,7 @@
       "sourceEditionId": "3086150",
       "key": "the quintessential quintuplets|11|jpop",
       "isbnStatus": "Edizione ambigua",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-22545",
@@ -14656,7 +14656,7 @@
       "sourceEditionId": "3086391",
       "key": "the quintessential quintuplets|12|jpop",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-22545",
@@ -14693,7 +14693,7 @@
       "sourceEditionId": "3096925",
       "key": "the tunnel to summer the exit of goodbyes|unico|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-37182",
@@ -14717,7 +14717,7 @@
       "sourceEditionId": "3095611",
       "key": "the tunnel to summer the exit of goodbyes ultramarine limited edition con box|1|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-37182",
@@ -14819,7 +14819,7 @@
       "sourceEditionId": "3091137",
       "key": "tsf monogatari|unico|magic press",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-36601",
@@ -14934,7 +14934,7 @@
       "sourceEditionId": "3089553",
       "key": "undead unluck variant|1|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-30685",
@@ -15023,7 +15023,7 @@
       "sourceEditionId": "3095046",
       "key": "undead unluck|8|panini comics",
       "isbnStatus": "Edizione ambigua",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-30685",
@@ -15034,7 +15034,7 @@
       "sourceEditionId": "3095903",
       "key": "undead unluck|9|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-30685",
@@ -15097,7 +15097,7 @@
       "sourceEditionId": "3100059",
       "key": "undead unluck|14|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-30685",
@@ -15264,7 +15264,7 @@
       "sourceEditionId": "1185177",
       "key": "urotsukidoji|1|d visual",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-11861",
@@ -15275,7 +15275,7 @@
       "sourceEditionId": "1185178",
       "key": "urotsukidoji|2|d visual",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-11861",
@@ -15286,7 +15286,7 @@
       "sourceEditionId": "1185173",
       "key": "urotsukidoji|3|d visual",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-11861",
@@ -15297,7 +15297,7 @@
       "sourceEditionId": "1185168",
       "key": "urotsukidoji|4|d visual",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-48421",
@@ -15308,7 +15308,7 @@
       "sourceEditionId": "3105338",
       "key": "uterus of the blackgoat|1|magic press",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-48421",
@@ -15319,7 +15319,7 @@
       "sourceEditionId": "3106721",
       "key": "uterus of the blackgoat|2|magic press",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-48421",
@@ -15330,7 +15330,7 @@
       "sourceEditionId": "3108771",
       "key": "uterus of the blackgoat|3|magic press",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-48421",
@@ -15341,7 +15341,7 @@
       "sourceEditionId": "3109798",
       "key": "uterus of the blackgoat|4|magic press",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-25563",
@@ -15417,7 +15417,7 @@
       "sourceEditionId": "3092926",
       "key": "uzaki chan wants to hang out|6|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-25563",
@@ -15519,7 +15519,7 @@
       "sourceEditionId": "2640854",
       "key": "video girl ai new edition|1|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-9576",
@@ -15530,7 +15530,7 @@
       "sourceEditionId": "2640855",
       "key": "video girl ai new edition|2|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-9576",
@@ -15541,7 +15541,7 @@
       "sourceEditionId": "2666322",
       "key": "video girl ai new edition|3|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-9576",
@@ -15552,7 +15552,7 @@
       "sourceEditionId": "2698933",
       "key": "video girl ai new edition|4|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-9576",
@@ -15563,7 +15563,7 @@
       "sourceEditionId": "2724831",
       "key": "video girl ai new edition|5|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-9576",
@@ -15574,7 +15574,7 @@
       "sourceEditionId": "2748565",
       "key": "video girl ai new edition|6|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-9576",
@@ -15585,7 +15585,7 @@
       "sourceEditionId": "2776210",
       "key": "video girl ai new edition|7|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-9576",
@@ -15596,7 +15596,7 @@
       "sourceEditionId": "2805329",
       "key": "video girl ai new edition|8|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-10226",
@@ -15607,7 +15607,7 @@
       "sourceEditionId": "2814465",
       "key": "video girl len new edition video girl ai new edition 9|unico|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-22961",
@@ -15943,7 +15943,7 @@
       "sourceEditionId": "2416691",
       "key": "yanagida kun e mizuno san odio e amore|1|magic press",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-14272",
@@ -15954,7 +15954,7 @@
       "sourceEditionId": "2577885",
       "key": "yanagida kun e mizuno san odio e amore|2|magic press",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-44021",
@@ -15991,7 +15991,7 @@
       "sourceEditionId": "3102108",
       "key": "yumeochi dreaming of falling for you variant|1|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-50159",
@@ -16002,7 +16002,7 @@
       "sourceEditionId": "3102109",
       "key": "yumeochi dreaming of falling for you limited edition|1|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-50159",
@@ -16065,7 +16065,7 @@
       "sourceEditionId": "3095588",
       "key": "yuri is my job pack|unico|star comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-33829",
@@ -16479,7 +16479,7 @@
       "sourceEditionId": "",
       "key": "blue lock variant world cup celebration|34|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-29091",
@@ -16490,7 +16490,7 @@
       "sourceEditionId": "",
       "key": "city hunter spin off la vita non troppo tranquilla di umibozu|3|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-29091",
@@ -16501,7 +16501,7 @@
       "sourceEditionId": "",
       "key": "city hunter spin off la vita non troppo tranquilla di umibozu|4|panini comics",
       "isbnStatus": "ISBN non verificabile",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00"
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00"
     },
     {
       "workId": "manga-ac-26055",
@@ -16822,7 +16822,7 @@
       "key": "witchcraft edizione da verificare|unico|magic press",
       "isbn": "",
       "isbnSource": "https://www.animeclick.it/manga/10561/witchcraft",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00",
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00",
       "isbnStatus": "ISBN non verificabile"
     },
     {
@@ -16894,7 +16894,7 @@
       "key": "golden boy ii|2|jpop",
       "isbn": "",
       "isbnSource": "",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00",
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00",
       "isbnStatus": "ISBN non verificabile"
     },
     {
@@ -16942,7 +16942,7 @@
       "key": "my dress up darling bisque doll|13|jpop",
       "isbn": "",
       "isbnSource": "",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00",
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00",
       "isbnStatus": "ISBN non verificabile"
     },
     {
@@ -17182,7 +17182,7 @@
       "key": "bocchi the rock|8|ishi publishing",
       "isbn": "",
       "isbnSource": "",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00",
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00",
       "isbnStatus": "ISBN non verificabile"
     },
     {
@@ -17206,7 +17206,7 @@
       "key": "golden boy|2|jpop",
       "isbn": "",
       "isbnSource": "",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00",
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00",
       "isbnStatus": "ISBN non verificabile"
     },
     {
@@ -17218,7 +17218,7 @@
       "key": "golden boy|3|jpop",
       "isbn": "",
       "isbnSource": "",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00",
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00",
       "isbnStatus": "ISBN non verificabile"
     },
     {
@@ -17230,7 +17230,7 @@
       "key": "shigahime|5|001 edizioni",
       "isbn": "",
       "isbnSource": "",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00",
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00",
       "isbnStatus": "ISBN non verificabile"
     },
     {
@@ -17254,7 +17254,7 @@
       "key": "silent mobius complete edition|12|magic press",
       "isbn": "",
       "isbnSource": "",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00",
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00",
       "isbnStatus": "ISBN non verificabile"
     },
     {
@@ -17266,7 +17266,7 @@
       "key": "greaseberries|4|magic press",
       "isbn": "",
       "isbnSource": "",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00",
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00",
       "isbnStatus": "ISBN non verificabile"
     },
     {
@@ -17278,7 +17278,7 @@
       "key": "il tenue colore della fine mission in the apocalypse|5|panini comics",
       "isbn": "",
       "isbnSource": "",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00",
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00",
       "isbnStatus": "ISBN non verificabile"
     },
     {
@@ -17842,7 +17842,7 @@
       "key": "touring after the apocalypse|1|yen press",
       "isbn": "",
       "isbnSource": "",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00",
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00",
       "isbnStatus": "ISBN non verificabile"
     },
     {
@@ -17854,7 +17854,7 @@
       "key": "touring after the apocalypse|2|yen press",
       "isbn": "",
       "isbnSource": "",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00",
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00",
       "isbnStatus": "ISBN non verificabile"
     },
     {
@@ -17866,7 +17866,7 @@
       "key": "touring after the apocalypse|3|yen press",
       "isbn": "",
       "isbnSource": "",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00",
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00",
       "isbnStatus": "ISBN non verificabile"
     },
     {
@@ -17878,7 +17878,7 @@
       "key": "touring after the apocalypse|4|yen press",
       "isbn": "",
       "isbnSource": "",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00",
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00",
       "isbnStatus": "ISBN non verificabile"
     },
     {
@@ -17890,7 +17890,7 @@
       "key": "touring after the apocalypse|5|yen press",
       "isbn": "",
       "isbnSource": "",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00",
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00",
       "isbnStatus": "ISBN non verificabile"
     },
     {
@@ -17902,7 +17902,7 @@
       "key": "touring after the apocalypse|6|yen press",
       "isbn": "",
       "isbnSource": "",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00",
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00",
       "isbnStatus": "ISBN non verificabile"
     },
     {
@@ -18154,7 +18154,7 @@
       "key": "due come noi|1|goen",
       "isbn": "",
       "isbnSource": "",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00",
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00",
       "isbnStatus": "ISBN non verificabile"
     },
     {
@@ -18166,7 +18166,7 @@
       "key": "due come noi|2|goen",
       "isbn": "",
       "isbnSource": "",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00",
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00",
       "isbnStatus": "ISBN non verificabile"
     },
     {
@@ -18178,7 +18178,7 @@
       "key": "due come noi|3|goen",
       "isbn": "",
       "isbnSource": "",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00",
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00",
       "isbnStatus": "ISBN non verificabile"
     },
     {
@@ -18190,7 +18190,7 @@
       "key": "due come noi|4|goen",
       "isbn": "",
       "isbnSource": "",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00",
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00",
       "isbnStatus": "ISBN non verificabile"
     },
     {
@@ -18202,7 +18202,7 @@
       "key": "due come noi|5|goen",
       "isbn": "",
       "isbnSource": "",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00",
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00",
       "isbnStatus": "ISBN non verificabile"
     },
     {
@@ -18214,7 +18214,7 @@
       "key": "due come noi|6|goen",
       "isbn": "",
       "isbnSource": "",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00",
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00",
       "isbnStatus": "ISBN non verificabile"
     },
     {
@@ -18226,7 +18226,7 @@
       "key": "due come noi|7|goen",
       "isbn": "",
       "isbnSource": "",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00",
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00",
       "isbnStatus": "ISBN non verificabile"
     },
     {
@@ -18238,7 +18238,7 @@
       "key": "due come noi|8|goen",
       "isbn": "",
       "isbnSource": "",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00",
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00",
       "isbnStatus": "ISBN non verificabile"
     },
     {
@@ -18250,7 +18250,7 @@
       "key": "due come noi|9|goen",
       "isbn": "",
       "isbnSource": "",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00",
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00",
       "isbnStatus": "ISBN non verificabile"
     },
     {
@@ -18262,7 +18262,7 @@
       "key": "due come noi|10|goen",
       "isbn": "",
       "isbnSource": "",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00",
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00",
       "isbnStatus": "ISBN non verificabile"
     },
     {
@@ -18274,7 +18274,7 @@
       "key": "due come noi|11|goen",
       "isbn": "",
       "isbnSource": "",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00",
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00",
       "isbnStatus": "ISBN non verificabile"
     },
     {
@@ -18286,7 +18286,7 @@
       "key": "due come noi|12|goen",
       "isbn": "",
       "isbnSource": "",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00",
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00",
       "isbnStatus": "ISBN non verificabile"
     },
     {
@@ -18298,7 +18298,7 @@
       "key": "due come noi|13|goen",
       "isbn": "",
       "isbnSource": "",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00",
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00",
       "isbnStatus": "ISBN non verificabile"
     },
     {
@@ -18310,7 +18310,7 @@
       "key": "due come noi|14|goen",
       "isbn": "",
       "isbnSource": "",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00",
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00",
       "isbnStatus": "ISBN non verificabile"
     },
     {
@@ -18322,7 +18322,7 @@
       "key": "due come noi|15|goen",
       "isbn": "",
       "isbnSource": "",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00",
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00",
       "isbnStatus": "ISBN non verificabile"
     },
     {
@@ -18334,7 +18334,7 @@
       "key": "due come noi|16|goen",
       "isbn": "",
       "isbnSource": "",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00",
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00",
       "isbnStatus": "ISBN non verificabile"
     },
     {
@@ -18346,7 +18346,7 @@
       "key": "due come noi|17|goen",
       "isbn": "",
       "isbnSource": "",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00",
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00",
       "isbnStatus": "ISBN non verificabile"
     },
     {
@@ -18358,7 +18358,7 @@
       "key": "due come noi|18|goen",
       "isbn": "",
       "isbnSource": "",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00",
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00",
       "isbnStatus": "ISBN non verificabile"
     },
     {
@@ -18370,7 +18370,7 @@
       "key": "due come noi|19|goen",
       "isbn": "",
       "isbnSource": "",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00",
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00",
       "isbnStatus": "ISBN non verificabile"
     },
     {
@@ -18382,7 +18382,7 @@
       "key": "due come noi|20|goen",
       "isbn": "",
       "isbnSource": "",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00",
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00",
       "isbnStatus": "ISBN non verificabile"
     },
     {
@@ -18394,7 +18394,7 @@
       "key": "due come noi|21|goen",
       "isbn": "",
       "isbnSource": "",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00",
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00",
       "isbnStatus": "ISBN non verificabile"
     },
     {
@@ -18406,7 +18406,7 @@
       "key": "due come noi|22|goen",
       "isbn": "",
       "isbnSource": "",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00",
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00",
       "isbnStatus": "ISBN non verificabile"
     },
     {
@@ -18418,7 +18418,7 @@
       "key": "due come noi|23|goen",
       "isbn": "",
       "isbnSource": "",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00",
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00",
       "isbnStatus": "ISBN non verificabile"
     },
     {
@@ -18430,7 +18430,7 @@
       "key": "due come noi|24|goen",
       "isbn": "",
       "isbnSource": "",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00",
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00",
       "isbnStatus": "ISBN non verificabile"
     },
     {
@@ -18442,7 +18442,7 @@
       "key": "due come noi|25|goen",
       "isbn": "",
       "isbnSource": "",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00",
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00",
       "isbnStatus": "ISBN non verificabile"
     },
     {
@@ -18454,7 +18454,7 @@
       "key": "due come noi|26|goen",
       "isbn": "",
       "isbnSource": "",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00",
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00",
       "isbnStatus": "ISBN non verificabile"
     },
     {
@@ -18466,7 +18466,7 @@
       "key": "due come noi|27|goen",
       "isbn": "",
       "isbnSource": "",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00",
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00",
       "isbnStatus": "ISBN non verificabile"
     },
     {
@@ -18478,7 +18478,7 @@
       "key": "due come noi|28|goen",
       "isbn": "",
       "isbnSource": "",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00",
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00",
       "isbnStatus": "ISBN non verificabile"
     },
     {
@@ -18490,7 +18490,7 @@
       "key": "due come noi|29|goen",
       "isbn": "",
       "isbnSource": "",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00",
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00",
       "isbnStatus": "ISBN non verificabile"
     },
     {
@@ -18502,7 +18502,7 @@
       "key": "due come noi|30|goen",
       "isbn": "",
       "isbnSource": "",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00",
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00",
       "isbnStatus": "ISBN non verificabile"
     },
     {
@@ -18514,7 +18514,7 @@
       "key": "due come noi|31|goen",
       "isbn": "",
       "isbnSource": "",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00",
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00",
       "isbnStatus": "ISBN non verificabile"
     },
     {
@@ -18526,7 +18526,7 @@
       "key": "due come noi|32|goen",
       "isbn": "",
       "isbnSource": "",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00",
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00",
       "isbnStatus": "ISBN non verificabile"
     },
     {
@@ -18538,7 +18538,7 @@
       "key": "due come noi|33|goen",
       "isbn": "",
       "isbnSource": "",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00",
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00",
       "isbnStatus": "ISBN non verificabile"
     },
     {
@@ -18550,7 +18550,7 @@
       "key": "due come noi|34|goen",
       "isbn": "",
       "isbnSource": "",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00",
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00",
       "isbnStatus": "ISBN non verificabile"
     },
     {
@@ -18562,7 +18562,7 @@
       "key": "due come noi|35|goen",
       "isbn": "",
       "isbnSource": "",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00",
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00",
       "isbnStatus": "ISBN non verificabile"
     },
     {
@@ -18574,7 +18574,7 @@
       "key": "due come noi|36|goen",
       "isbn": "",
       "isbnSource": "",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00",
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00",
       "isbnStatus": "ISBN non verificabile"
     },
     {
@@ -18586,7 +18586,7 @@
       "key": "due come noi|37|goen",
       "isbn": "",
       "isbnSource": "",
-      "isbnCheckedAt": "2026-11-30T17:21:34.784870+00:00",
+      "isbnCheckedAt": "2026-12-02T00:14:58.859960+00:00",
       "isbnStatus": "ISBN non verificabile"
     },
     {

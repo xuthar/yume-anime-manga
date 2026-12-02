@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T18:21:33.212498+01:00",
+  "updatedAt": "2026-12-02T01:14:57.468108+01:00",
   "timezone": "Europe/Rome",
   "sources": [
     {
@@ -7,7 +7,7 @@
       "name": "AnimeClick · manga IT",
       "url": "https://www.animeclick.it/calendario-manga",
       "language": "IT",
-      "checkedAt": "2026-11-30T18:21:33.212498+01:00",
+      "checkedAt": "2026-12-02T01:14:57.468108+01:00",
       "status": "ok"
     },
     {
@@ -15,7 +15,7 @@
       "name": "AnimeClick · novel IT",
       "url": "https://www.animeclick.it/calendario-novel",
       "language": "IT",
-      "checkedAt": "2026-11-30T18:21:33.212498+01:00",
+      "checkedAt": "2026-12-02T01:14:57.468108+01:00",
       "status": "ok"
     },
     {
@@ -23,7 +23,7 @@
       "name": "Seven Seas · EN",
       "url": "https://sevenseasentertainment.com/release-dates/",
       "language": "EN",
-      "checkedAt": "2026-11-30T18:21:33.212498+01:00",
+      "checkedAt": "2026-12-02T01:14:57.468108+01:00",
       "status": "ok"
     },
     {
@@ -31,7 +31,7 @@
       "name": "Yen Press · EN",
       "url": "https://yenpress.com/calendar",
       "language": "EN",
-      "checkedAt": "2026-11-30T18:21:33.212498+01:00",
+      "checkedAt": "2026-12-02T01:14:57.468108+01:00",
       "status": "ok"
     },
     {
@@ -39,7 +39,7 @@
       "name": "J-Novel Club · ebook EN",
       "url": "https://j-novel.club/calendar",
       "language": "EN",
-      "checkedAt": "2026-11-30T18:21:33.212498+01:00",
+      "checkedAt": "2026-12-02T01:14:57.468108+01:00",
       "status": "ok"
     }
   ],
@@ -7082,6 +7082,17 @@
     },
     {
       "date": "2026-12-01",
+      "title": "Bocchi the Rock!, Vol. 8",
+      "series": "Bocchi the Rock!, Vol. 8",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9798855440362-bocchi-the-rock-vol-8",
+      "sourceId": "yen-press"
+    },
+    {
+      "date": "2026-12-01",
       "title": "History of the Kingdom of Orcsen: How the Barbarian Orcish Nation Came to Burn Down the Peaceful Elfland (Light Novel) Vol. 2",
       "series": "History of the Kingdom of Orcsen: How the Barbarian Orcish Nation Came to Burn Down the Peaceful Elfland (Light Novel) Vol. 2",
       "publisher": "Seven Seas",
@@ -7151,6 +7162,17 @@
       "isbn": "979-8-89765-226-6",
       "url": "https://sevenseasentertainment.com/books/magic-maker-how-to-create-magic-in-another-world-light-novel-vol-3/",
       "sourceId": "seven-seas"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Meiji-Era Master-and-Servant Tungsten, Vol. 1",
+      "series": "Meiji-Era Master-and-Servant Tungsten, Vol. 1",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9798855436488-meiji-era-master-and-servant-tungsten-vol-1",
+      "sourceId": "yen-press"
     },
     {
       "date": "2026-12-01",
@@ -7309,6 +7331,17 @@
     },
     {
       "date": "2026-12-01",
+      "title": "Trinity Seven, Vol. 33: The Seven Magicians",
+      "series": "Trinity Seven, Vol. 33: The Seven Magicians",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9798855438536-trinity-seven-vol-33",
+      "sourceId": "yen-press"
+    },
+    {
+      "date": "2026-12-01",
       "title": "Uesugi-kun Wants to Quit Being a Girl Vol. 2",
       "series": "Uesugi-kun Wants to Quit Being a Girl Vol. 2",
       "publisher": "Seven Seas",
@@ -7411,6 +7444,116 @@
       "sourceId": "j-novel-club"
     },
     {
+      "date": "2026-12-02",
+      "title": "Frieren - Oltre la fine del viaggio Limited Edition 1",
+      "series": "Frieren - Oltre la fine del viaggio",
+      "publisher": "JPOP",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113223/frieren-oltre-la-fine-del-viaggio-limited-edition",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Jaadugar - A Witch in Mongolia 6",
+      "series": "Jaadugar - A Witch in Mongolia",
+      "publisher": "JPOP",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3111885/jaadugar-a-witch-in-mongolia",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Kowloon Generic Romance 12",
+      "series": "Kowloon Generic Romance",
+      "publisher": "JPOP",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3111619/kowloon-generic-romance",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Kowloon Generic Romance Variant 12",
+      "series": "Kowloon Generic Romance",
+      "publisher": "JPOP",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3112503/kowloon-generic-romance-variant",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "La voce della strada 7",
+      "series": "La voce della strada",
+      "publisher": "JPOP",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3112706/la-voce-della-strada",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Miriam Blue",
+      "series": "Miriam Blue",
+      "publisher": "Sprea Editori",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3112769/miriam-blue",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Omori 2",
+      "series": "Omori",
+      "publisher": "JPOP",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113247/omori",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Rent a Girlfriend 35",
+      "series": "Rent a Girlfriend",
+      "publisher": "JPOP",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3112426/rent-a-girlfriend",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Tatari 9",
+      "series": "Tatari",
+      "publisher": "JPOP",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3112740/tatari",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "The Fragrant Flower Blooms With Dignity 15",
+      "series": "The Fragrant Flower Blooms With Dignity",
+      "publisher": "JPOP",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3112431/the-fragrant-flower-blooms-with-dignity",
+      "sourceId": "animeclick-manga"
+    },
+    {
       "date": "2026-12-03",
       "title": "After-School Dungeon Diver: Level Grinding in Another World Volume 6",
       "series": "After-School Dungeon Diver: Level Grinding in Another World",
@@ -7445,6 +7588,226 @@
       "sourceId": "seven-seas"
     },
     {
+      "date": "2026-12-03",
+      "title": "Campfire Cooking 9",
+      "series": "Campfire Cooking",
+      "publisher": "Magic Press",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113333/campfire-cooking",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Dororo e Hyakkimaru - La Leggenda 13",
+      "series": "Dororo e Hyakkimaru - La Leggenda",
+      "publisher": "Panini Comics",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3112334/dororo-e-hyakkimaru-la-leggenda",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Jinmen 13",
+      "series": "Jinmen",
+      "publisher": "001 Edizioni",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3112776/jinmen",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Kago’s Archive 2 – Strange Collection Box",
+      "series": "",
+      "publisher": "001 Edizioni",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113198/kagos-archive-2-strange-collection-box",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Kago’s Archive 2 – Strange Collection Box Variant",
+      "series": "",
+      "publisher": "001 Edizioni",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113199/kagos-archive-2-strange-collection-box-variant",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Lavanderia Minato - Wash my Heart! 6",
+      "series": "Lavanderia Minato - Wash my Heart!",
+      "publisher": "Panini Comics",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3112360/lavanderia-minato-wash-my-heart",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Le due facce di Tamon 12",
+      "series": "Le due facce di Tamon",
+      "publisher": "Magic Press",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113332/le-due-facce-di-tamon",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Nana Deluxe Honey Edition 2",
+      "series": "Nana",
+      "publisher": "Panini Comics",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3112308/nana-deluxe-honey-edition",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Nana Deluxe Punk Edition 2",
+      "series": "Nana",
+      "publisher": "Panini Comics",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3112309/nana-deluxe-punk-edition",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Naruto Color New Edition 23",
+      "series": "Naruto",
+      "publisher": "Panini Comics",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3112313/naruto-color-new-edition",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Nine Peaks 3",
+      "series": "Nine Peaks",
+      "publisher": "Magic Press",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113331/nine-peaks",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Otherside Picnic 16",
+      "series": "Otherside Picnic",
+      "publisher": "Panini Comics",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3112335/otherside-picnic",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Uncle From Another World 15",
+      "series": "Uncle From Another World",
+      "publisher": "Panini Comics",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3112350/uncle-from-another-world",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Il vicolo della giovinezza 1",
+      "series": "Il vicolo della giovinezza",
+      "publisher": "Coconino Press",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3112678/il-vicolo-della-giovinezza",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Il vicolo della giovinezza 2",
+      "series": "Il vicolo della giovinezza",
+      "publisher": "Coconino Press",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3112679/il-vicolo-della-giovinezza",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Il vicolo della giovinezza Cofanetto",
+      "series": "Il vicolo della giovinezza",
+      "publisher": "Coconino Press",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113210/il-vicolo-della-giovinezza-cofanetto",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Il vicolo della giovinezza Variant 1",
+      "series": "Il vicolo della giovinezza",
+      "publisher": "Coconino Press",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113208/il-vicolo-della-giovinezza-variant",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Il vicolo della giovinezza Variant 2",
+      "series": "Il vicolo della giovinezza",
+      "publisher": "Coconino Press",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113209/il-vicolo-della-giovinezza-variant",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "86--EIGHTY-SIX, Vol. 14 (light novel): Paint It Black",
+      "series": "86--EIGHTY-SIX, Vol. 14 (light novel): Paint It Black",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9798855438239-86-eighty-six-vol-14-light-novel",
+      "sourceId": "yen-press"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Accel World, Vol. 28 (light novel): Goddess of the Night",
+      "series": "Accel World, Vol. 28 (light novel): Goddess of the Night",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9798855438253-accel-world-vol-28-light-novel",
+      "sourceId": "yen-press"
+    },
+    {
       "date": "2026-12-08",
       "title": "BOSS, BXTCH, BABY Vol. 4",
       "series": "BOSS, BXTCH, BABY Vol. 4",
@@ -7470,6 +7833,28 @@
     },
     {
       "date": "2026-12-08",
+      "title": "Bride of the Barrier Master, Vol. 5",
+      "series": "Bride of the Barrier Master, Vol. 5",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9798855430363-bride-of-the-barrier-master-vol-5",
+      "sourceId": "yen-press"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Classroom for Heroes, Vol. 7",
+      "series": "Classroom for Heroes, Vol. 7",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9798855439748-classroom-for-heroes-vol-7",
+      "sourceId": "yen-press"
+    },
+    {
+      "date": "2026-12-08",
       "title": "DOGGO Vol. 3",
       "series": "DOGGO Vol. 3",
       "publisher": "Seven Seas",
@@ -7479,6 +7864,17 @@
       "isbn": "979-8-89765-545-8",
       "url": "https://sevenseasentertainment.com/books/doggo-vol-3/",
       "sourceId": "seven-seas"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Date A Live, Vol. 17 (light novel): Ragnarok Kurumi",
+      "series": "Date A Live, Vol. 17 (light novel): Ragnarok Kurumi",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9781975372453-date-a-live-vol-17-light-novel",
+      "sourceId": "yen-press"
     },
     {
       "date": "2026-12-08",
@@ -7530,6 +7926,17 @@
     },
     {
       "date": "2026-12-08",
+      "title": "From Villainess to Healer: Volume 1 (Light Novel)",
+      "series": "From Villainess to Healer: Volume 1 (Light Novel)",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9781718329164-from-villainess-to-healer-volume-1-light-novel",
+      "sourceId": "yen-press"
+    },
+    {
+      "date": "2026-12-08",
       "title": "Golden Assistant: Jinpai Zhuli (Novel) Vol. 1",
       "series": "Golden Assistant: Jinpai Zhuli (Novel) Vol. 1",
       "publisher": "Seven Seas",
@@ -7539,6 +7946,17 @@
       "isbn": "979-8-89863-468-1",
       "url": "https://sevenseasentertainment.com/books/golden-assistant-jinpai-zhuli-novel-vol-1/",
       "sourceId": "seven-seas"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Haibara's Teenage New Game+: Volume 1 (Light Novel)",
+      "series": "Haibara's Teenage New Game+: Volume 1 (Light Novel)",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9781718317901-haibara-s-teenage-new-game-volume-1-light-novel",
+      "sourceId": "yen-press"
     },
     {
       "date": "2026-12-08",
@@ -7626,6 +8044,17 @@
     },
     {
       "date": "2026-12-08",
+      "title": "Isekai Tensei: Recruited to Another World: Volume 9 (Manga)",
+      "series": "Isekai Tensei: Recruited to Another World: Volume 9 (Manga)",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9781718360464-isekai-tensei-recruited-to-another-world-volume-9-manga",
+      "sourceId": "yen-press"
+    },
+    {
+      "date": "2026-12-08",
       "title": "It Takes More Than a Pretty Face to Fall in Love Vol. 8",
       "series": "It Takes More Than a Pretty Face to Fall in Love Vol. 8",
       "publisher": "Seven Seas",
@@ -7671,6 +8100,17 @@
       "isbn": "979-8-89561-376-4",
       "url": "https://sevenseasentertainment.com/books/lout-of-counts-family-novel-vol-10/",
       "sourceId": "seven-seas"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Mafia (light novel)",
+      "series": "Mafia (light novel)",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9798855444711-mafia-light-novel",
+      "sourceId": "yen-press"
     },
     {
       "date": "2026-12-08",
@@ -7722,6 +8162,28 @@
     },
     {
       "date": "2026-12-08",
+      "title": "My Quiet Blacksmith Life in Another World: Volume 11 (Light Novel)",
+      "series": "My Quiet Blacksmith Life in Another World: Volume 11 (Light Novel)",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9781718345294-my-quiet-blacksmith-life-in-another-world-volume-11-light-novel",
+      "sourceId": "yen-press"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "My Quiet Blacksmith Life in Another World: Volume 5 (Manga)",
+      "series": "My Quiet Blacksmith Life in Another World: Volume 5 (Manga)",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9781718320741-my-quiet-blacksmith-life-in-another-world-volume-5-manga",
+      "sourceId": "yen-press"
+    },
+    {
+      "date": "2026-12-08",
       "title": "Panguan: The Twelfth Gate (Novel) Vol. 2",
       "series": "Panguan: The Twelfth Gate (Novel) Vol. 2",
       "publisher": "Seven Seas",
@@ -7731,6 +8193,28 @@
       "isbn": "979-8-89765-415-4",
       "url": "https://sevenseasentertainment.com/books/panguan-the-twelfth-gate-novel-vol-2/",
       "sourceId": "seven-seas"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Playful Relationships, Vol. 1",
+      "series": "Playful Relationships, Vol. 1",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9798855436280-playful-relationships-vol-1",
+      "sourceId": "yen-press"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Re:ZERO -Starting Life in Another World-, Vol. 30 (light novel)",
+      "series": "Re:ZERO -Starting Life in Another World-, Vol. 30 (light novel)",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9781975378561-re-starting-life-in-another-world-vol-30-light-novel",
+      "sourceId": "yen-press"
     },
     {
       "date": "2026-12-08",
@@ -7770,6 +8254,17 @@
     },
     {
       "date": "2026-12-08",
+      "title": "Shino & Ren: Future, Vol. 1 (light novel)",
+      "series": "Shino & Ren: Future, Vol. 1 (light novel)",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9798855431186-shino-ren-future-vol-1-light-novel",
+      "sourceId": "yen-press"
+    },
+    {
+      "date": "2026-12-08",
       "title": "Skip and Loafer Box Set (Vol. 1-5)",
       "series": "Skip and Loafer Box Set (Vol. 1-5)",
       "publisher": "Seven Seas",
@@ -7794,6 +8289,17 @@
     },
     {
       "date": "2026-12-08",
+      "title": "Tale of the Wizrain Kingdom: The Nation’s Dragon Guardian Is Reborn as a Downtrodden Young Lady, Vol. 1 (light novel)",
+      "series": "Tale of the Wizrain Kingdom: The Nation’s Dragon Guardian Is Reborn as a Downtrodden Young Lady, Vol. 1 (light novel)",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9798855435214-tale-of-the-wizrain-kingdom-the-nation-s-dragon-guardian-is-reborn-as-a-downtrodden-young-lady-vol-1-light-novel",
+      "sourceId": "yen-press"
+    },
+    {
+      "date": "2026-12-08",
       "title": "The Death Defying Princess Creates a Yuri Harem to Survive Vol. 2",
       "series": "The Death Defying Princess Creates a Yuri Harem to Survive Vol. 2",
       "publisher": "Seven Seas",
@@ -7806,6 +8312,17 @@
     },
     {
       "date": "2026-12-08",
+      "title": "The Despicable Duke Settles His Affairs",
+      "series": "The Despicable Duke Settles His Affairs",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9781718307971-the-despicable-duke-settles-his-affairs",
+      "sourceId": "yen-press"
+    },
+    {
+      "date": "2026-12-08",
       "title": "The Ideal Sponger Life Vol. 23",
       "series": "The Ideal Sponger Life Vol. 23",
       "publisher": "Seven Seas",
@@ -7815,6 +8332,17 @@
       "isbn": "979-8-89765-549-6",
       "url": "https://sevenseasentertainment.com/books/the-ideal-sponger-life-vol-23/",
       "sourceId": "seven-seas"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "The Immortal Witch Would Sacrifice Ten Thousand Lives to Fulfill a Simple Wish (light novel)",
+      "series": "The Immortal Witch Would Sacrifice Ten Thousand Lives to Fulfill a Simple Wish (light novel)",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9798855433449-the-immortal-witch-would-sacrifice-ten-thousand-lives-to-fulfill-a-simple-wish-light-novel",
+      "sourceId": "yen-press"
     },
     {
       "date": "2026-12-08",
@@ -7866,6 +8394,17 @@
     },
     {
       "date": "2026-12-08",
+      "title": "The Water Magician: Arc 1 Volume 4 (Light Novel)",
+      "series": "The Water Magician: Arc 1 Volume 4 (Light Novel)",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9781718337015-the-water-magician-arc-1-volume-4-light-novel",
+      "sourceId": "yen-press"
+    },
+    {
+      "date": "2026-12-08",
       "title": "The Wicked Princess and Her Twelve Eyes: The Legendary Villainess and Her Elite Assassins (Manga) Vol. 1",
       "series": "The Wicked Princess and Her Twelve Eyes: The Legendary Villainess and Her Elite Assassins (Manga) Vol. 1",
       "publisher": "Seven Seas",
@@ -7878,6 +8417,17 @@
     },
     {
       "date": "2026-12-08",
+      "title": "The World's Strongest Rearguard: Labyrinth Country's Novice Seeker, Vol. 9 (light novel)",
+      "series": "The World's Strongest Rearguard: Labyrinth Country's Novice Seeker, Vol. 9 (light novel)",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9798855437973-the-world-s-strongest-rearguard-labyrinth-country-s-novice-seeker-vol-9-light-novel",
+      "sourceId": "yen-press"
+    },
+    {
+      "date": "2026-12-08",
       "title": "Trapezium (Light Novel)",
       "series": "Trapezium (Light Novel)",
       "publisher": "Seven Seas",
@@ -7887,6 +8437,17 @@
       "isbn": "979-8-89863-506-0",
       "url": "https://sevenseasentertainment.com/books/trapezium-light-novel/",
       "sourceId": "seven-seas"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Wistoria: Wand and Sword—GrimoActa, Vol. 1 (light novel): Tears of Beginning",
+      "series": "Wistoria: Wand and Sword—GrimoActa, Vol. 1 (light novel): Tears of Beginning",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9798855419665-wistoria-wand-and-sword-grimoacta-vol-1-light-novel",
+      "sourceId": "yen-press"
     },
     {
       "date": "2026-12-08",
@@ -7934,6 +8495,369 @@
       "sourceId": "j-novel-club"
     },
     {
+      "date": "2026-12-09",
+      "title": "100 storie dell'orrore prima di morire 6",
+      "series": "100 storie dell'orrore prima di morire",
+      "publisher": "JPOP",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3112397/100-storie-dellorrore-prima-di-morire",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "City Hunter Double Edged – Short Stories",
+      "series": "City Hunter Double Edged – Il tempo dei ciliegi",
+      "publisher": "JPOP",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3112912/city-hunter-double-edged-short-stories",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Compendio malefico sulla decadenza della sessualità",
+      "series": "Compendio malefico sulla decadenza della sessualità",
+      "publisher": "In Your Face Comix",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3112655/compendio-malefico-sulla-decadenza-della-sessualit%C3%A0",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Count Tachibana 4",
+      "series": "Count Tachibana",
+      "publisher": "Jundo",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3112665/count-tachibana",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Elixir of the Sun 2",
+      "series": "Elixir of the Sun",
+      "publisher": "Jundo",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3112663/elixir-of-the-sun",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "F. Compo 1",
+      "series": "F. Compo",
+      "publisher": "JPOP",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3112906/f.-compo",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "F. Compo Variant 1",
+      "series": "F. Compo",
+      "publisher": "JPOP",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3112909/f.-compo-variant",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Girls, Boys & Guns Starter Pack",
+      "series": "City Hunter Double Edged – Il tempo dei ciliegi",
+      "publisher": "JPOP",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113257/girls-boys-guns-starter-pack",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Gon - Nuova edizione 2",
+      "series": "Gon",
+      "publisher": "JPOP",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3112447/gon-nuova-edizione",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Il monologo della speziale 2",
+      "series": "Il monologo della speziale",
+      "publisher": "JPOP",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113236/il-monologo-della-speziale",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Le 100 ragazze che ti amano tanto tanto tanto tanto tanto 23",
+      "series": "Le 100 ragazze che ti amano tanto tanto tanto tanto tanto",
+      "publisher": "JPOP",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3111623/le-100-ragazze-che-ti-amano-tanto-tanto-tanto-tanto-tanto",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Metaphor: ReFantazio 1",
+      "series": "Metaphor: ReFantazio",
+      "publisher": "JPOP",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113246/metaphor-refantazio",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Skip & Loafer 13",
+      "series": "Skip & Loafer",
+      "publisher": "JPOP",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3111893/skip-loafer",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "10 cose che voglio fare prima dei 40 anni 3",
+      "series": "10 cose che voglio fare prima dei 40 anni",
+      "publisher": "Panini Comics",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113055/10-cose-che-voglio-fare-prima-dei-40-anni",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Arte 22",
+      "series": "Arte",
+      "publisher": "Panini Comics",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113066/arte",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Asura's Verdict 2",
+      "series": "Asura's Verdict",
+      "publisher": "Panini Comics",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113026/asuras-verdict",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Blue Exorcist 34",
+      "series": "Blue Exorcist",
+      "publisher": "Panini Comics",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113064/blue-exorcist",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Blue Lock 36",
+      "series": "Blue Lock",
+      "publisher": "Panini Comics",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113034/blue-lock",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Clevatess 11",
+      "series": "Clevatess",
+      "publisher": "Panini Comics",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113052/clevatess",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Demon Slave 21",
+      "series": "Demon Slave",
+      "publisher": "Panini Comics",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113060/demon-slave",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Drama Queen 4",
+      "series": "Drama Queen",
+      "publisher": "Panini Comics",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113031/drama-queen",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Jujutsu Kaisen - Sorcery Fight Modulo 2",
+      "series": "Jujutsu Kaisen - Sorcery Fight Modulo",
+      "publisher": "Panini Comics",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113024/jujutsu-kaisen-sorcery-fight-modulo",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Kindergarten Wars 14",
+      "series": "Kindergarten Wars",
+      "publisher": "Panini Comics",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113059/kindergarten-wars",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "L'Attacco dei Giganti - Before the Fall - Colossal Edition 5",
+      "series": "L'Attacco dei Giganti - Before the Fall",
+      "publisher": "Panini Comics",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113042/lattacco-dei-giganti-before-the-fall-colossal-edition",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "L'amore al tempo dei social 13",
+      "series": "L'amore al tempo dei social",
+      "publisher": "Magic Press",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113334/lamore-al-tempo-dei-social",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Naruto Color New Edition 24",
+      "series": "Naruto",
+      "publisher": "Panini Comics",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113037/naruto-color-new-edition",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Saga of Tanya the Evil 34",
+      "series": "Saga of Tanya the Evil",
+      "publisher": "Panini Comics",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113069/saga-of-tanya-the-evil",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Sakamoto Days 27",
+      "series": "Sakamoto Days",
+      "publisher": "Panini Comics",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113035/sakamoto-days",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Sakamoto Days Variant 27",
+      "series": "Sakamoto Days",
+      "publisher": "Panini Comics",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113036/sakamoto-days-variant",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Sense 14",
+      "series": "Sense.",
+      "publisher": "Magic Press",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113337/sense",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Sense Variant 14",
+      "series": "Sense.",
+      "publisher": "Magic Press",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113338/sense-variant",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "The Elusive Samurai 23",
+      "series": "The Elusive Samurai",
+      "publisher": "Panini Comics",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113062/the-elusive-samurai",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Unintentional Love Story 5",
+      "series": "Unintentional Love Story",
+      "publisher": "Magic Press",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113335/unintentional-love-story",
+      "sourceId": "animeclick-manga"
+    },
+    {
       "date": "2026-12-11",
       "title": "Reborn to Reign: Imposing My Rules with My Mastery of Magic Volume 2",
       "series": "Reborn to Reign: Imposing My Rules with My Mastery of Magic",
@@ -7956,6 +8880,61 @@
       "sourceId": "j-novel-club"
     },
     {
+      "date": "2026-12-14",
+      "title": "Antengai - Archivi di illusioni",
+      "series": "Antengai - Archivi di illusioni",
+      "publisher": "Xpublishing",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3111799/antengai-archivi-di-illusioni",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Jyoshikohei - Mecha guerriere d'assalto 3",
+      "series": "Jyoshikohei - Mecha guerriere d'assalto",
+      "publisher": "Xpublishing",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3111909/jyoshikohei-mecha-guerriere-dassalto",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Love Me Knight - Kiss Me Licia Full Color 7",
+      "series": "Love Me Knight - Kiss me Licia",
+      "publisher": "Xpublishing",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3112681/love-me-knight-kiss-me-licia-full-color",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Love Me Knight - Kiss Me Licia Full Color Variant 7",
+      "series": "Love Me Knight - Kiss me Licia",
+      "publisher": "Xpublishing",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3112680/love-me-knight-kiss-me-licia-full-color-variant",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Love Me Knight - Kiss me Licia Cofanetto vuoto",
+      "series": "Love Me Knight - Kiss me Licia",
+      "publisher": "Xpublishing",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3112682/love-me-knight-kiss-me-licia-cofanetto-vuoto",
+      "sourceId": "animeclick-manga"
+    },
+    {
       "date": "2026-12-15",
       "title": "A Ninja and an Assassin Under One Roof Vol. 5",
       "series": "A Ninja and an Assassin Under One Roof Vol. 5",
@@ -7969,6 +8948,61 @@
     },
     {
       "date": "2026-12-15",
+      "title": "A Pen, Handcuffs, and a Common-Law Marriage, Vol. 3",
+      "series": "A Pen, Handcuffs, and a Common-Law Marriage, Vol. 3",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9798855417951-a-pen-handcuffs-and-a-common-law-marriage-vol-3",
+      "sourceId": "yen-press"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "After-School Duty, Vol. 1",
+      "series": "After-School Duty, Vol. 1",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9798855432763-after-school-duty-vol-1",
+      "sourceId": "yen-press"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "After-school Hanako-kun, Vol. 2",
+      "series": "After-school Hanako-kun, Vol. 2",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9798855439847-after-school-hanako-kun-vol-2",
+      "sourceId": "yen-press"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Ako and Bambi, Vol. 8",
+      "series": "Ako and Bambi, Vol. 8",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9798855403350-ako-and-bambi-vol-8",
+      "sourceId": "yen-press"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Alma-chan Wants to Be a Family!, Vol. 1",
+      "series": "Alma-chan Wants to Be a Family!, Vol. 1",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9798855432343-alma-chan-wants-to-be-a-family-vol-1",
+      "sourceId": "yen-press"
+    },
+    {
+      "date": "2026-12-15",
       "title": "An Ordinary Guy’s Crazy Modern Dungeon Survival! (Manga) Vol. 1",
       "series": "An Ordinary Guy’s Crazy Modern Dungeon Survival! (Manga) Vol. 1",
       "publisher": "Seven Seas",
@@ -7978,6 +9012,61 @@
       "isbn": "979-8-89863-544-2",
       "url": "https://sevenseasentertainment.com/books/an-ordinary-guys-crazy-modern-dungeon-survival-manga-vol-1/",
       "sourceId": "seven-seas"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Battle Royale Deluxe Edition, Vol. 3",
+      "series": "Battle Royale Deluxe Edition, Vol. 3",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9798855431483-battle-royale-deluxe-edition-vol-3",
+      "sourceId": "yen-press"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Beneath the Fur, Vol. 2",
+      "series": "Beneath the Fur, Vol. 2",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9798855421828-beneath-the-fur-vol-2",
+      "sourceId": "yen-press"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Bocchi the Rock! Side Story: Kikuri Hiroi’s Heavy-Drinking Diary, Vol. 4",
+      "series": "Bocchi the Rock! Side Story: Kikuri Hiroi’s Heavy-Drinking Diary, Vol. 4",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9798855423846-bocchi-the-rock-side-story-kikuri-hiroi-s-heavy-drinking-diary-vol-4",
+      "sourceId": "yen-press"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Bungo Stray Dogs Case Files: BSD 01–10 Box Set",
+      "series": "Bungo Stray Dogs Case Files: BSD 01–10 Box Set",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9798855447552-bungo-stray-dogs-case-files-bsd-01-10-box-set",
+      "sourceId": "yen-press"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Bungo Stray Dogs: Wan!, Vol. 14",
+      "series": "Bungo Stray Dogs: Wan!, Vol. 14",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9798855438659-bungo-stray-dogs-wan-vol-14",
+      "sourceId": "yen-press"
     },
     {
       "date": "2026-12-15",
@@ -8028,6 +9117,94 @@
     },
     {
       "date": "2026-12-15",
+      "title": "D.N.Angel New Edition, Vol. 4",
+      "series": "D.N.Angel New Edition, Vol. 4",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9798855420012-d-n-angel-new-edition-vol-4",
+      "sourceId": "yen-press"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Deep-Sea Aquarium Magmell, Vol. 2",
+      "series": "Deep-Sea Aquarium Magmell, Vol. 2",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9798855421583-deep-sea-aquarium-magmell-vol-2",
+      "sourceId": "yen-press"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Futari Switch, Vol. 4",
+      "series": "Futari Switch, Vol. 4",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9798855413298-futari-switch-vol-4",
+      "sourceId": "yen-press"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Gabriel Dropout, Vol. 16",
+      "series": "Gabriel Dropout, Vol. 16",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9798855438376-gabriel-dropout-vol-16",
+      "sourceId": "yen-press"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Gods' Games We Play, Vol. 7 (light novel)",
+      "series": "Gods' Games We Play, Vol. 7 (light novel)",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9798855407433-gods-games-we-play-vol-7-light-novel",
+      "sourceId": "yen-press"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Gusts and Beats, Vol. 1",
+      "series": "Gusts and Beats, Vol. 1",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9798855432008-gusts-and-beats-vol-1",
+      "sourceId": "yen-press"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Hand in Hand with Mu-chan: Lessons from My Autistic Daughter, Vol. 2",
+      "series": "Hand in Hand with Mu-chan: Lessons from My Autistic Daughter, Vol. 2",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9798855426687-hand-in-hand-with-mu-chan-lessons-from-my-autistic-daughter-vol-2",
+      "sourceId": "yen-press"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Handyman Saitou in Another World, Vol. 10",
+      "series": "Handyman Saitou in Another World, Vol. 10",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9798855401288-handyman-saitou-in-another-world-vol-10",
+      "sourceId": "yen-press"
+    },
+    {
+      "date": "2026-12-15",
       "title": "Hidden Love (Novel) Vol. 2",
       "series": "Hidden Love (Novel) Vol. 2",
       "publisher": "Seven Seas",
@@ -8037,6 +9214,28 @@
       "isbn": "979-8-89765-543-4",
       "url": "https://sevenseasentertainment.com/books/hidden-love-novel-vol-2/",
       "sourceId": "seven-seas"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Hirano and Kagiura, Vol. 6 (manga)",
+      "series": "Hirano and Kagiura, Vol. 6 (manga)",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9798855439373-hirano-and-kagiura-vol-6-manga",
+      "sourceId": "yen-press"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "I Don't Know Which Is Love, Vol. 6",
+      "series": "I Don't Know Which Is Love, Vol. 6",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9798855439298-i-don-t-know-which-is-love-vol-6",
+      "sourceId": "yen-press"
     },
     {
       "date": "2026-12-15",
@@ -8064,6 +9263,28 @@
     },
     {
       "date": "2026-12-15",
+      "title": "I'm That Monster Girl You Once Helped Out: A Middle-Aged Teacher Finds Unexpected Popularity in Another World, Vol. 1",
+      "series": "I'm That Monster Girl You Once Helped Out: A Middle-Aged Teacher Finds Unexpected Popularity in Another World, Vol. 1",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9798855442939-i-m-that-monster-girl-you-once-helped-out-a-middle-aged-teacher-finds-unexpected-popularity-in-another-world-vol-1",
+      "sourceId": "yen-press"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "I've Been Killing Slimes for 300 Years and Maxed Out My Level, Vol. 19",
+      "series": "I've Been Killing Slimes for 300 Years and Maxed Out My Level, Vol. 19",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9781975388799-i-ve-been-killing-slimes-for-300-years-and-maxed-out-my-level-vol-19",
+      "sourceId": "yen-press"
+    },
+    {
+      "date": "2026-12-15",
       "title": "Isekai Tensei: Recruited to Another World Volume 15",
       "series": "Isekai Tensei: Recruited to Another World",
       "publisher": "J-Novel Club",
@@ -8084,6 +9305,17 @@
       "isbn": "979-8-89765-743-8",
       "url": "https://sevenseasentertainment.com/books/koharu-and-minato-happy-life-with-my-girlfriend-vol-3/",
       "sourceId": "seven-seas"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Love Me to My Core, Vol. 1",
+      "series": "Love Me to My Core, Vol. 1",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9798855433272-love-me-to-my-core-vol-1",
+      "sourceId": "yen-press"
     },
     {
       "date": "2026-12-15",
@@ -8147,6 +9379,39 @@
     },
     {
       "date": "2026-12-15",
+      "title": "Non and Akari: The Complete Omnibus",
+      "series": "Non and Akari: The Complete Omnibus",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9798855420630-non-and-akari-the-complete-omnibus",
+      "sourceId": "yen-press"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Once Upon a Witch's Death, Vol. 3 (manga): The Tale of the One Thousand Tears of Joy",
+      "series": "Once Upon a Witch's Death, Vol. 3 (manga): The Tale of the One Thousand Tears of Joy",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9798855430288-once-upon-a-witch-s-death-vol-3-manga",
+      "sourceId": "yen-press"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Orc Eroica, Vol. 7 (light novel): Conjecture Chronicles",
+      "series": "Orc Eroica, Vol. 7 (light novel): Conjecture Chronicles",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9798855437935-orc-eroica-vol-7-light-novel",
+      "sourceId": "yen-press"
+    },
+    {
+      "date": "2026-12-15",
       "title": "Painter of the Night Vol. 5",
       "series": "Painter of the Night Vol. 5",
       "publisher": "Seven Seas",
@@ -8156,6 +9421,17 @@
       "isbn": "979-8-89561-390-0",
       "url": "https://sevenseasentertainment.com/books/painter-of-the-night-vol-5/",
       "sourceId": "seven-seas"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Playing Death Games to Put Food on the Table, Vol. 2 (manga)",
+      "series": "Playing Death Games to Put Food on the Table, Vol. 2 (manga)",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9798855420890-playing-death-games-to-put-food-on-the-table-vol-2-manga",
+      "sourceId": "yen-press"
     },
     {
       "date": "2026-12-15",
@@ -8183,6 +9459,105 @@
     },
     {
       "date": "2026-12-15",
+      "title": "Seeds of Anxiety*, Vol. 2",
+      "series": "Seeds of Anxiety*, Vol. 2",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9798855427226-seeds-of-anxiety-vol-2",
+      "sourceId": "yen-press"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Shigahime, Vol. 1",
+      "series": "Shigahime, Vol. 1",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9798855416480-shigahime-vol-1",
+      "sourceId": "yen-press"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Sinful Is the Angel Who Loves, Vol. 1",
+      "series": "Sinful Is the Angel Who Loves, Vol. 1",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9798855438994-sinful-is-the-angel-who-loves-vol-1",
+      "sourceId": "yen-press"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Spice and Wolf Collector's Edition, Vol. 4 (manga)",
+      "series": "Spice and Wolf Collector's Edition, Vol. 4 (manga)",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9798855425017-spice-and-wolf-collector-s-edition-vol-4-manga",
+      "sourceId": "yen-press"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Stomp, Kick, Love, Vol. 5",
+      "series": "Stomp, Kick, Love, Vol. 5",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9798855423532-stomp-kick-love-vol-5",
+      "sourceId": "yen-press"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Strategic Lovers, Vol. 6",
+      "series": "Strategic Lovers, Vol. 6",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9798855403916-strategic-lovers-vol-6",
+      "sourceId": "yen-press"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Studio Cabana, Vol. 1",
+      "series": "Studio Cabana, Vol. 1",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9798855436709-studio-cabana-vol-1",
+      "sourceId": "yen-press"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Super String: Marco Polo’s Travel to the Multiverse, Vol. 4",
+      "series": "Super String: Marco Polo’s Travel to the Multiverse, Vol. 4",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9798855411478-super-string-marco-polo-s-travel-to-the-multiverse-vol-4",
+      "sourceId": "yen-press"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Takahashi from the Bike Shop, Vol. 5",
+      "series": "Takahashi from the Bike Shop, Vol. 5",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9798855404531-takahashi-from-the-bike-shop-vol-5",
+      "sourceId": "yen-press"
+    },
+    {
+      "date": "2026-12-15",
       "title": "The 100 Girlfriends Who Really, Really, Really, Really, Really Love You Vol. 20",
       "series": "The 100 Girlfriends Who Really, Really, Really, Really, Really Love You Vol. 20",
       "publisher": "Seven Seas",
@@ -8195,6 +9570,17 @@
     },
     {
       "date": "2026-12-15",
+      "title": "The Bubble Love of the Mermaid, Vol. 2 (manga)",
+      "series": "The Bubble Love of the Mermaid, Vol. 2 (manga)",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9798855439465-the-bubble-love-of-the-mermaid-vol-2-manga",
+      "sourceId": "yen-press"
+    },
+    {
+      "date": "2026-12-15",
       "title": "The Delinquent and the Transfer Student Vol. 3",
       "series": "The Delinquent and the Transfer Student Vol. 3",
       "publisher": "Seven Seas",
@@ -8204,6 +9590,72 @@
       "isbn": "979-8-89765-284-6",
       "url": "https://sevenseasentertainment.com/books/the-delinquent-and-the-transfer-student-vol-3/",
       "sourceId": "seven-seas"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "The Demons Are Planning Something Good!, Vol. 3",
+      "series": "The Demons Are Planning Something Good!, Vol. 3",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9798855438673-the-demons-are-planning-something-good-vol-3",
+      "sourceId": "yen-press"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "The Purple Clavel: They Took Everything, So I’ve Bloomed Once More as a Villainous Femme Fatale, Vol. 1",
+      "series": "The Purple Clavel: They Took Everything, So I’ve Bloomed Once More as a Villainous Femme Fatale, Vol. 1",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9798855430905-the-purple-clavel-they-took-everything-so-i-ve-bloomed-once-more-as-a-villainous-femme-fatale-vol-1",
+      "sourceId": "yen-press"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "The Reincarnated Devil's Plot for Raising the Ultimate Hero, Vol. 1",
+      "series": "The Reincarnated Devil's Plot for Raising the Ultimate Hero, Vol. 1",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9798855430325-the-reincarnated-devil-s-plot-for-raising-the-ultimate-hero-vol-1",
+      "sourceId": "yen-press"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "The Saga of Tanya the Evil, Vol. 29 (manga)",
+      "series": "The Saga of Tanya the Evil, Vol. 29 (manga)",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9798855406849-the-saga-of-tanya-the-evil-vol-29-manga",
+      "sourceId": "yen-press"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "The War of Greedy Witches, Vol. 6",
+      "series": "The War of Greedy Witches, Vol. 6",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9798855401509-the-war-of-greedy-witches-vol-6",
+      "sourceId": "yen-press"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Then Shall I Kill in Your Stead?, Vol. 2",
+      "series": "Then Shall I Kill in Your Stead?, Vol. 2",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9798855427042-then-shall-i-kill-in-your-stead-vol-2",
+      "sourceId": "yen-press"
     },
     {
       "date": "2026-12-15",
@@ -8228,6 +9680,314 @@
       "isbn": "979-8-89765-995-1",
       "url": "https://sevenseasentertainment.com/books/they-are-still-being-shaken-this-morning-vol-3/",
       "sourceId": "seven-seas"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Toilet-bound Hanako-kun, Vol. 25",
+      "series": "Toilet-bound Hanako-kun, Vol. 25",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9798855441994-toilet-bound-hanako-kun-vol-25",
+      "sourceId": "yen-press"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Touge Oni: Primal Gods in Ancient Times, Vol. 8",
+      "series": "Touge Oni: Primal Gods in Ancient Times, Vol. 8",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9798855439908-touge-oni-primal-gods-in-ancient-times-vol-8",
+      "sourceId": "yen-press"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Triage X, Vol. 30",
+      "series": "Triage X, Vol. 30",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9798855438512-triage-x-vol-30",
+      "sourceId": "yen-press"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Twilight Vessel-Gods, Vol. 1",
+      "series": "Twilight Vessel-Gods, Vol. 1",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9798855438130-twilight-vessel-gods-vol-1",
+      "sourceId": "yen-press"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "What Does the Fox Say?, Vol. 2",
+      "series": "What Does the Fox Say?, Vol. 2",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9798855423945-what-does-the-fox-say-vol-2",
+      "sourceId": "yen-press"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Witches Can't Be Collared, Vol. 1 (manga)",
+      "series": "Witches Can't Be Collared, Vol. 1 (manga)",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9798855438154-witches-can-t-be-collared-vol-1-manga",
+      "sourceId": "yen-press"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Yamada's Class Diary, Vol. 1",
+      "series": "Yamada's Class Diary, Vol. 1",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9798855439014-yamada-s-class-diary-vol-1",
+      "sourceId": "yen-press"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Your Castle's Little Helper: Please Feed Me, I'll Work, Vol. 1",
+      "series": "Your Castle's Little Helper: Please Feed Me, I'll Work, Vol. 1",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9798855432220-your-castle-s-little-helper-please-feed-me-i-ll-work-vol-1",
+      "sourceId": "yen-press"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Übel Blatt Deluxe Edition, Vol. 7",
+      "series": "Übel Blatt Deluxe Edition, Vol. 7",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9798855413977-ubel-blatt-deluxe-edition-vol-7",
+      "sourceId": "yen-press"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "A Star Brighter Than the Sun 6",
+      "series": "A Star Brighter Than the Sun",
+      "publisher": "Dynit",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113311/a-star-brighter-than-the-sun",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "And Then, She Became Mina 2",
+      "series": "And Then, She Became Mina",
+      "publisher": "Dynit",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3112472/and-then-she-became-mina",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Animal Crossing: New Horizons - Il diario dell'isola deserta 11",
+      "series": "Animal Crossing: New Horizons - Il diario dell'isola deserta",
+      "publisher": "Dynit",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113326/animal-crossing-new-horizons-il-diario-dellisola-deserta",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Appuntamento con il serial killer 3",
+      "series": "Appuntamento con il serial killer",
+      "publisher": "Dynit",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113310/appuntamento-con-il-serial-killer",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Dealing with Mikadono Sisters Is a Breeze 3",
+      "series": "Dealing with Mikadono Sisters Is a Breeze",
+      "publisher": "Dynit",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3112464/dealing-with-mikadono-sisters-is-a-breeze",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Fool Night 11",
+      "series": "Fool Night",
+      "publisher": "Dynit",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113328/fool-night",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "G.T.O. - Great Teacher Onizuka - Ultimate Guidebook",
+      "series": "GTO",
+      "publisher": "Dynit",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113329/g.t.o.-great-teacher-onizuka-ultimate-guidebook",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Gokusen 5",
+      "series": "Gokusen",
+      "publisher": "Dynit",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3111652/gokusen",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Honey Lemon Soda - Sparkling Love Story 9",
+      "series": "Honey Lemon Soda - Sparkling Love Story",
+      "publisher": "Dynit",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113303/honey-lemon-soda-sparkling-love-story",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Hotel Inhumans 8",
+      "series": "Hotel Inhumans",
+      "publisher": "Dynit",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3112461/hotel-inhumans",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Nippon Sangoku - I tre regni del Giappone 7",
+      "series": "Nippon Sangoku - I tre regni del Giappone",
+      "publisher": "Dynit",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113325/nippon-sangoku-i-tre-regni-del-giappone",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Shrink - Dr. Yowai medico psichiatra 14",
+      "series": "Shrink - Dr. Yowai medico psichiatra",
+      "publisher": "Dynit",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113327/shrink-dr.-yowai-medico-psichiatra",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Soul Reviver South 2",
+      "series": "Soul Reviver South",
+      "publisher": "Dynit",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3112480/soul-reviver-south",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Stella Next To Me 1",
+      "series": "Stella Next to Me",
+      "publisher": "Dynit",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113322/stella-next-to-me",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Stella Next To Me Variant 1",
+      "series": "Stella Next to Me",
+      "publisher": "Dynit",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113323/stella-next-to-me-variant",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "The Isekai Editor Box",
+      "series": "The Isekai Editor",
+      "publisher": "Dynit",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113300/the-isekai-editor-box",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Torikae Baya - Se solo potessi scambiarli! 6",
+      "series": "Torikae Baya - Se solo potessi scambiarli!",
+      "publisher": "Dynit",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113308/torikae-baya-se-solo-potessi-scambiarli",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "You and I are Polar Opposites Box 1",
+      "series": "You and I are Polar Opposites",
+      "publisher": "Dynit",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113301/you-and-i-are-polar-opposites-box",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "You and I are Polar Opposites Box 2",
+      "series": "You and I are Polar Opposites",
+      "publisher": "Dynit",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113302/you-and-i-are-polar-opposites-box",
+      "sourceId": "animeclick-manga"
     },
     {
       "date": "2026-12-16",
@@ -8263,6 +10023,138 @@
       "sourceId": "j-novel-club"
     },
     {
+      "date": "2026-12-16",
+      "title": "Credimi, è amore 8",
+      "series": "Credimi, è amore",
+      "publisher": "JPOP",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3111097/credimi-%C3%A8-amore",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Dance Dance Danseur 32",
+      "series": "Dance Dance Danseur",
+      "publisher": "JPOP",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3111872/dance-dance-danseur",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Grand Blue 4",
+      "series": "Grand Blue",
+      "publisher": "JPOP",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3112409/grand-blue",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Inazuma Eleven Go - Nuova edizione 6",
+      "series": "Inazuma Eleven GO",
+      "publisher": "JPOP",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3112700/inazuma-eleven-go-nuova-edizione",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Love in the Palm of His Hand 3",
+      "series": "Love in the Palm of His Hand",
+      "publisher": "JPOP",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3112418/love-in-the-palm-of-his-hand",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Love in the Palm of His Hand Deluxe 3",
+      "series": "Love in the Palm of His Hand",
+      "publisher": "JPOP",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3112910/love-in-the-palm-of-his-hand-deluxe",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Passion 4",
+      "series": "PASSION",
+      "publisher": "Jundo",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3112664/passion",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Pigpen 5",
+      "series": "PIGPEN",
+      "publisher": "Jundo",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3111304/pigpen",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Radiation House 19",
+      "series": "Radiation House",
+      "publisher": "JPOP",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3112716/radiation-house",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "The World Is Dancing 2",
+      "series": "The World Is Dancing",
+      "publisher": "JPOP",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3112433/the-world-is-dancing",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Tokyo Ghoul:re Deluxe 4",
+      "series": "Tokyo Ghoul:re",
+      "publisher": "JPOP",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3101628/tokyo-ghoul-re-deluxe",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Una stella cadente in pieno giorno 4",
+      "series": "Una stella cadente in pieno giorno",
+      "publisher": "JPOP",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3111899/una-stella-cadente-in-pieno-giorno",
+      "sourceId": "animeclick-manga"
+    },
+    {
       "date": "2026-12-17",
       "title": "Revenge of the Soul Eater: Cast Out as a Weakling by My Sword Saint Father Volume 7",
       "series": "Revenge of the Soul Eater: Cast Out as a Weakling by My Sword Saint Father",
@@ -8283,6 +10175,237 @@
       "edition": "Ebook completo · non prepubblicazione",
       "url": "https://j-novel.club/series/the-greatest-magicmaster-s-retirement-plan#volume-20",
       "sourceId": "j-novel-club"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Arpeggio of Blue Steel 29",
+      "series": "Arpeggio of Blue Steel",
+      "publisher": "Panini Comics",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113068/arpeggio-of-blue-steel",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Asura's Verdict Istant Variant 1",
+      "series": "Asura's Verdict",
+      "publisher": "Panini Comics",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3112934/asuras-verdict-istant-variant",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Atelier of Witch Hat Instant Christmas Variant 1",
+      "series": "Atelier of Witch Hat",
+      "publisher": "Panini Comics",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3112932/atelier-of-witch-hat-instant-christmas-variant",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Avengers: l'ascesa di Red Ronin",
+      "series": "Avengers: l'ascesa di Red Ronin",
+      "publisher": "Panini Comics",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113029/avengers-lascesa-di-red-ronin",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Avengers: l'ascesa di Red Ronin Variant Edition",
+      "series": "Avengers: l'ascesa di Red Ronin",
+      "publisher": "Panini Comics",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113030/avengers-lascesa-di-red-ronin-variant-edition",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "D.Gray-man 8",
+      "series": "D.Gray-man",
+      "publisher": "Panini Comics",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113061/d.gray-man",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Dreaming of the Dokkaebi 2",
+      "series": "Dreaming of the Dokkaebi",
+      "publisher": "Magic Press",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3111937/dreaming-of-the-dokkaebi",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Innu 3",
+      "series": "INNU",
+      "publisher": "Panini Comics",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113044/innu",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Jujutsu Kaisen - Sorcery Fight Modulo Istant Variant 1",
+      "series": "Jujutsu Kaisen - Sorcery Fight Modulo",
+      "publisher": "Panini Comics",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3112933/jujutsu-kaisen-sorcery-fight-modulo-istant-variant",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Kaijin Fugeki - Kindled Spirits 7",
+      "series": "Kaijin Fugeki - Kindled Spirits",
+      "publisher": "Panini Comics",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113046/kaijin-fugeki-kindled-spirits",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Kijin Gentosho - Demon Hunter 10",
+      "series": "Kijin Gentosho - Demon Hunter",
+      "publisher": "Panini Comics",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113051/kijin-gentosho-demon-hunter",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Lavanderia Minato - Wash my Heart! 7",
+      "series": "Lavanderia Minato - Wash my Heart!",
+      "publisher": "Panini Comics",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113056/lavanderia-minato-wash-my-heart",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Love Hina New Edition 2",
+      "series": "Love Hina",
+      "publisher": "Panini Comics",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113025/love-hina-new-edition",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Naruto Color New Edition 25",
+      "series": "Naruto",
+      "publisher": "Panini Comics",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113038/naruto-color-new-edition",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Otr of the Flame 4",
+      "series": "Otr of the Flame",
+      "publisher": "Panini Comics",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113032/otr-of-the-flame",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Shigurui New Edition 9",
+      "series": "Shigurui - Le spade della vendetta",
+      "publisher": "Panini Comics",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113047/shigurui-new-edition",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Silent Möbius Complete Edition – Tales 14",
+      "series": "Silent Möbius Tales",
+      "publisher": "Magic Press",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113330/silent-m%C3%B6bius-complete-edition-tales",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Solo gli sciocchi vogliono possedere ragazze gatto 1",
+      "series": "Solo gli sciocchi vogliono possedere ragazze gatto",
+      "publisher": "Magic Press",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113343/solo-gli-sciocchi-vogliono-possedere-ragazze-gatto",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Tra i raggi del sole New Edition 1",
+      "series": "Tra i Raggi del Sole",
+      "publisher": "Panini Comics",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113022/tra-i-raggi-del-sole-new-edition",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Record of Wortenia War: Volume 31",
+      "series": "Record of Wortenia War",
+      "publisher": "J-Novel Club",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Ebook completo · non prepubblicazione",
+      "url": "https://j-novel.club/series/record-of-wortenia-war#volume-31",
+      "sourceId": "j-novel-club"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "I diari della speziale - Primo compendio Box",
+      "series": "I diari della speziale",
+      "publisher": "JPOP",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113288/i-diari-della-speziale-primo-compendio-box",
+      "sourceId": "animeclick-manga"
     },
     {
       "date": "2026-12-22",
@@ -8319,6 +10442,17 @@
       "isbn": "979-8-89765-843-5",
       "url": "https://sevenseasentertainment.com/books/dai-dark-deluxe-edition-2-vol-4-6-hardcover-omnibus/",
       "sourceId": "seven-seas"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "Divine Incursions, Vol. 3 (manga)",
+      "series": "Divine Incursions, Vol. 3 (manga)",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9798855427837-divine-incursions-vol-3-manga",
+      "sourceId": "yen-press"
     },
     {
       "date": "2026-12-22",
@@ -8429,6 +10563,204 @@
       "sourceId": "seven-seas"
     },
     {
+      "date": "2026-12-23",
+      "title": "Albus cambia il mondo 2",
+      "series": "Albus cambia il mondo",
+      "publisher": "JPOP",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3112445/albus-cambia-il-mondo",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Albus cambia il mondo Variant 2",
+      "series": "Albus cambia il mondo",
+      "publisher": "JPOP",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3112443/albus-cambia-il-mondo-variant",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Black Night Parade 10",
+      "series": "Black Night Parade",
+      "publisher": "JPOP",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113225/black-night-parade",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Choujin X 14",
+      "series": "Choujin X",
+      "publisher": "JPOP",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113230/choujin-x",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Gon - Nuova edizione 3",
+      "series": "Gon",
+      "publisher": "JPOP",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3112448/gon-nuova-edizione",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Il tempo dei ciliegi – Short Stories",
+      "series": "City Hunter Double Edged – Il tempo dei ciliegi",
+      "publisher": "JPOP",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3112913/il-tempo-dei-ciliegi-short-stories",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Initial D 23",
+      "series": "Initial D",
+      "publisher": "JPOP",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3111616/initial-d",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Initial D Ultimate Drift Bundle",
+      "series": "Initial D",
+      "publisher": "JPOP",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113240/initial-d-ultimate-drift-bundle",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Initial D Ultimate Drift Bundle Variant MangaYo!",
+      "series": "Initial D",
+      "publisher": "JPOP",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113291/initial-d-ultimate-drift-bundle-variant-mangayo",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Initial D Variant MangaYo! 23",
+      "series": "Initial D",
+      "publisher": "JPOP",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113289/initial-d-variant-mangayo",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Initial D Variant MangaYo! 24",
+      "series": "Initial D",
+      "publisher": "JPOP",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113290/initial-d-variant-mangayo",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Magilumiere 17",
+      "series": "MagiLumiere - Magical Girls Inc.",
+      "publisher": "JPOP",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3112421/magilumiere",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "My dress-up darling - Bisque Doll Kiss",
+      "series": "My dress-up darling - Bisque Doll Kiss",
+      "publisher": "JPOP",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3112749/my-dress-up-darling-bisque-doll-kiss",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Pokémon: Mewtwo colpisce ancora – L'evoluzione",
+      "series": "Pokémon: Mewtwo colpisce ancora – L'evoluzione",
+      "publisher": "JPOP",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3112750/pok%C3%A9mon-mewtwo-colpisce-ancora-levoluzione",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Tales of Reincarnation in Maydare 11",
+      "series": "Tales of Reincarnation in Maydare",
+      "publisher": "JPOP",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113251/tales-of-reincarnation-in-maydare",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Tokyo Ghoul:re Deluxe Box 2",
+      "series": "Tokyo Ghoul:re",
+      "publisher": "JPOP",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113252/tokyo-ghoul-re-deluxe-box",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Una meteora tra i fiori 4",
+      "series": "Una meteora tra i fiori",
+      "publisher": "JPOP",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3112435/una-meteora-tra-i-fiori",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Zombie 100 21",
+      "series": "Zombie 100 - Cento cose da fare prima di non-morire",
+      "publisher": "JPOP",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113254/zombie-100",
+      "sourceId": "animeclick-manga"
+    },
+    {
       "date": "2026-12-24",
       "title": "Liar’s Journey: Reborn as a False Hero – I’ll Save the Tragic Heroine from Every Death Route! (Light Novel) Vol. 2 [Ebook]",
       "series": "Liar’s Journey: Reborn as a False Hero – I’ll Save the Tragic Heroine from Every Death Route! (Light Novel) Vol. 2 [Ebook]",
@@ -8439,6 +10771,28 @@
       "isbn": "",
       "url": "https://sevenseasentertainment.com/books/liars-journey-reborn-as-a-false-hero-ill-save-the-tragic-heroine-from-every-death-route-light-novel-vol-2-ebook/",
       "sourceId": "seven-seas"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Il tiranno innamorato 14",
+      "series": "Il tiranno innamorato",
+      "publisher": "Magic Press",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113336/il-tiranno-innamorato",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Naruto Color New Edition 26",
+      "series": "Naruto",
+      "publisher": "Panini Comics",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113039/naruto-color-new-edition",
+      "sourceId": "animeclick-manga"
     },
     {
       "date": "2026-12-29",
@@ -8514,6 +10868,17 @@
     },
     {
       "date": "2026-12-29",
+      "title": "In Such a Small World: The Complete Omnibus",
+      "series": "In Such a Small World: The Complete Omnibus",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9798855444520-in-such-a-small-world-the-complete-omnibus",
+      "sourceId": "yen-press"
+    },
+    {
+      "date": "2026-12-29",
       "title": "Legend of Exorcism: Tianbao Fuyao Lu (Novel) Vol. 7",
       "series": "Legend of Exorcism: Tianbao Fuyao Lu (Novel) Vol. 7",
       "publisher": "Seven Seas",
@@ -8573,6 +10938,105 @@
       "sourceId": "seven-seas"
     },
     {
+      "date": "2026-12-29",
+      "title": "Wonder Boy, Vol. 3",
+      "series": "Wonder Boy, Vol. 3",
+      "publisher": "Yen Press / distribuzione Yen Press",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Edizione EN · formato nella scheda editore",
+      "url": "https://yenpress.com/titles/9798855422399-wonder-boy-vol-3",
+      "sourceId": "yen-press"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Il diario della strega 3",
+      "series": "Il diario della strega",
+      "publisher": "Toshokan",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3111266/il-diario-della-strega",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Un incontro casuale 4",
+      "series": "Un incontro casuale",
+      "publisher": "Toshokan",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3111268/un-incontro-casuale",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Blood Bank - Stagione III 4",
+      "series": "Blood Bank",
+      "publisher": "JPOP",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3111869/blood-bank-stagione-iii",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Don't Call it Mystery 16",
+      "series": "Don't Call it Mystery",
+      "publisher": "JPOP",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113232/dont-call-it-mystery",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Shimazaki nella terra della pace 12",
+      "series": "Shimazaki nella terra della pace",
+      "publisher": "JPOP",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3111892/shimazaki-nella-terra-della-pace",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "So I'm a Spider, So What? 16",
+      "series": "So I'm a Spider, So What?",
+      "publisher": "JPOP",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113248/so-im-a-spider-so-what",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "The Rising of the Shield Hero 30",
+      "series": "The Rising of the Shield Hero",
+      "publisher": "JPOP",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3111633/the-rising-of-the-shield-hero",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Under Ninja 17",
+      "series": "Under Ninja",
+      "publisher": "JPOP",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113253/under-ninja",
+      "sourceId": "animeclick-manga"
+    },
+    {
       "date": "2026-12-31",
       "title": "The Berserker NPC Unknowingly Destroys the World (Light Novel) Vol. 1 [Ebook]",
       "series": "The Berserker NPC Unknowingly Destroys the World (Light Novel) Vol. 1 [Ebook]",
@@ -8583,6 +11047,17 @@
       "isbn": "",
       "url": "https://sevenseasentertainment.com/books/the-berserker-npc-unknowingly-destroys-the-world-light-novel-vol-1-ebook/",
       "sourceId": "seven-seas"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Naruto Color New Edition 27",
+      "series": "Naruto",
+      "publisher": "Panini Comics",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113040/naruto-color-new-edition",
+      "sourceId": "animeclick-manga"
     },
     {
       "date": "2027-01-05",
