@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T06:31:30.072616+01:00",
+  "updatedAt": "2026-12-03T14:52:17.248249+01:00",
   "timezone": "Europe/Rome",
   "sources": [
     {
@@ -7,7 +7,7 @@
       "name": "AnimeClick · manga IT",
       "url": "https://www.animeclick.it/calendario-manga",
       "language": "IT",
-      "checkedAt": "2026-12-03T06:31:30.072616+01:00",
+      "checkedAt": "2026-12-03T14:52:17.248249+01:00",
       "status": "ok"
     },
     {
@@ -15,7 +15,7 @@
       "name": "AnimeClick · novel IT",
       "url": "https://www.animeclick.it/calendario-novel",
       "language": "IT",
-      "checkedAt": "2026-12-03T06:31:30.072616+01:00",
+      "checkedAt": "2026-12-03T14:52:17.248249+01:00",
       "status": "ok"
     },
     {
@@ -23,15 +23,15 @@
       "name": "Seven Seas · EN",
       "url": "https://sevenseasentertainment.com/release-dates/",
       "language": "EN",
-      "checkedAt": "2026-12-02T01:14:57.468108+01:00",
-      "status": "error"
+      "checkedAt": "2026-12-03T14:52:17.248249+01:00",
+      "status": "ok"
     },
     {
       "id": "yen-press",
       "name": "Yen Press · EN",
       "url": "https://yenpress.com/calendar",
       "language": "EN",
-      "checkedAt": "2026-12-03T06:31:30.072616+01:00",
+      "checkedAt": "2026-12-03T14:52:17.248249+01:00",
       "status": "ok"
     },
     {
@@ -39,7 +39,7 @@
       "name": "J-Novel Club · ebook EN",
       "url": "https://j-novel.club/calendar",
       "language": "EN",
-      "checkedAt": "2026-12-03T06:31:30.072616+01:00",
+      "checkedAt": "2026-12-03T14:52:17.248249+01:00",
       "status": "ok"
     }
   ],
@@ -15570,6 +15570,30 @@
     },
     {
       "date": "2027-05-18",
+      "title": "100 Ghost Stories That Will Lead to My Own Death Vol. 8",
+      "series": "100 Ghost Stories That Will Lead to My Own Death Vol. 8",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89765-583-0",
+      "url": "https://sevenseasentertainment.com/books/100-ghost-stories-that-will-lead-to-my-own-death-vol-8/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-05-18",
+      "title": "A Quirky Girl Is Inviting Me to Bed Vol. 2",
+      "series": "A Quirky Girl Is Inviting Me to Bed Vol. 2",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-90209-101-1",
+      "url": "https://sevenseasentertainment.com/books/a-quirky-girl-is-inviting-me-to-bed-vol-2/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-05-18",
       "title": "A Yuri Love Story That Begins with Getting Dumped in a Dream Vol. 4",
       "series": "A Yuri Love Story That Begins with Getting Dumped in a Dream Vol. 4",
       "publisher": "Seven Seas",
@@ -15594,6 +15618,18 @@
     },
     {
       "date": "2027-05-18",
+      "title": "Gear × Magic: Reincarnated as an Engineer, I’ll Save the Villainous Princess (Light Novel) Vol. 2",
+      "series": "Gear × Magic: Reincarnated as an Engineer, I’ll Save the Villainous Princess (Light Novel) Vol. 2",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-90209-442-5",
+      "url": "https://sevenseasentertainment.com/books/gear-x-magic-reincarnated-as-an-engineer-ill-save-the-villainous-princess-light-novel-vol-2/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-05-18",
       "title": "I Abandoned My Engagement Because My Sister is a Tragic Heroine, but Somehow I Became Entangled with a Righteous Prince (Manga) Vol. 5",
       "series": "I Abandoned My Engagement Because My Sister is a Tragic Heroine, but Somehow I Became Entangled with a Righteous Prince (Manga) Vol. 5",
       "publisher": "Seven Seas",
@@ -15602,6 +15638,18 @@
       "edition": "Cartaceo · mercato anglofono",
       "isbn": "979-8-89765-339-3",
       "url": "https://sevenseasentertainment.com/books/i-abandoned-my-engagement-because-my-sister-is-a-tragic-heroine-but-somehow-i-became-entangled-with-a-righteous-prince-manga-vol-5/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-05-18",
+      "title": "I Thought My Childhood Friend Was a Guy… Now She’s My Wife and It’s Going Too Well! (Manga) Vol. 2",
+      "series": "I Thought My Childhood Friend Was a Guy… Now She’s My Wife and It’s Going Too Well! (Manga) Vol. 2",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89863-591-6",
+      "url": "https://sevenseasentertainment.com/books/i-thought-my-childhood-friend-was-a-guy-now-shes-my-wife-and-its-going-too-well-manga-vol-2/",
       "sourceId": "seven-seas"
     },
     {
@@ -15618,6 +15666,18 @@
     },
     {
       "date": "2027-05-18",
+      "title": "Kidnapped by Elves, I Went from Potion Factory Alchemist to Accidental Hero Vol. 2",
+      "series": "Kidnapped by Elves, I Went from Potion Factory Alchemist to Accidental Hero Vol. 2",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-90209-191-2",
+      "url": "https://sevenseasentertainment.com/books/kidnapped-by-elves-i-went-from-potion-factory-alchemist-to-accidental-hero-vol-2/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-05-18",
       "title": "Loner Life in Another World (Light Novel) Vol. 16",
       "series": "Loner Life in Another World (Light Novel) Vol. 16",
       "publisher": "Seven Seas",
@@ -15626,6 +15686,18 @@
       "edition": "Cartaceo · mercato anglofono",
       "isbn": "979-8-89765-620-2",
       "url": "https://sevenseasentertainment.com/books/loner-life-in-another-world-light-novel-vol-16/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-05-18",
+      "title": "Now That We Draw Vol. 7",
+      "series": "Now That We Draw Vol. 7",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89863-998-3",
+      "url": "https://sevenseasentertainment.com/books/now-that-we-draw-vol-7/",
       "sourceId": "seven-seas"
     },
     {
@@ -15678,6 +15750,18 @@
     },
     {
       "date": "2027-05-18",
+      "title": "The Exiled Heavy Knight Knows How to Game the System (Omnibus) Vol. 7-8",
+      "series": "The Exiled Heavy Knight Knows How to Game the System (Omnibus) Vol. 7-8",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89863-095-9",
+      "url": "https://sevenseasentertainment.com/books/the-exiled-heavy-knight-knows-how-to-game-the-system-omnibus-vol-7-8/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-05-18",
       "title": "The Fed-Up Office Lady Wants to Serve the Villainess Vol. 6",
       "series": "The Fed-Up Office Lady Wants to Serve the Villainess Vol. 6",
       "publisher": "Seven Seas",
@@ -15698,6 +15782,186 @@
       "edition": "Cartaceo · mercato anglofono",
       "isbn": "979-8-90209-851-5",
       "url": "https://sevenseasentertainment.com/books/the-kaiju-autopsy-vol-1/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-05-18",
+      "title": "Villager A Wants to Save the Villainess No Matter What! (Light Novel) Vol. 2 [Ebook]",
+      "series": "Villager A Wants to Save the Villainess No Matter What! (Light Novel) Vol. 2 [Ebook]",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "",
+      "url": "https://sevenseasentertainment.com/books/villager-a-wants-to-save-the-villainess-no-matter-what-light-novel-vol-2-ebook/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-05-18",
+      "title": "Your Meteor, Hidden in Flowers Vol. 2",
+      "series": "Your Meteor, Hidden in Flowers Vol. 2",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89863-650-0",
+      "url": "https://sevenseasentertainment.com/books/your-meteor-hidden-in-flowers-vol-2/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-05-20",
+      "title": "I Reincarnated as the “Villain” Commander of an Order of Knights (Light Novel) Vol. 2 [Ebook]",
+      "series": "I Reincarnated as the “Villain” Commander of an Order of Knights (Light Novel) Vol. 2 [Ebook]",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "",
+      "url": "https://sevenseasentertainment.com/books/i-reincarnated-as-the-villain-commander-of-an-order-of-knights-light-novel-vol-2-ebook/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-05-25",
+      "title": "2.5 Dimensional Seduction Vol. 22",
+      "series": "2.5 Dimensional Seduction Vol. 22",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89765-582-3",
+      "url": "https://sevenseasentertainment.com/books/2-5-dimensional-seduction-vol-22/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-05-25",
+      "title": "Chronicles of an Aristocrat Reborn in Another World (Light Novel) Vol. 5",
+      "series": "Chronicles of an Aristocrat Reborn in Another World (Light Novel) Vol. 5",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89765-596-0",
+      "url": "https://sevenseasentertainment.com/books/chronicles-of-an-aristocrat-reborn-in-another-world-light-novel-vol-5/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-05-25",
+      "title": "Failure Frame: I Became the Strongest and Annihilated Everything With Low-Level Spells (Manga) Vol. 14",
+      "series": "Failure Frame: I Became the Strongest and Annihilated Everything With Low-Level Spells (Manga) Vol. 14",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89863-924-2",
+      "url": "https://sevenseasentertainment.com/books/failure-frame-i-became-the-strongest-and-annihilated-everything-with-low-level-spells-manga-vol-14/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-05-25",
+      "title": "Loving Moon Dog Vol. 8",
+      "series": "Loving Moon Dog Vol. 8",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89561-378-8",
+      "url": "https://sevenseasentertainment.com/books/loving-moon-dog-vol-8/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-05-25",
+      "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship! (Manga) Vol. 12",
+      "series": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship! (Manga) Vol. 12",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-90209-530-9",
+      "url": "https://sevenseasentertainment.com/books/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship-manga-vol-12/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-05-25",
+      "title": "Soara and the House of Monsters Vol. 7",
+      "series": "Soara and the House of Monsters Vol. 7",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-90209-027-4",
+      "url": "https://sevenseasentertainment.com/books/soara-and-the-house-of-monsters-vol-7/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-05-25",
+      "title": "Tamamori’s Fantasies Never Stop! Vol. 7",
+      "series": "Tamamori’s Fantasies Never Stop! Vol. 7",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89765-642-4",
+      "url": "https://sevenseasentertainment.com/books/tamamoris-fantasies-never-stop-vol-7/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-05-25",
+      "title": "The Moon Cries at the Final Wish Vol. 1",
+      "series": "The Moon Cries at the Final Wish Vol. 1",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-90209-852-2",
+      "url": "https://sevenseasentertainment.com/books/the-moon-cries-at-the-final-wish-vol-1/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-05-25",
+      "title": "The Most Heretical Last Boss Queen: From Villainess to Savior (Light Novel) Vol. 12",
+      "series": "The Most Heretical Last Boss Queen: From Villainess to Savior (Light Novel) Vol. 12",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89863-308-0",
+      "url": "https://sevenseasentertainment.com/books/the-most-heretical-last-boss-queen-from-villainess-to-savior-light-novel-vol-12/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-05-25",
+      "title": "Unexpectedly Naughty Fukami Vol. 3",
+      "series": "Unexpectedly Naughty Fukami Vol. 3",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89863-311-0",
+      "url": "https://sevenseasentertainment.com/books/unexpectedly-naughty-fukami-vol-3/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-05-25",
+      "title": "Wandmaker of the Ruined World (Manga) Vol. 1",
+      "series": "Wandmaker of the Ruined World (Manga) Vol. 1",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-90209-900-0",
+      "url": "https://sevenseasentertainment.com/books/wandmaker-of-the-ruined-world-manga-vol-1/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-05-25",
+      "title": "Yonoi Tsukihiko’s Happy Hell Vol. 8",
+      "series": "Yonoi Tsukihiko’s Happy Hell Vol. 8",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-90209-088-5",
+      "url": "https://sevenseasentertainment.com/books/yonoi-tsukihikos-happy-hell-vol-8/",
       "sourceId": "seven-seas"
     }
   ]

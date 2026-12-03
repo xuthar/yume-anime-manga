@@ -1,0 +1,278 @@
+{
+  "artist": "Peel the Apple",
+  "checkedAt": "2026-12-03",
+  "groupImage": "assets/jpop/peel-the-apple/group.webp",
+  "members": [
+    {
+      "name": "Rin Asahara",
+      "japanese": "浅原 凜",
+      "image": "assets/jpop/peel-the-apple/rin-asahara.webp",
+      "link": "https://peel-the-apple.com/profile/",
+      "imageSource": "https://peel-the-apple.com/profile/",
+      "imageCredit": "Foto promozionale ufficiale · diritti riservati",
+      "bio": "Componente elencata nel profilo ufficiale verificato il 3 dicembre 2026."
+    },
+    {
+      "name": "Kokone Sano",
+      "japanese": "佐野 心音",
+      "image": "assets/jpop/peel-the-apple/kokone-sano.webp",
+      "link": "https://peel-the-apple.com/profile/",
+      "imageSource": "https://peel-the-apple.com/profile/",
+      "imageCredit": "Foto promozionale ufficiale · diritti riservati",
+      "bio": "Componente elencata nel profilo ufficiale verificato il 3 dicembre 2026."
+    },
+    {
+      "name": "Reina Yamazaki",
+      "japanese": "山崎 玲奈",
+      "image": "assets/jpop/peel-the-apple/reina-yamazaki.webp",
+      "link": "https://peel-the-apple.com/profile/",
+      "imageSource": "https://peel-the-apple.com/profile/",
+      "imageCredit": "Foto promozionale ufficiale · diritti riservati",
+      "bio": "Componente elencata nel profilo ufficiale verificato il 3 dicembre 2026."
+    },
+    {
+      "name": "Kei Amamiya",
+      "japanese": "天宮 けい",
+      "image": "assets/jpop/peel-the-apple/kei-amamiya.webp",
+      "link": "https://peel-the-apple.com/profile/",
+      "imageSource": "https://peel-the-apple.com/profile/",
+      "imageCredit": "Foto promozionale ufficiale · diritti riservati",
+      "bio": "Componente elencata nel profilo ufficiale verificato il 3 dicembre 2026."
+    },
+    {
+      "name": "Miyu Iwashita",
+      "japanese": "岩下 美友",
+      "image": "assets/jpop/peel-the-apple/miyu-iwashita.webp",
+      "link": "https://peel-the-apple.com/profile/",
+      "imageSource": "https://peel-the-apple.com/profile/",
+      "imageCredit": "Foto promozionale ufficiale · diritti riservati",
+      "bio": "Componente elencata nel profilo ufficiale verificato il 3 dicembre 2026."
+    },
+    {
+      "name": "Io Kishigami",
+      "japanese": "岸上 いお",
+      "image": "assets/jpop/peel-the-apple/io-kishigami.webp",
+      "link": "https://peel-the-apple.com/profile/",
+      "imageSource": "https://peel-the-apple.com/profile/",
+      "imageCredit": "Foto promozionale ufficiale · diritti riservati",
+      "bio": "Componente elencata nel profilo ufficiale verificato il 3 dicembre 2026."
+    },
+    {
+      "name": "Rina Takatsuki",
+      "japanese": "髙月 りな",
+      "image": "assets/jpop/peel-the-apple/rina-takatsuki.webp",
+      "link": "https://peel-the-apple.com/profile/",
+      "imageSource": "https://peel-the-apple.com/profile/",
+      "imageCredit": "Foto promozionale ufficiale · diritti riservati",
+      "bio": "Componente elencata nel profilo ufficiale verificato il 3 dicembre 2026."
+    },
+    {
+      "name": "Yui Morikawa",
+      "japanese": "森川 結衣",
+      "image": "assets/jpop/peel-the-apple/yui-morikawa.webp",
+      "link": "https://peel-the-apple.com/profile/",
+      "imageSource": "https://peel-the-apple.com/profile/",
+      "imageCredit": "Foto promozionale ufficiale · diritti riservati",
+      "bio": "Componente di supporto elencata nel profilo ufficiale."
+    },
+    {
+      "name": "Mion Ichinose",
+      "japanese": "一ノ瀬 澪音",
+      "image": "assets/jpop/peel-the-apple/mion-ichinose.webp",
+      "link": "https://peel-the-apple.com/profile/",
+      "imageSource": "https://peel-the-apple.com/profile/",
+      "imageCredit": "Foto promozionale ufficiale · diritti riservati",
+      "bio": "Componente di supporto elencata nel profilo ufficiale."
+    }
+  ],
+  "albums": [
+    {
+      "id": "peel-apple-bobbing",
+      "title": "Apple bobbing",
+      "date": "2023-10-16",
+      "kind": "ep",
+      "note": "Scaletta trascritta dalla fonte ufficiale. Le confezioni e le formazioni storiche restano distinte dal profilo attuale; i pulsanti dei brani aprono ricerche di ascolto.",
+      "source": "https://peeltheapple.jp/news/post-2164/",
+      "trackSource": "https://peeltheapple.jp/news/post-2164/",
+      "defaultEdition": 0,
+      "editions": [
+        {
+          "label": "TYPE-A",
+          "cover": "assets/jpop/peel-the-apple/album-0.webp",
+          "source": "https://peeltheapple.jp/news/post-2164/",
+          "sourceLabel": "Scaletta ufficiale",
+          "discs": [
+            {
+              "label": "CD audio",
+              "tracks": [
+                {
+                  "title": "めっちゃちっちゃらぶ",
+                  "youtube": "https://www.youtube.com/results?search_query=Peel%20the%20Apple%20%E3%82%81%E3%81%A3%E3%81%A1%E3%82%83%E3%81%A1%E3%81%A3%E3%81%A1%E3%82%83%E3%82%89%E3%81%B6%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Peel%20the%20Apple%20%E3%82%81%E3%81%A3%E3%81%A1%E3%82%83%E3%81%A1%E3%81%A3%E3%81%A1%E3%82%83%E3%82%89%E3%81%B6"
+                },
+                {
+                  "title": "VIVA夏サンシャイン",
+                  "youtube": "https://www.youtube.com/results?search_query=Peel%20the%20Apple%20VIVA%E5%A4%8F%E3%82%B5%E3%83%B3%E3%82%B7%E3%83%A3%E3%82%A4%E3%83%B3%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Peel%20the%20Apple%20VIVA%E5%A4%8F%E3%82%B5%E3%83%B3%E3%82%B7%E3%83%A3%E3%82%A4%E3%83%B3"
+                },
+                {
+                  "title": "バトン",
+                  "youtube": "https://www.youtube.com/results?search_query=Peel%20the%20Apple%20%E3%83%90%E3%83%88%E3%83%B3%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Peel%20the%20Apple%20%E3%83%90%E3%83%88%E3%83%B3"
+                },
+                {
+                  "title": "いつものスープ",
+                  "youtube": "https://www.youtube.com/results?search_query=Peel%20the%20Apple%20%E3%81%84%E3%81%A4%E3%82%82%E3%81%AE%E3%82%B9%E3%83%BC%E3%83%97%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Peel%20the%20Apple%20%E3%81%84%E3%81%A4%E3%82%82%E3%81%AE%E3%82%B9%E3%83%BC%E3%83%97"
+                },
+                {
+                  "title": "大好きだよ、ブロッサム",
+                  "youtube": "https://www.youtube.com/results?search_query=Peel%20the%20Apple%20%E5%A4%A7%E5%A5%BD%E3%81%8D%E3%81%A0%E3%82%88%E3%80%81%E3%83%96%E3%83%AD%E3%83%83%E3%82%B5%E3%83%A0%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Peel%20the%20Apple%20%E5%A4%A7%E5%A5%BD%E3%81%8D%E3%81%A0%E3%82%88%E3%80%81%E3%83%96%E3%83%AD%E3%83%83%E3%82%B5%E3%83%A0"
+                },
+                {
+                  "title": "青春グラフィティー",
+                  "youtube": "https://www.youtube.com/results?search_query=Peel%20the%20Apple%20%E9%9D%92%E6%98%A5%E3%82%B0%E3%83%A9%E3%83%95%E3%82%A3%E3%83%86%E3%82%A3%E3%83%BC%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Peel%20the%20Apple%20%E9%9D%92%E6%98%A5%E3%82%B0%E3%83%A9%E3%83%95%E3%82%A3%E3%83%86%E3%82%A3%E3%83%BC"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": "TYPE-B",
+          "cover": "assets/jpop/peel-the-apple/album-1.webp",
+          "source": "https://peeltheapple.jp/news/post-2164/",
+          "sourceLabel": "Scaletta ufficiale",
+          "discs": [
+            {
+              "label": "CD audio",
+              "tracks": [
+                {
+                  "title": "めっちゃちっちゃらぶ",
+                  "youtube": "https://www.youtube.com/results?search_query=Peel%20the%20Apple%20%E3%82%81%E3%81%A3%E3%81%A1%E3%82%83%E3%81%A1%E3%81%A3%E3%81%A1%E3%82%83%E3%82%89%E3%81%B6%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Peel%20the%20Apple%20%E3%82%81%E3%81%A3%E3%81%A1%E3%82%83%E3%81%A1%E3%81%A3%E3%81%A1%E3%82%83%E3%82%89%E3%81%B6"
+                },
+                {
+                  "title": "VIVA夏サンシャイン",
+                  "youtube": "https://www.youtube.com/results?search_query=Peel%20the%20Apple%20VIVA%E5%A4%8F%E3%82%B5%E3%83%B3%E3%82%B7%E3%83%A3%E3%82%A4%E3%83%B3%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Peel%20the%20Apple%20VIVA%E5%A4%8F%E3%82%B5%E3%83%B3%E3%82%B7%E3%83%A3%E3%82%A4%E3%83%B3"
+                },
+                {
+                  "title": "バトン",
+                  "youtube": "https://www.youtube.com/results?search_query=Peel%20the%20Apple%20%E3%83%90%E3%83%88%E3%83%B3%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Peel%20the%20Apple%20%E3%83%90%E3%83%88%E3%83%B3"
+                },
+                {
+                  "title": "いつものスープ",
+                  "youtube": "https://www.youtube.com/results?search_query=Peel%20the%20Apple%20%E3%81%84%E3%81%A4%E3%82%82%E3%81%AE%E3%82%B9%E3%83%BC%E3%83%97%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Peel%20the%20Apple%20%E3%81%84%E3%81%A4%E3%82%82%E3%81%AE%E3%82%B9%E3%83%BC%E3%83%97"
+                },
+                {
+                  "title": "大好きだよ、ブロッサム",
+                  "youtube": "https://www.youtube.com/results?search_query=Peel%20the%20Apple%20%E5%A4%A7%E5%A5%BD%E3%81%8D%E3%81%A0%E3%82%88%E3%80%81%E3%83%96%E3%83%AD%E3%83%83%E3%82%B5%E3%83%A0%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Peel%20the%20Apple%20%E5%A4%A7%E5%A5%BD%E3%81%8D%E3%81%A0%E3%82%88%E3%80%81%E3%83%96%E3%83%AD%E3%83%83%E3%82%B5%E3%83%A0"
+                },
+                {
+                  "title": "冬色センチメンタル",
+                  "youtube": "https://www.youtube.com/results?search_query=Peel%20the%20Apple%20%E5%86%AC%E8%89%B2%E3%82%BB%E3%83%B3%E3%83%81%E3%83%A1%E3%83%B3%E3%82%BF%E3%83%AB%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Peel%20the%20Apple%20%E5%86%AC%E8%89%B2%E3%82%BB%E3%83%B3%E3%83%81%E3%83%A1%E3%83%B3%E3%82%BF%E3%83%AB"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": "TYPE-C",
+          "cover": "assets/jpop/peel-the-apple/album-2.webp",
+          "source": "https://peeltheapple.jp/news/post-2164/",
+          "sourceLabel": "Scaletta ufficiale",
+          "discs": [
+            {
+              "label": "CD audio",
+              "tracks": [
+                {
+                  "title": "めっちゃちっちゃらぶ",
+                  "youtube": "https://www.youtube.com/results?search_query=Peel%20the%20Apple%20%E3%82%81%E3%81%A3%E3%81%A1%E3%82%83%E3%81%A1%E3%81%A3%E3%81%A1%E3%82%83%E3%82%89%E3%81%B6%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Peel%20the%20Apple%20%E3%82%81%E3%81%A3%E3%81%A1%E3%82%83%E3%81%A1%E3%81%A3%E3%81%A1%E3%82%83%E3%82%89%E3%81%B6"
+                },
+                {
+                  "title": "VIVA夏サンシャイン",
+                  "youtube": "https://www.youtube.com/results?search_query=Peel%20the%20Apple%20VIVA%E5%A4%8F%E3%82%B5%E3%83%B3%E3%82%B7%E3%83%A3%E3%82%A4%E3%83%B3%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Peel%20the%20Apple%20VIVA%E5%A4%8F%E3%82%B5%E3%83%B3%E3%82%B7%E3%83%A3%E3%82%A4%E3%83%B3"
+                },
+                {
+                  "title": "バトン",
+                  "youtube": "https://www.youtube.com/results?search_query=Peel%20the%20Apple%20%E3%83%90%E3%83%88%E3%83%B3%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Peel%20the%20Apple%20%E3%83%90%E3%83%88%E3%83%B3"
+                },
+                {
+                  "title": "いつものスープ",
+                  "youtube": "https://www.youtube.com/results?search_query=Peel%20the%20Apple%20%E3%81%84%E3%81%A4%E3%82%82%E3%81%AE%E3%82%B9%E3%83%BC%E3%83%97%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Peel%20the%20Apple%20%E3%81%84%E3%81%A4%E3%82%82%E3%81%AE%E3%82%B9%E3%83%BC%E3%83%97"
+                },
+                {
+                  "title": "大好きだよ、ブロッサム",
+                  "youtube": "https://www.youtube.com/results?search_query=Peel%20the%20Apple%20%E5%A4%A7%E5%A5%BD%E3%81%8D%E3%81%A0%E3%82%88%E3%80%81%E3%83%96%E3%83%AD%E3%83%83%E3%82%B5%E3%83%A0%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Peel%20the%20Apple%20%E5%A4%A7%E5%A5%BD%E3%81%8D%E3%81%A0%E3%82%88%E3%80%81%E3%83%96%E3%83%AD%E3%83%83%E3%82%B5%E3%83%A0"
+                },
+                {
+                  "title": "Love me do",
+                  "youtube": "https://www.youtube.com/results?search_query=Peel%20the%20Apple%20Love%20me%20do%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Peel%20the%20Apple%20Love%20me%20do"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "spotlight": [
+    {
+      "id": "BG4-8rQi5BQ",
+      "title": "お願いサマータイム！",
+      "url": "https://www.youtube.com/watch?v=BG4-8rQi5BQ"
+    },
+    {
+      "id": "8xg8C93VbGo",
+      "title": "ぎゅっと、冬恋。",
+      "url": "https://www.youtube.com/watch?v=8xg8C93VbGo"
+    }
+  ],
+  "officialVideos": [],
+  "videoEditions": [],
+  "sources": [
+    {
+      "label": "Profilo, formazione e fotografie ufficiali",
+      "url": "https://peel-the-apple.com/profile/"
+    },
+    {
+      "label": "Video e notizie ufficiali",
+      "url": "https://peel-the-apple.com/"
+    },
+    {
+      "label": "Annuncio e scalette di Apple bobbing",
+      "url": "https://peeltheapple.jp/news/post-2164/"
+    }
+  ],
+  "catalogNote": "Profilo attuale: sette componenti e due membri di supporto. Apple bobbing documenta la formazione e le confezioni del 2023, distinte dalla formazione attuale."
+}

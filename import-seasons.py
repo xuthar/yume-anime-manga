@@ -14,8 +14,8 @@ def get(url):
   except Exception:
    if attempt==2:raise
    time.sleep(2+attempt*3)
-def parse_season(key,label,slug,period):
- url=f'https://myanimelist.net/anime/season/2026/{slug}'
+def parse_season(key,label,slug,period,year=2026):
+ url=f'https://myanimelist.net/anime/season/{year}/{slug}'
  p=CACHE/(key+'.html')
  if not p.exists():p.write_text(get(url))
  doc=html.fromstring(p.read_text());entries=[];items={}
@@ -45,7 +45,7 @@ def parse_season(key,label,slug,period):
   info=txt(one(c.xpath('.//div[@class="info"]')))
   date=txt(one(c.xpath('.//span[contains(@class,"js-start_date")]')))
   items[ident]={'id':ident,'malId':mal_id,'title':txt(a),'japanese':'','english':'','italian':'','url':a.get('href'),'format':group.replace('TV (New)','TV').replace('TV (Continuing)','TV').replace('Movie','Film'),'genres':genres,'studio':props.get('Studios',props.get('Studio','')),'source':props.get('Source',''),'episodes':int(re.search(r'(\d+) eps',info)[1]) if re.search(r'(\d+) eps',info) else None,'duration':re.search(r'(\d+) min',info)[1]+' min' if re.search(r'(\d+) min',info) else '', 'releaseDate':f'{date[:4]}-{date[4:6]}-{date[6:8]}' if len(date)==8 and date.isdigit() else '', 'score':txt(one(c.xpath('.//span[contains(@class,"js-score")]'))),'image':image.get('src') or image.get('data-src') if image is not None and not adult else '', 'adult':adult,'synopsisOriginal':synopsis[:1400] if not adult else '', 'synopsisIt':'','streaming':services,'otherStreaming':other,'streamingSource':streaming_source,'checkedAt':NOW}
- return {'key':key,'label':label,'year':2026,'period':period,'sourceUrl':url,'entries':entries},items
+ return {'key':key,'label':label,'year':year,'period':period,'sourceUrl':url,'entries':entries},items
 
 def detail(item):
  p=CACHE/(str(item['malId'])+'.html')

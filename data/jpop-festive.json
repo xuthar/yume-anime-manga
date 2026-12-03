@@ -1,0 +1,272 @@
+{
+  "artist": "FES☆TIVE",
+  "checkedAt": "2026-12-03",
+  "groupImage": "assets/jpop/festive/group.webp",
+  "members": [
+    {
+      "name": "Riona Yoda",
+      "japanese": "与田理央那",
+      "image": "assets/jpop/festive/riona-yoda.webp",
+      "link": "https://fstv.rizepro.net/profile",
+      "imageSource": "https://fstv.rizepro.net/profile",
+      "imageCredit": "Foto promozionale ufficiale · diritti riservati",
+      "bio": "Componente elencata nel profilo ufficiale verificato il 3 dicembre 2026."
+    },
+    {
+      "name": "Maaya Nishina",
+      "japanese": "仁科茉彩",
+      "image": "assets/jpop/festive/maaya-nishina.webp",
+      "link": "https://fstv.rizepro.net/profile",
+      "imageSource": "https://fstv.rizepro.net/profile",
+      "imageCredit": "Foto promozionale ufficiale · diritti riservati",
+      "bio": "Componente elencata nel profilo ufficiale verificato il 3 dicembre 2026."
+    },
+    {
+      "name": "Nanami Hoshino",
+      "japanese": "星乃ななみ",
+      "image": "assets/jpop/festive/nanami-hoshino.webp",
+      "link": "https://fstv.rizepro.net/profile",
+      "imageSource": "https://fstv.rizepro.net/profile",
+      "imageCredit": "Foto promozionale ufficiale · diritti riservati",
+      "bio": "Componente elencata nel profilo ufficiale verificato il 3 dicembre 2026."
+    },
+    {
+      "name": "Airi Koshiba",
+      "japanese": "小柴あいり",
+      "image": "assets/jpop/festive/airi-koshiba.webp",
+      "link": "https://fstv.rizepro.net/profile",
+      "imageSource": "https://fstv.rizepro.net/profile",
+      "imageCredit": "Foto promozionale ufficiale · diritti riservati",
+      "bio": "Componente elencata nel profilo ufficiale verificato il 3 dicembre 2026."
+    },
+    {
+      "name": "Rena Kawai",
+      "japanese": "カワイレナ",
+      "image": "assets/jpop/festive/rena-kawai.webp",
+      "link": "https://fstv.rizepro.net/profile",
+      "imageSource": "https://fstv.rizepro.net/profile",
+      "imageCredit": "Foto promozionale ufficiale · diritti riservati",
+      "bio": "Componente elencata nel profilo ufficiale verificato il 3 dicembre 2026."
+    },
+    {
+      "name": "Runa Shiromiya",
+      "japanese": "白宮瑠夏",
+      "image": "assets/jpop/festive/runa-shiromiya.webp",
+      "link": "https://fstv.rizepro.net/profile",
+      "imageSource": "https://fstv.rizepro.net/profile",
+      "imageCredit": "Foto promozionale ufficiale · diritti riservati",
+      "bio": "Componente elencata nel profilo ufficiale verificato il 3 dicembre 2026."
+    },
+    {
+      "name": "Ruri Koto",
+      "japanese": "琴るり",
+      "image": "assets/jpop/festive/ruri-koto.webp",
+      "link": "https://fstv.rizepro.net/profile",
+      "imageSource": "https://fstv.rizepro.net/profile",
+      "imageCredit": "Foto promozionale ufficiale · diritti riservati",
+      "bio": "Componente elencata nel profilo ufficiale verificato il 3 dicembre 2026."
+    },
+    {
+      "name": "Hina Kato",
+      "japanese": "加藤ひな",
+      "image": "assets/jpop/festive/hina-kato.webp",
+      "link": "https://fstv.rizepro.net/profile",
+      "imageSource": "https://fstv.rizepro.net/profile",
+      "imageCredit": "Foto promozionale ufficiale · diritti riservati",
+      "bio": "Componente elencata nel profilo ufficiale verificato il 3 dicembre 2026."
+    }
+  ],
+  "albums": [
+    {
+      "id": "festive-queen-of-idol",
+      "title": "QUEEN OF IDOL",
+      "date": "2025-11-19",
+      "kind": "ep",
+      "note": "Scaletta trascritta dalla fonte ufficiale. Le confezioni e le formazioni storiche restano distinte dal profilo attuale; i pulsanti dei brani aprono ricerche di ascolto.",
+      "source": "https://www.tkma.co.jp/jpop_release_detail/festive.html?rid=18287",
+      "trackSource": "https://www.tkma.co.jp/jpop_release_detail/festive.html?rid=18287",
+      "defaultEdition": 0,
+      "editions": [
+        {
+          "label": "TYPE-A",
+          "cover": "assets/jpop/festive/album-0.webp",
+          "source": "https://www.tkma.co.jp/jpop_release_detail/festive.html?rid=18287",
+          "sourceLabel": "Scaletta ufficiale",
+          "discs": [
+            {
+              "label": "CD audio",
+              "tracks": [
+                {
+                  "title": "QUEEN OF IDOL ～Overture～",
+                  "youtube": "https://www.youtube.com/results?search_query=FES%E2%98%86TIVE%20QUEEN%20OF%20IDOL%20%EF%BD%9EOverture%EF%BD%9E%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/FES%E2%98%86TIVE%20QUEEN%20OF%20IDOL%20%EF%BD%9EOverture%EF%BD%9E"
+                },
+                {
+                  "title": "沼落ちスパーリング",
+                  "youtube": "https://www.youtube.com/results?search_query=FES%E2%98%86TIVE%20%E6%B2%BC%E8%90%BD%E3%81%A1%E3%82%B9%E3%83%91%E3%83%BC%E3%83%AA%E3%83%B3%E3%82%B0%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/FES%E2%98%86TIVE%20%E6%B2%BC%E8%90%BD%E3%81%A1%E3%82%B9%E3%83%91%E3%83%BC%E3%83%AA%E3%83%B3%E3%82%B0"
+                },
+                {
+                  "title": "絆∞",
+                  "youtube": "https://www.youtube.com/results?search_query=FES%E2%98%86TIVE%20%E7%B5%86%E2%88%9E%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/FES%E2%98%86TIVE%20%E7%B5%86%E2%88%9E"
+                },
+                {
+                  "title": "千客万来！フロアモンスター",
+                  "youtube": "https://www.youtube.com/results?search_query=FES%E2%98%86TIVE%20%E5%8D%83%E5%AE%A2%E4%B8%87%E6%9D%A5%EF%BC%81%E3%83%95%E3%83%AD%E3%82%A2%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/FES%E2%98%86TIVE%20%E5%8D%83%E5%AE%A2%E4%B8%87%E6%9D%A5%EF%BC%81%E3%83%95%E3%83%AD%E3%82%A2%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC"
+                },
+                {
+                  "title": "フルーツパラソル",
+                  "youtube": "https://www.youtube.com/results?search_query=FES%E2%98%86TIVE%20%E3%83%95%E3%83%AB%E3%83%BC%E3%83%84%E3%83%91%E3%83%A9%E3%82%BD%E3%83%AB%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/FES%E2%98%86TIVE%20%E3%83%95%E3%83%AB%E3%83%BC%E3%83%84%E3%83%91%E3%83%A9%E3%82%BD%E3%83%AB"
+                },
+                {
+                  "title": "僕らのフラグメント",
+                  "youtube": "https://www.youtube.com/results?search_query=FES%E2%98%86TIVE%20%E5%83%95%E3%82%89%E3%81%AE%E3%83%95%E3%83%A9%E3%82%B0%E3%83%A1%E3%83%B3%E3%83%88%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/FES%E2%98%86TIVE%20%E5%83%95%E3%82%89%E3%81%AE%E3%83%95%E3%83%A9%E3%82%B0%E3%83%A1%E3%83%B3%E3%83%88"
+                },
+                {
+                  "title": "レフト↔︎ライト",
+                  "youtube": "https://www.youtube.com/results?search_query=FES%E2%98%86TIVE%20%E3%83%AC%E3%83%95%E3%83%88%E2%86%94%EF%B8%8E%E3%83%A9%E3%82%A4%E3%83%88%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/FES%E2%98%86TIVE%20%E3%83%AC%E3%83%95%E3%83%88%E2%86%94%EF%B8%8E%E3%83%A9%E3%82%A4%E3%83%88"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": "TYPE-B",
+          "cover": "assets/jpop/festive/album-1.webp",
+          "source": "https://www.tkma.co.jp/jpop_release_detail/festive.html?rid=18286",
+          "sourceLabel": "Scaletta ufficiale",
+          "discs": [
+            {
+              "label": "CD audio",
+              "tracks": [
+                {
+                  "title": "QUEEN OF IDOL ～Overture～",
+                  "youtube": "https://www.youtube.com/results?search_query=FES%E2%98%86TIVE%20QUEEN%20OF%20IDOL%20%EF%BD%9EOverture%EF%BD%9E%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/FES%E2%98%86TIVE%20QUEEN%20OF%20IDOL%20%EF%BD%9EOverture%EF%BD%9E"
+                },
+                {
+                  "title": "沼落ちスパーリング",
+                  "youtube": "https://www.youtube.com/results?search_query=FES%E2%98%86TIVE%20%E6%B2%BC%E8%90%BD%E3%81%A1%E3%82%B9%E3%83%91%E3%83%BC%E3%83%AA%E3%83%B3%E3%82%B0%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/FES%E2%98%86TIVE%20%E6%B2%BC%E8%90%BD%E3%81%A1%E3%82%B9%E3%83%91%E3%83%BC%E3%83%AA%E3%83%B3%E3%82%B0"
+                },
+                {
+                  "title": "絆∞",
+                  "youtube": "https://www.youtube.com/results?search_query=FES%E2%98%86TIVE%20%E7%B5%86%E2%88%9E%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/FES%E2%98%86TIVE%20%E7%B5%86%E2%88%9E"
+                },
+                {
+                  "title": "千客万来！フロアモンスター",
+                  "youtube": "https://www.youtube.com/results?search_query=FES%E2%98%86TIVE%20%E5%8D%83%E5%AE%A2%E4%B8%87%E6%9D%A5%EF%BC%81%E3%83%95%E3%83%AD%E3%82%A2%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/FES%E2%98%86TIVE%20%E5%8D%83%E5%AE%A2%E4%B8%87%E6%9D%A5%EF%BC%81%E3%83%95%E3%83%AD%E3%82%A2%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC"
+                },
+                {
+                  "title": "フルーツパラソル",
+                  "youtube": "https://www.youtube.com/results?search_query=FES%E2%98%86TIVE%20%E3%83%95%E3%83%AB%E3%83%BC%E3%83%84%E3%83%91%E3%83%A9%E3%82%BD%E3%83%AB%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/FES%E2%98%86TIVE%20%E3%83%95%E3%83%AB%E3%83%BC%E3%83%84%E3%83%91%E3%83%A9%E3%82%BD%E3%83%AB"
+                },
+                {
+                  "title": "僕らのフラグメント",
+                  "youtube": "https://www.youtube.com/results?search_query=FES%E2%98%86TIVE%20%E5%83%95%E3%82%89%E3%81%AE%E3%83%95%E3%83%A9%E3%82%B0%E3%83%A1%E3%83%B3%E3%83%88%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/FES%E2%98%86TIVE%20%E5%83%95%E3%82%89%E3%81%AE%E3%83%95%E3%83%A9%E3%82%B0%E3%83%A1%E3%83%B3%E3%83%88"
+                },
+                {
+                  "title": "夏に恋して",
+                  "youtube": "https://www.youtube.com/results?search_query=FES%E2%98%86TIVE%20%E5%A4%8F%E3%81%AB%E6%81%8B%E3%81%97%E3%81%A6%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/FES%E2%98%86TIVE%20%E5%A4%8F%E3%81%AB%E6%81%8B%E3%81%97%E3%81%A6"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": "TYPE-C",
+          "cover": "assets/jpop/festive/album-2.webp",
+          "source": "https://www.tkma.co.jp/jpop_release_detail/festive.html?rid=18285",
+          "sourceLabel": "Scaletta ufficiale",
+          "discs": [
+            {
+              "label": "CD audio",
+              "tracks": [
+                {
+                  "title": "QUEEN OF IDOL ～Overture～",
+                  "youtube": "https://www.youtube.com/results?search_query=FES%E2%98%86TIVE%20QUEEN%20OF%20IDOL%20%EF%BD%9EOverture%EF%BD%9E%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/FES%E2%98%86TIVE%20QUEEN%20OF%20IDOL%20%EF%BD%9EOverture%EF%BD%9E"
+                },
+                {
+                  "title": "沼落ちスパーリング",
+                  "youtube": "https://www.youtube.com/results?search_query=FES%E2%98%86TIVE%20%E6%B2%BC%E8%90%BD%E3%81%A1%E3%82%B9%E3%83%91%E3%83%BC%E3%83%AA%E3%83%B3%E3%82%B0%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/FES%E2%98%86TIVE%20%E6%B2%BC%E8%90%BD%E3%81%A1%E3%82%B9%E3%83%91%E3%83%BC%E3%83%AA%E3%83%B3%E3%82%B0"
+                },
+                {
+                  "title": "絆∞",
+                  "youtube": "https://www.youtube.com/results?search_query=FES%E2%98%86TIVE%20%E7%B5%86%E2%88%9E%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/FES%E2%98%86TIVE%20%E7%B5%86%E2%88%9E"
+                },
+                {
+                  "title": "千客万来！フロアモンスター",
+                  "youtube": "https://www.youtube.com/results?search_query=FES%E2%98%86TIVE%20%E5%8D%83%E5%AE%A2%E4%B8%87%E6%9D%A5%EF%BC%81%E3%83%95%E3%83%AD%E3%82%A2%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/FES%E2%98%86TIVE%20%E5%8D%83%E5%AE%A2%E4%B8%87%E6%9D%A5%EF%BC%81%E3%83%95%E3%83%AD%E3%82%A2%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC"
+                },
+                {
+                  "title": "フルーツパラソル",
+                  "youtube": "https://www.youtube.com/results?search_query=FES%E2%98%86TIVE%20%E3%83%95%E3%83%AB%E3%83%BC%E3%83%84%E3%83%91%E3%83%A9%E3%82%BD%E3%83%AB%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/FES%E2%98%86TIVE%20%E3%83%95%E3%83%AB%E3%83%BC%E3%83%84%E3%83%91%E3%83%A9%E3%82%BD%E3%83%AB"
+                },
+                {
+                  "title": "僕らのフラグメント",
+                  "youtube": "https://www.youtube.com/results?search_query=FES%E2%98%86TIVE%20%E5%83%95%E3%82%89%E3%81%AE%E3%83%95%E3%83%A9%E3%82%B0%E3%83%A1%E3%83%B3%E3%83%88%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/FES%E2%98%86TIVE%20%E5%83%95%E3%82%89%E3%81%AE%E3%83%95%E3%83%A9%E3%82%B0%E3%83%A1%E3%83%B3%E3%83%88"
+                },
+                {
+                  "title": "ヨーソロー",
+                  "youtube": "https://www.youtube.com/results?search_query=FES%E2%98%86TIVE%20%E3%83%A8%E3%83%BC%E3%82%BD%E3%83%AD%E3%83%BC%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/FES%E2%98%86TIVE%20%E3%83%A8%E3%83%BC%E3%82%BD%E3%83%AD%E3%83%BC"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "spotlight": [],
+  "officialVideos": [],
+  "videoEditions": [],
+  "sources": [
+    {
+      "label": "Formazione e fotografie ufficiali",
+      "url": "https://fstv.rizepro.net/profile"
+    },
+    {
+      "label": "Catalogo Tokuma Japan",
+      "url": "https://www.tkma.co.jp/jpop_release/festive.html"
+    }
+  ],
+  "catalogNote": "Otto componenti nel profilo ufficiale verificato il 3 dicembre 2026. Selezione discografica iniziale, con tre confezioni audio distinte."
+}

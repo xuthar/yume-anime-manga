@@ -196,6 +196,7 @@ function card(p){
  const actions=make('div','sport-card-actions');const button=make('button',null,'Scheda ↗');button.type='button';button.addEventListener('click',()=>detail(p));
  actions.append(button,external('Fonte ufficiale ↗',sourceButton(p).url));if(p.photoSource||p.photoFile)actions.append(external('Licenza foto ↗',p.photoSource||'https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(p.photoFile)));
  if(p.verifiedLinks.length){for(const [name,url] of p.verifiedLinks.slice(0,2))actions.append(external(name+' ↗',url))}
+ if(p.photoAttribution)content.append(make('p','sport-roman',p.photoAttribution));
  content.append(actions);article.append(content);return article
 }
 function detail(p){
@@ -292,6 +293,7 @@ function applyPhotoIndexSport(){
   p.photoUrls=[...new Set(urls)].slice(0,7);
   p.photo=p.photoUrls[0];p.photoFile=item.file||p.photoFile;
   p.photoSource=item.source||null;
+  p.photoAttribution=[item.author,item.license].filter(Boolean).join(' · ');
   if(item.qid&&!p.entityId)p.entityId=item.qid;
   p.imageFailed=false;
   added++;

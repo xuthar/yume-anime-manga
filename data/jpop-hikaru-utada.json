@@ -1,14 +1,16 @@
 {
   "artist": "Hikaru Utada",
   "checkedAt": "2026-11-12",
-  "groupImage": "",
+  "groupImage": "assets/jpop/hikaru-utada/group.webp",
   "members": [
     {
       "name": "Hikaru Utada",
       "japanese": "宇多田ヒカル",
       "bio": "Cantautrice e produttrice giapponese; profilo e discografia consultabili sul sito ufficiale.",
-      "image": "",
-      "link": "https://www.utadahikaru.jp/profile/"
+      "image": "assets/jpop/hikaru-utada/group.webp",
+      "link": "https://www.utadahikaru.jp/profile/",
+      "imageSource": "https://www.utadahikaru.jp/profile/",
+      "imageCredit": "Foto promozionale ufficiale · diritti riservati"
     }
   ],
   "albums": [
@@ -75,5 +77,6 @@
     }
   ],
   "excluded": [],
-  "catalogNote": "Selezione iniziale di uscite verificata sul sito ufficiale. Le scalette non sono state ricostruite quando non disponibili nella scheda consultata."
+  "catalogNote": "Selezione iniziale di uscite verificata sul sito ufficiale. Le scalette non sono state ricostruite quando non disponibili nella scheda consultata.",
+  "photoCheckedAt": "2026-12-03"
 }

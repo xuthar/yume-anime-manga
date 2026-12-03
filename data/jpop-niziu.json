@@ -1,70 +1,88 @@
 {
   "artist": "NiziU",
   "checkedAt": "2026-11-12",
-  "groupImage": "",
+  "groupImage": "assets/jpop/niziu/group.webp",
   "members": [
     {
       "name": "MAKO",
       "japanese": "",
       "bio": "Componente elencata nel profilo ufficiale del gruppo.",
-      "image": "",
-      "link": "https://niziu.jype.com/profile"
+      "image": "assets/jpop/niziu/mako.webp",
+      "link": "https://niziu.jype.com/profile",
+      "imageSource": "https://niziu.com/s/n123/search/artist",
+      "imageCredit": "Foto promozionale ufficiale · diritti riservati"
     },
     {
       "name": "RIO",
       "japanese": "",
       "bio": "Componente elencata nel profilo ufficiale del gruppo.",
-      "image": "",
-      "link": "https://niziu.jype.com/profile"
+      "image": "assets/jpop/niziu/rio.webp",
+      "link": "https://niziu.jype.com/profile",
+      "imageSource": "https://niziu.com/s/n123/search/artist",
+      "imageCredit": "Foto promozionale ufficiale · diritti riservati"
     },
     {
       "name": "MAYA",
       "japanese": "",
       "bio": "Componente elencata nel profilo ufficiale del gruppo.",
-      "image": "",
-      "link": "https://niziu.jype.com/profile"
+      "image": "assets/jpop/niziu/maya.webp",
+      "link": "https://niziu.jype.com/profile",
+      "imageSource": "https://niziu.com/s/n123/search/artist",
+      "imageCredit": "Foto promozionale ufficiale · diritti riservati"
     },
     {
       "name": "RIKU",
       "japanese": "",
       "bio": "Componente elencata nel profilo ufficiale del gruppo.",
-      "image": "",
-      "link": "https://niziu.jype.com/profile"
+      "image": "assets/jpop/niziu/riku.webp",
+      "link": "https://niziu.jype.com/profile",
+      "imageSource": "https://niziu.com/s/n123/search/artist",
+      "imageCredit": "Foto promozionale ufficiale · diritti riservati"
     },
     {
       "name": "AYAKA",
       "japanese": "",
       "bio": "Componente elencata nel profilo ufficiale del gruppo.",
-      "image": "",
-      "link": "https://niziu.jype.com/profile"
+      "image": "assets/jpop/niziu/ayaka.webp",
+      "link": "https://niziu.jype.com/profile",
+      "imageSource": "https://niziu.com/s/n123/search/artist",
+      "imageCredit": "Foto promozionale ufficiale · diritti riservati"
     },
     {
       "name": "MAYUKA",
       "japanese": "",
       "bio": "Componente elencata nel profilo ufficiale del gruppo.",
-      "image": "",
-      "link": "https://niziu.jype.com/profile"
+      "image": "assets/jpop/niziu/mayuka.webp",
+      "link": "https://niziu.jype.com/profile",
+      "imageSource": "https://niziu.com/s/n123/search/artist",
+      "imageCredit": "Foto promozionale ufficiale · diritti riservati"
     },
     {
       "name": "RIMA",
       "japanese": "",
       "bio": "Componente elencata nel profilo ufficiale del gruppo.",
-      "image": "",
-      "link": "https://niziu.jype.com/profile"
+      "image": "assets/jpop/niziu/rima.webp",
+      "link": "https://niziu.jype.com/profile",
+      "imageSource": "https://niziu.com/s/n123/search/artist",
+      "imageCredit": "Foto promozionale ufficiale · diritti riservati"
     },
     {
       "name": "MIIHI",
       "japanese": "",
       "bio": "Componente elencata nel profilo ufficiale del gruppo.",
-      "image": "",
-      "link": "https://niziu.jype.com/profile"
+      "image": "assets/jpop/niziu/miihi.webp",
+      "link": "https://niziu.jype.com/profile",
+      "imageSource": "https://niziu.com/s/n123/search/artist",
+      "imageCredit": "Foto promozionale ufficiale · diritti riservati"
     },
     {
       "name": "NINA",
       "japanese": "",
       "bio": "Componente elencata nel profilo ufficiale del gruppo.",
-      "image": "",
-      "link": "https://niziu.jype.com/profile"
+      "image": "assets/jpop/niziu/nina.webp",
+      "link": "https://niziu.jype.com/profile",
+      "imageSource": "https://niziu.com/s/n123/search/artist",
+      "imageCredit": "Foto promozionale ufficiale · diritti riservati"
     }
   ],
   "albums": [
@@ -152,8 +170,13 @@
     {
       "label": "Discografia ufficiale",
       "url": "https://niziu.com/s/n123/artist/00/discography"
+    },
+    {
+      "label": "Profili e fotografie ufficiali",
+      "url": "https://niziu.com/s/n123/search/artist"
     }
   ],
   "excluded": [],
-  "catalogNote": "Selezione iniziale basata sulle fonti ufficiali elencate. Non sono stati assegnati ritratti individuali o copertine senza un collegamento diretto verificato."
+  "catalogNote": "Selezione iniziale basata sulle fonti ufficiali elencate. Non sono stati assegnati ritratti individuali o copertine senza un collegamento diretto verificato.",
+  "photoCheckedAt": "2026-12-03"
 }

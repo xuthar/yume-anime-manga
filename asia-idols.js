@@ -230,6 +230,8 @@ function card(p){
  const source=groupSource(p);
  links.append(btn);if(source)links.append(external('Foto ufficiali ↗',source.url));
  if(p.verifiedLinks?.length)for(const [name,url] of p.verifiedLinks.slice(0,2))links.append(external(name+' ↗',url));
+ if(p.photoAttribution)text.append($make('p','asia-meta',p.photoAttribution));
+ if(p.photoSource)links.append(external('Foto e licenza ↗',p.photoSource));
  text.append(links);article.append(text);return article
 }
 function detail(p){
@@ -339,7 +341,7 @@ function applyPhotoIndexAsia(){
   if(!item?.verified||!item.photo)continue;
   const original=item.file?'https://commons.wikimedia.org/wiki/Special:FilePath/'+encodeURIComponent(item.file.replace(/^File:/i,'').replace(/ /g,'_'))+'?width=500':null;
   p.photoUrls=[...new Set([item.photo,...(item.alternates||[]),original,...(p.photoUrls||[])].filter(u=>typeof u==='string'&&u.startsWith('https://')))].slice(0,8);
-  p.photo=p.photoUrls[0];p.photoFile=item.file||p.photoFile;p.photoSource=item.source||null;p.photoAttribution='Ritratto associato all’artista tramite fonte Commons';
+  p.photo=p.photoUrls[0];p.photoFile=item.file||p.photoFile;p.photoSource=item.source||null;p.photoAttribution=[item.author,item.license].filter(Boolean).join(' · ');
   if(item.qid&&!p.entityId)p.entityId=item.qid;
   p.broken=false;added++;
  }

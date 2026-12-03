@@ -1,0 +1,248 @@
+{
+  "checkedAt": "2026-12-03T13:54:57.934638+00:00",
+  "source": "MyAnimeList seasonal listings",
+  "seasons": [
+    {
+      "key": "autumn-2026",
+      "before": 181,
+      "after": 199,
+      "sourceUrl": "https://myanimelist.net/anime/season/2026/fall"
+    },
+    {
+      "key": "winter-2027",
+      "before": 67,
+      "after": 81,
+      "sourceUrl": "https://myanimelist.net/anime/season/2027/winter"
+    },
+    {
+      "key": "spring-2027",
+      "before": 21,
+      "after": 34,
+      "sourceUrl": "https://myanimelist.net/anime/season/2027/spring"
+    }
+  ],
+  "added": [
+    {
+      "id": "anime-65409",
+      "title": "Gelpiyo 2nd Season"
+    },
+    {
+      "id": "anime-65466",
+      "title": "Pop Pap Polters"
+    },
+    {
+      "id": "anime-65485",
+      "title": "Oha Suta Dai Go Gakuen"
+    },
+    {
+      "id": "anime-64448",
+      "title": "Doupo Cangqiong Movie: Shuang Di Zhi Zhan"
+    },
+    {
+      "id": "anime-62717",
+      "title": "Wu Dong Qian Kun 7th Season"
+    },
+    {
+      "id": "anime-59637",
+      "title": "Huo Wang"
+    },
+    {
+      "id": "anime-65517",
+      "title": "Da Zhuzai: Nian Fan 3"
+    },
+    {
+      "id": "anime-65444",
+      "title": "Orochi: Seventh Echoes Pilot Film"
+    },
+    {
+      "id": "anime-65343",
+      "title": "Beach Therapy"
+    },
+    {
+      "id": "anime-65529",
+      "title": "San Ti Duanpian Ji: Pingxing Zhi Jing"
+    },
+    {
+      "id": "anime-65344",
+      "title": "Warning"
+    },
+    {
+      "id": "anime-65425",
+      "title": "Oyatsushiba"
+    },
+    {
+      "id": "anime-65422",
+      "title": "Wondering Mate"
+    },
+    {
+      "id": "anime-65615",
+      "title": "Ninja Skooler Pilot Film"
+    },
+    {
+      "id": "anime-65605",
+      "title": "Shinkalion Trads"
+    },
+    {
+      "id": "anime-50855",
+      "title": "Yamato yo, Towa ni: Rebel 3199"
+    },
+    {
+      "id": "anime-61968",
+      "title": "Monogatari Series: Off & Monster Season - Wazamonogatari: Karen Ogre"
+    },
+    {
+      "id": "anime-59928",
+      "title": "Ookami to Koushinryou: Merchant Meets the Wise Wolf 2nd Season"
+    },
+    {
+      "id": "anime-60253",
+      "title": "Isekai Munchkin: HP1 no Mama de Saikyou Saisoku Dungeon Kouryaku"
+    },
+    {
+      "id": "anime-65323",
+      "title": "Spirit Circle"
+    },
+    {
+      "id": "anime-65025",
+      "title": "Neko to Ryuu 2nd Season"
+    },
+    {
+      "id": "anime-64608",
+      "title": "Toratsugumi: Tsugumi Project"
+    },
+    {
+      "id": "anime-64466",
+      "title": "Nabe ni Tama wo Ukenagara"
+    },
+    {
+      "id": "anime-64906",
+      "title": "Aoharu Once More"
+    },
+    {
+      "id": "anime-65437",
+      "title": "Isekai Douraku ni Akitara"
+    },
+    {
+      "id": "anime-65053",
+      "title": "Shin Oishinbo"
+    },
+    {
+      "id": "anime-57821",
+      "title": "Wanpaku! Touken Ranbu"
+    },
+    {
+      "id": "anime-65584",
+      "title": "Mob-gao Reijou: Otome Game Sekai no Akuyaku Reijou ni Tensei shita noni Doushite Kou Natta"
+    },
+    {
+      "id": "anime-65423",
+      "title": "Peropero★Sparkles"
+    },
+    {
+      "id": "anime-65601",
+      "title": "Neko Neko Sangokushi"
+    },
+    {
+      "id": "anime-65451",
+      "title": "Atashin'chi Next 3rd Season"
+    },
+    {
+      "id": "anime-63735",
+      "title": "Boku no Kokoro no Yabai Yatsu 3rd Season"
+    },
+    {
+      "id": "anime-60267",
+      "title": "Yuru Camp△ Season 4"
+    },
+    {
+      "id": "anime-64059",
+      "title": "Boushoku no Berserk Season 2"
+    },
+    {
+      "id": "anime-60275",
+      "title": "Boukyaku Battery (TV) 2nd Season"
+    },
+    {
+      "id": "anime-64664",
+      "title": "Kusunoki-san wa Koukou Debut ni Shippai shiteiru"
+    },
+    {
+      "id": "anime-59235",
+      "title": "Minami-ke Korekara"
+    },
+    {
+      "id": "anime-63472",
+      "title": "Namidaame to Serenade"
+    },
+    {
+      "id": "anime-64877",
+      "title": "Boku no Suki na Hito ga Suki na Hito"
+    },
+    {
+      "id": "anime-64643",
+      "title": "Yurayura Q"
+    },
+    {
+      "id": "anime-65608",
+      "title": "Kuru Hi mo Neko Me~waku"
+    },
+    {
+      "id": "anime-63960",
+      "title": "Hidan no Aria: Corto"
+    },
+    {
+      "id": "anime-57584",
+      "title": "Kage no Jitsuryokusha ni Naritakute! Movie: Zankyou-hen"
+    },
+    {
+      "id": "anime-65603",
+      "title": "Meitantei Conan Movie 30: Futari no Sherlock"
+    }
+  ],
+  "officialDateConflicts": [
+    {
+      "id": "anime-57612",
+      "official": "2026-10-07",
+      "mal": "2026-10-08",
+      "source": "https://www.crunchyroll.com/it/news/seasonal-lineup/2026/9/15/autunno-anime-2026-crunchyroll"
+    },
+    {
+      "id": "anime-63140",
+      "official": "2026-09-26",
+      "mal": "2026-10-03",
+      "source": "https://www.crunchyroll.com/it/news/seasonal-lineup/2026/9/15/autunno-anime-2026-crunchyroll"
+    },
+    {
+      "id": "anime-58934",
+      "official": "2027-01-09",
+      "mal": "2027-01-10",
+      "source": "https://www.aniplex.co.jp/lineup/mashle-3rd/news/detail/?id=71682"
+    }
+  ],
+  "errors": [
+    {
+      "id": "anime-65568",
+      "reason": "New detail unavailable or editorial review required"
+    },
+    {
+      "id": "anime-65326",
+      "reason": "New detail unavailable or editorial review required"
+    },
+    {
+      "id": "anime-65325",
+      "reason": "New detail unavailable or editorial review required"
+    },
+    {
+      "id": "anime-65567",
+      "reason": "New detail unavailable or editorial review required"
+    },
+    {
+      "id": "anime-65569",
+      "reason": "New detail unavailable or editorial review required"
+    },
+    {
+      "id": "anime-65566",
+      "reason": "New detail unavailable or editorial review required"
+    }
+  ]
+}

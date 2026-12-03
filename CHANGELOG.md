@@ -1,4 +1,8 @@
 ## 2026-11-07 · Fix definitivo notifiche workflow calendario episodi
+
+## 3 dicembre 2026
+
+Aggiornati calendari anime, manga e light novel IT/EN e relativo storico; 44 nuove schede Seasons. Aggiunte le pagine Task have Fun, Peel the Apple e FES☆TIVE, aggiornati ritratti ufficiali e miniature Commons, archiviate quattro newsletter. Verifiche su dati, collegamenti e pubblicazione Pages.
 - Un errore HTTP 429, una pagina HTML differente o dati non verificabili da AnimeClick producono un warning GitHub Actions, **non** un fallimento del workflow quando esiste uno snapshot valido.
 - In caso di indisponibilità, il file del calendario e il suo timestamp restano intatti; non si inventano episodi.
 - Il commit dei calendari e il deploy GitHub Pages vengono eseguiti soltanto in presenza di dati nuovi validi; altrimenti entrambi sono saltati.

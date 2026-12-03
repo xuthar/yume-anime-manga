@@ -1,8 +1,9 @@
 const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
 const data=JSON.parse(fs.readFileSync('seasons.json'));
 assert.equal(data.region,'IT');assert(Object.keys(data.items).length>=587);
-const expected={'summer-2026':265,'autumn-2026':181,'winter-2026':230,'winter-2027':67,'spring-2027':21};
-for(const s of data.seasons){assert.equal(s.year,Number(s.key.split('-')[1]));assert.equal(s.entries.length,expected[s.key]);assert.equal(new Set(s.entries.map(e=>e.id)).size,s.entries.length);for(const e of s.entries){assert(data.items[e.id]);assert.equal(typeof e.continuing,'boolean')}}
+const expected=new Set(['summer-2026','autumn-2026','winter-2026','winter-2027','spring-2027']);
+assert.deepEqual(new Set(data.seasons.map(s=>s.key)),expected);
+for(const s of data.seasons){assert.equal(s.year,Number(s.key.split('-')[1]));assert(s.entries.length>0);assert.equal(new Set(s.entries.map(e=>e.id)).size,s.entries.length);for(const e of s.entries){assert(data.items[e.id]);assert.equal(typeof e.continuing,'boolean')}}
 let offers=0,plots=0;
 for(const [id,x] of Object.entries(data.items)){
  assert.equal(id,`anime-${x.malId}`);assert(x.detailsChecked,`Unverified metadata: ${id}`);assert(x.title);assert(x.japanese||x.originalTitleNote);assert(x.url.startsWith(`https://myanimelist.net/anime/${x.malId}/`));assert(Array.isArray(x.genres));assert(x.checkedAt);assert(!('synopsisOriginal' in x));

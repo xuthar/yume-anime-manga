@@ -332,6 +332,8 @@ function item(p){
  }
  if(p.qid)actions.append(link('Wikidata ↗','https://www.wikidata.org/wiki/'+p.qid));
  const portrait=photoRecord(p);
+ if(p.jpopPage&&/^[a-z0-9-]+\.html$/.test(p.jpopPage))actions.append(link('Scheda e discografia ↗',new URL(p.jpopPage,document.baseURI).href));
+ if(portrait?.author&&portrait?.license)contents.append(make('p','discovery-photo-caveat',portrait.author+' · '+portrait.license));
  if(p.photoFile&&p.photoSource&&!portrait?.verified)actions.append(link('Foto · fonte e licenza ↗',p.photoSource));
  if(portrait?.verified&&portrait.source){
   actions.append(link(p.editorialPhoto?'Foto · fonte originale ↗':'Foto e licenza ↗',portrait.source));

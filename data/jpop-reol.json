@@ -1,14 +1,16 @@
 {
   "artist": "Reol",
   "checkedAt": "2026-11-12",
-  "groupImage": "",
+  "groupImage": "assets/jpop/reol/group.webp",
   "members": [
     {
       "name": "Reol",
       "japanese": "れをる",
       "bio": "Artista solista giapponese; profilo e pubblicazioni consultabili sul sito ufficiale.",
-      "image": "",
-      "link": "https://reol.jp/"
+      "image": "assets/jpop/reol/group.webp",
+      "link": "https://reol.jp/",
+      "imageSource": "https://reol.jp/",
+      "imageCredit": "Foto promozionale ufficiale · diritti riservati"
     }
   ],
   "albums": [
@@ -72,8 +74,13 @@
     {
       "label": "Discografia ufficiale",
       "url": "https://reol.jp/discography/"
+    },
+    {
+      "label": "Profili e fotografie ufficiali",
+      "url": "https://reol.jp/feature/profile"
     }
   ],
   "excluded": [],
-  "catalogNote": "Selezione iniziale basata sulla discografia ufficiale. Le scalette non documentate restano vuote."
+  "catalogNote": "Selezione iniziale basata sulla discografia ufficiale. Le scalette non documentate restano vuote.",
+  "photoCheckedAt": "2026-12-03"
 }

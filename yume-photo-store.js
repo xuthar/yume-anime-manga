@@ -75,9 +75,14 @@
  // A saved thumbnail is not necessarily still accessible. Preserve the
  // separately documented Commons fallback even when an index match exists.
  // This repair serves Japanese idols, Asia Idols, Sport Idols and Young Stars.
+ const localPortrait=record=>{
+  if(!record||!/^assets\/idols\/portraits\/[a-f0-9]{20}\.webp$/.test(record.localPhoto||''))return record;
+  return {...record,photo:new URL(record.localPhoto,document.baseURI).href,
+   alternates:[record.photo,...(record.alternates||[])].filter(Boolean)};
+ };
  const read=(kind,name,country)=>{
   const k=kind==='asia'?country+':'+key(name):key(name);
-  const primary=data[kind]?.[k]||null,rescue=fallback[kind]?.[k]||null;
+  const primary=localPortrait(data[kind]?.[k]||null),rescue=fallback[kind]?.[k]||null;
   if(!primary)return rescue;
   if(!rescue?.verified||!rescue.photo)return primary;
   if(!primary.verified||!primary.photo)return rescue;

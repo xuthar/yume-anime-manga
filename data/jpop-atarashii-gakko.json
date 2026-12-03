@@ -1,35 +1,43 @@
 {
   "artist": "ATARASHII GAKKO!",
   "checkedAt": "2026-11-12",
-  "groupImage": "",
+  "groupImage": "assets/jpop/atarashii-gakko/group.webp",
   "members": [
     {
       "name": "MIZYU",
       "japanese": "ミヂュ",
       "bio": "Componente elencata nel profilo ufficiale del gruppo.",
-      "image": "",
-      "link": "https://atarashiigakko.com/profile/"
+      "image": "assets/jpop/atarashii-gakko/mizyu.webp",
+      "link": "https://atarashiigakko.com/profile/",
+      "imageSource": "https://atarashiigakko.com/profile/index.html",
+      "imageCredit": "Foto promozionale ufficiale · diritti riservati"
     },
     {
       "name": "RIN",
       "japanese": "リン",
       "bio": "Componente elencata nel profilo ufficiale del gruppo.",
-      "image": "",
-      "link": "https://atarashiigakko.com/profile/"
+      "image": "assets/jpop/atarashii-gakko/rin.webp",
+      "link": "https://atarashiigakko.com/profile/",
+      "imageSource": "https://atarashiigakko.com/profile/index.html",
+      "imageCredit": "Foto promozionale ufficiale · diritti riservati"
     },
     {
       "name": "SUZUKA",
       "japanese": "スズカ",
       "bio": "Componente elencata nel profilo ufficiale del gruppo.",
-      "image": "",
-      "link": "https://atarashiigakko.com/profile/"
+      "image": "assets/jpop/atarashii-gakko/suzuka.webp",
+      "link": "https://atarashiigakko.com/profile/",
+      "imageSource": "https://atarashiigakko.com/profile/index.html",
+      "imageCredit": "Foto promozionale ufficiale · diritti riservati"
     },
     {
       "name": "KANON",
       "japanese": "カノン",
       "bio": "Componente elencata nel profilo ufficiale del gruppo.",
-      "image": "",
-      "link": "https://atarashiigakko.com/profile/"
+      "image": "assets/jpop/atarashii-gakko/kanon.webp",
+      "link": "https://atarashiigakko.com/profile/",
+      "imageSource": "https://atarashiigakko.com/profile/index.html",
+      "imageCredit": "Foto promozionale ufficiale · diritti riservati"
     }
   ],
   "albums": [
@@ -130,8 +138,13 @@
     {
       "label": "Discografia ufficiale",
       "url": "https://atarashiigakko.com/disco/index_en.html?category=all"
+    },
+    {
+      "label": "Profili e fotografie ufficiali",
+      "url": "https://atarashiigakko.com/profile/index.html"
     }
   ],
   "excluded": [],
-  "catalogNote": "Selezione iniziale basata sulle fonti ufficiali elencate. Non sono stati assegnati ritratti individuali o copertine senza un collegamento diretto verificato."
+  "catalogNote": "Selezione iniziale basata sulle fonti ufficiali elencate. Non sono stati assegnati ritratti individuali o copertine senza un collegamento diretto verificato.",
+  "photoCheckedAt": "2026-12-03"
 }

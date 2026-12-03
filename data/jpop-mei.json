@@ -1,56 +1,70 @@
 {
   "artist": "ME:I",
   "checkedAt": "2026-11-12",
-  "groupImage": "",
+  "groupImage": "assets/jpop/mei/group.webp",
   "members": [
     {
       "name": "MIU",
       "japanese": "",
       "bio": "Componente elencata nel profilo ufficiale del gruppo.",
-      "image": "",
-      "link": "https://me-i.jp/feature/profile"
+      "image": "assets/jpop/mei/miu.webp",
+      "link": "https://me-i.jp/feature/profile",
+      "imageSource": "https://me-i.jp/feature/profile",
+      "imageCredit": "Foto promozionale ufficiale · diritti riservati"
     },
     {
       "name": "MOMONA",
       "japanese": "",
       "bio": "Componente elencata nel profilo ufficiale del gruppo.",
-      "image": "",
-      "link": "https://me-i.jp/feature/profile"
+      "image": "assets/jpop/mei/momona.webp",
+      "link": "https://me-i.jp/feature/profile",
+      "imageSource": "https://me-i.jp/feature/profile",
+      "imageCredit": "Foto promozionale ufficiale · diritti riservati"
     },
     {
       "name": "AYANE",
       "japanese": "",
       "bio": "Componente elencata nel profilo ufficiale del gruppo.",
-      "image": "",
-      "link": "https://me-i.jp/feature/profile"
+      "image": "assets/jpop/mei/ayane.webp",
+      "link": "https://me-i.jp/feature/profile",
+      "imageSource": "https://me-i.jp/feature/profile",
+      "imageCredit": "Foto promozionale ufficiale · diritti riservati"
     },
     {
       "name": "KEIKO",
       "japanese": "",
       "bio": "Componente elencata nel profilo ufficiale del gruppo.",
-      "image": "",
-      "link": "https://me-i.jp/feature/profile"
+      "image": "assets/jpop/mei/keiko.webp",
+      "link": "https://me-i.jp/feature/profile",
+      "imageSource": "https://me-i.jp/feature/profile",
+      "imageCredit": "Foto promozionale ufficiale · diritti riservati"
     },
     {
       "name": "RINON",
       "japanese": "",
       "bio": "Componente elencata nel profilo ufficiale del gruppo.",
-      "image": "",
-      "link": "https://me-i.jp/feature/profile"
+      "image": "assets/jpop/mei/rinon.webp",
+      "link": "https://me-i.jp/feature/profile",
+      "imageSource": "https://me-i.jp/feature/profile",
+      "imageCredit": "Foto promozionale ufficiale · diritti riservati"
     },
     {
       "name": "SUZU",
       "japanese": "",
       "bio": "Componente elencata nel profilo ufficiale del gruppo.",
-      "image": "",
-      "link": "https://me-i.jp/feature/profile"
+      "image": "assets/jpop/mei/suzu.webp",
+      "link": "https://me-i.jp/feature/profile",
+      "imageSource": "https://me-i.jp/feature/profile",
+      "imageCredit": "Foto promozionale ufficiale · diritti riservati"
     },
     {
       "name": "TSUZUMI",
       "japanese": "",
       "bio": "Componente elencata nel profilo ufficiale del gruppo.",
-      "image": "",
-      "link": "https://me-i.jp/feature/profile"
+      "image": "assets/jpop/mei/tsuzumi.webp",
+      "link": "https://me-i.jp/feature/profile",
+      "imageSource": "https://me-i.jp/feature/profile",
+      "imageCredit": "Foto promozionale ufficiale · diritti riservati"
     }
   ],
   "albums": [
@@ -131,5 +145,6 @@
     }
   ],
   "excluded": [],
-  "catalogNote": "Selezione iniziale basata sulle fonti ufficiali elencate. Non sono stati assegnati ritratti individuali o copertine senza un collegamento diretto verificato."
+  "catalogNote": "Selezione iniziale basata sulle fonti ufficiali elencate. Non sono stati assegnati ritratti individuali o copertine senza un collegamento diretto verificato.",
+  "photoCheckedAt": "2026-12-03"
 }

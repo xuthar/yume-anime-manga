@@ -1,0 +1,214 @@
+{
+  "artist": "Task have Fun",
+  "checkedAt": "2026-12-03",
+  "groupImage": "assets/jpop/task-have-fun/group.webp",
+  "members": [
+    {
+      "name": "Fuka Kumazawa",
+      "japanese": "熊澤風花",
+      "image": "assets/jpop/task-have-fun/fuka-kumazawa.webp",
+      "link": "https://taskhavefun.net/profiles",
+      "imageSource": "https://taskhavefun.net/profiles",
+      "imageCredit": "Foto promozionale ufficiale · diritti riservati",
+      "bio": "Nata il 2 luglio 2002 · colore rosso."
+    },
+    {
+      "name": "Kyoka Shiraoka",
+      "japanese": "白岡今日花",
+      "image": "assets/jpop/task-have-fun/kyoka-shiraoka.webp",
+      "link": "https://taskhavefun.net/profiles",
+      "imageSource": "https://taskhavefun.net/profiles",
+      "imageCredit": "Foto promozionale ufficiale · diritti riservati",
+      "bio": "Nata il 25 giugno 2002 · colore blu."
+    },
+    {
+      "name": "Natsuki Satonaka",
+      "japanese": "里仲菜月",
+      "image": "assets/jpop/task-have-fun/natsuki-satonaka.webp",
+      "link": "https://taskhavefun.net/profiles",
+      "imageSource": "https://taskhavefun.net/profiles",
+      "imageCredit": "Foto promozionale ufficiale · diritti riservati",
+      "bio": "Nata il 10 luglio 2003 · colore verde."
+    }
+  ],
+  "albums": [
+    {
+      "id": "task-20858",
+      "title": "Have Fun Days",
+      "date": "2025-03-19",
+      "kind": "studio",
+      "note": "Scaletta trascritta dalla fonte ufficiale. Le confezioni e le formazioni storiche restano distinte dal profilo attuale; i pulsanti dei brani aprono ricerche di ascolto.",
+      "source": "https://taskhavefun.net/musics/20858",
+      "trackSource": "https://taskhavefun.net/musics/20858",
+      "defaultEdition": 0,
+      "editions": [
+        {
+          "label": "CD · Have Fun Days",
+          "cover": "assets/jpop/task-have-fun/album-0.webp",
+          "source": "https://taskhavefun.net/musics/20858",
+          "sourceLabel": "Scaletta ufficiale",
+          "discs": [
+            {
+              "label": "CD audio",
+              "tracks": [
+                {
+                  "title": "runRaidrive!",
+                  "youtube": "https://www.youtube.com/results?search_query=Task%20have%20Fun%20runRaidrive%21%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Task%20have%20Fun%20runRaidrive%21"
+                },
+                {
+                  "title": "涙が溢れるこの夜は",
+                  "youtube": "https://www.youtube.com/results?search_query=Task%20have%20Fun%20%E6%B6%99%E3%81%8C%E6%BA%A2%E3%82%8C%E3%82%8B%E3%81%93%E3%81%AE%E5%A4%9C%E3%81%AF%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Task%20have%20Fun%20%E6%B6%99%E3%81%8C%E6%BA%A2%E3%82%8C%E3%82%8B%E3%81%93%E3%81%AE%E5%A4%9C%E3%81%AF"
+                },
+                {
+                  "title": "Only one",
+                  "youtube": "https://www.youtube.com/results?search_query=Task%20have%20Fun%20Only%20one%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Task%20have%20Fun%20Only%20one"
+                },
+                {
+                  "title": "Jewely Betty",
+                  "youtube": "https://www.youtube.com/results?search_query=Task%20have%20Fun%20Jewely%20Betty%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Task%20have%20Fun%20Jewely%20Betty"
+                },
+                {
+                  "title": "メリクる？",
+                  "youtube": "https://www.youtube.com/results?search_query=Task%20have%20Fun%20%E3%83%A1%E3%83%AA%E3%82%AF%E3%82%8B%EF%BC%9F%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Task%20have%20Fun%20%E3%83%A1%E3%83%AA%E3%82%AF%E3%82%8B%EF%BC%9F"
+                },
+                {
+                  "title": "Lucky Girl",
+                  "youtube": "https://www.youtube.com/results?search_query=Task%20have%20Fun%20Lucky%20Girl%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Task%20have%20Fun%20Lucky%20Girl"
+                },
+                {
+                  "title": "もっとちょーだい！",
+                  "youtube": "https://www.youtube.com/results?search_query=Task%20have%20Fun%20%E3%82%82%E3%81%A3%E3%81%A8%E3%81%A1%E3%82%87%E3%83%BC%E3%81%A0%E3%81%84%EF%BC%81%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Task%20have%20Fun%20%E3%82%82%E3%81%A3%E3%81%A8%E3%81%A1%E3%82%87%E3%83%BC%E3%81%A0%E3%81%84%EF%BC%81"
+                },
+                {
+                  "title": "Hey！Diary",
+                  "youtube": "https://www.youtube.com/results?search_query=Task%20have%20Fun%20Hey%EF%BC%81Diary%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Task%20have%20Fun%20Hey%EF%BC%81Diary"
+                },
+                {
+                  "title": "Let's",
+                  "youtube": "https://www.youtube.com/results?search_query=Task%20have%20Fun%20Let%27s%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Task%20have%20Fun%20Let%27s"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "task-12572",
+      "title": "Violet tears",
+      "date": "2022-11-08",
+      "kind": "studio",
+      "note": "Scaletta trascritta dalla fonte ufficiale. Le confezioni e le formazioni storiche restano distinte dal profilo attuale; i pulsanti dei brani aprono ricerche di ascolto.",
+      "source": "https://taskhavefun.net/musics/12572",
+      "trackSource": "https://taskhavefun.net/musics/12572",
+      "defaultEdition": 0,
+      "editions": [
+        {
+          "label": "CD · Violet tears",
+          "cover": "assets/jpop/task-have-fun/album-1.webp",
+          "source": "https://taskhavefun.net/musics/12572",
+          "sourceLabel": "Scaletta ufficiale",
+          "discs": [
+            {
+              "label": "CD audio",
+              "tracks": [
+                {
+                  "title": "メインアクター",
+                  "youtube": "https://www.youtube.com/results?search_query=Task%20have%20Fun%20%E3%83%A1%E3%82%A4%E3%83%B3%E3%82%A2%E3%82%AF%E3%82%BF%E3%83%BC%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Task%20have%20Fun%20%E3%83%A1%E3%82%A4%E3%83%B3%E3%82%A2%E3%82%AF%E3%82%BF%E3%83%BC"
+                },
+                {
+                  "title": "my Buddy!!!",
+                  "youtube": "https://www.youtube.com/results?search_query=Task%20have%20Fun%20my%20Buddy%21%21%21%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Task%20have%20Fun%20my%20Buddy%21%21%21"
+                },
+                {
+                  "title": "ひと夏ボーダー",
+                  "youtube": "https://www.youtube.com/results?search_query=Task%20have%20Fun%20%E3%81%B2%E3%81%A8%E5%A4%8F%E3%83%9C%E3%83%BC%E3%83%80%E3%83%BC%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Task%20have%20Fun%20%E3%81%B2%E3%81%A8%E5%A4%8F%E3%83%9C%E3%83%BC%E3%83%80%E3%83%BC"
+                },
+                {
+                  "title": "哀嘘,私寝（I lie,I lie）",
+                  "youtube": "https://www.youtube.com/results?search_query=Task%20have%20Fun%20%E5%93%80%E5%98%98%2C%E7%A7%81%E5%AF%9D%EF%BC%88I%20lie%2CI%20lie%EF%BC%89%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Task%20have%20Fun%20%E5%93%80%E5%98%98%2C%E7%A7%81%E5%AF%9D%EF%BC%88I%20lie%2CI%20lie%EF%BC%89"
+                },
+                {
+                  "title": "背徳的カタオモイ",
+                  "youtube": "https://www.youtube.com/results?search_query=Task%20have%20Fun%20%E8%83%8C%E5%BE%B3%E7%9A%84%E3%82%AB%E3%82%BF%E3%82%AA%E3%83%A2%E3%82%A4%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Task%20have%20Fun%20%E8%83%8C%E5%BE%B3%E7%9A%84%E3%82%AB%E3%82%BF%E3%82%AA%E3%83%A2%E3%82%A4"
+                },
+                {
+                  "title": "クーリングオフはできません！",
+                  "youtube": "https://www.youtube.com/results?search_query=Task%20have%20Fun%20%E3%82%AF%E3%83%BC%E3%83%AA%E3%83%B3%E3%82%B0%E3%82%AA%E3%83%95%E3%81%AF%E3%81%A7%E3%81%8D%E3%81%BE%E3%81%9B%E3%82%93%EF%BC%81%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Task%20have%20Fun%20%E3%82%AF%E3%83%BC%E3%83%AA%E3%83%B3%E3%82%B0%E3%82%AA%E3%83%95%E3%81%AF%E3%81%A7%E3%81%8D%E3%81%BE%E3%81%9B%E3%82%93%EF%BC%81"
+                },
+                {
+                  "title": "La La La ショコラ",
+                  "youtube": "https://www.youtube.com/results?search_query=Task%20have%20Fun%20La%20La%20La%20%E3%82%B7%E3%83%A7%E3%82%B3%E3%83%A9%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Task%20have%20Fun%20La%20La%20La%20%E3%82%B7%E3%83%A7%E3%82%B3%E3%83%A9"
+                },
+                {
+                  "title": "相対性♡LOVE！",
+                  "youtube": "https://www.youtube.com/results?search_query=Task%20have%20Fun%20%E7%9B%B8%E5%AF%BE%E6%80%A7%E2%99%A1LOVE%EF%BC%81%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Task%20have%20Fun%20%E7%9B%B8%E5%AF%BE%E6%80%A7%E2%99%A1LOVE%EF%BC%81"
+                },
+                {
+                  "title": "SPOOL",
+                  "youtube": "https://www.youtube.com/results?search_query=Task%20have%20Fun%20SPOOL%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Task%20have%20Fun%20SPOOL"
+                },
+                {
+                  "title": "夢見る季節を過ぎても",
+                  "youtube": "https://www.youtube.com/results?search_query=Task%20have%20Fun%20%E5%A4%A2%E8%A6%8B%E3%82%8B%E5%AD%A3%E7%AF%80%E3%82%92%E9%81%8E%E3%81%8E%E3%81%A6%E3%82%82%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Task%20have%20Fun%20%E5%A4%A2%E8%A6%8B%E3%82%8B%E5%AD%A3%E7%AF%80%E3%82%92%E9%81%8E%E3%81%8E%E3%81%A6%E3%82%82"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "spotlight": [],
+  "officialVideos": [],
+  "videoEditions": [],
+  "sources": [
+    {
+      "label": "Profili e fotografie ufficiali",
+      "url": "https://taskhavefun.net/profiles"
+    },
+    {
+      "label": "Discografia ufficiale",
+      "url": "https://taskhavefun.net/discography"
+    }
+  ],
+  "catalogNote": "Selezione documentata di album; la pagina non dichiara di censire ogni singolo o pubblicazione digitale."
+}
