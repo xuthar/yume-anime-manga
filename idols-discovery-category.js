@@ -104,6 +104,18 @@ for(const p of catalogPeople){
  if(dedup.has(key)){const prev=dedup.get(key);
  prev.categories.add(p.category);
  if(!prev.sources.some(s=>s.url===p.source))prev.sources.push({url:p.source,label:p.sourceLabel,kind:p.sourceKind});
+ // Keep group membership when an artist also appeared in another catalogue.
+ const groups=[...(prev.groups||[]),prev.group,...(p.groups||[]),p.group].filter(Boolean);
+ if(groups.length)prev.groups=[...new Set(groups)];
+ if(!prev.group&&p.group)prev.group=p.group;
+ if(!prev.jpopPage&&p.jpopPage)prev.jpopPage=p.jpopPage;
+ // A newer documented first-party portrait replaces an older remote image.
+ if(p.sourceKind==='sito ufficiale'&&p.editorialPhoto&&p.editorialPhotoSource&&
+    (p.photoReviewedAt||p.portraitReviewedAt||'')>(prev.photoReviewedAt||prev.portraitReviewedAt||'')){
+  for(const field of ['editorialPhoto','editorialPhotoSource','editorialPhotoSourceLabel','editorialPhotoAlternates','officialProfile','portraitReviewedAt','photoReviewedAt','editorialBio']){
+   if(p[field]!==undefined)prev[field]=p[field];
+  }
+ }
  if(p.cosplayFocus){prev.cosplayFocus=p.cosplayFocus;prev.cosplayGuideSource=p.cosplayGuideSource;prev.cosplayGuideDate=p.cosplayGuideDate;prev.cosplaySocials=p.cosplaySocials;prev.cosplayJapanese=p.cosplayJapanese;if(!prev.alternate)prev.alternate=p.alternate||p.cosplayJapanese||'';}
  if(p.adultPlatforms?.length)prev.adultPlatforms=[...new Set([...(prev.adultPlatforms||[]),...p.adultPlatforms])];
  if(!prev.adultCountry&&p.adultCountry)prev.adultCountry=p.adultCountry;
@@ -409,7 +421,7 @@ function render(){
  &&(!['creators','music','cosplay'].includes(active)||!platformSelect||platformSelect.value==='all'||[...(p.verifiedSocials||[]),...(officialSocial[p.name]||[])].some(([platform])=>platform===platformSelect.value||platform.startsWith(platformSelect.value+' ·')))
  &&(!photoOnly?.checked||hasPhoto(p))
  &&(!q||normalize(p.name+' '+(p.alternate||'')+' '+(p.gravureIndexJapanese||'')+' '+(p.otherStageNames||[]).join(' ')+' '+(p.group||'')+' '+(p.wikiGroup||'')+' '+(p.groups||[]).join(' ')+' '+(p.editorialBio||'')+' '+(p.adultPlatforms||[]).join(' ')+' '+categoriesOf(p)).includes(q)));
- shown.sort((a,b)=>Number(b.portraitReviewedAt==='2026-11-18')-Number(a.portraitReviewedAt==='2026-11-18')||Number(b.portraitReviewedAt==='2026-11-15')-Number(a.portraitReviewedAt==='2026-11-15')||Number(b.socialCheckedAt==='2026-11-14')-Number(a.socialCheckedAt==='2026-11-14')||(['creators','adult','jav','onlyfans','gravure'].includes(active)?Number(hasPhoto(b))-Number(hasPhoto(a))||a.name.localeCompare(b.name,'it'):a.name.localeCompare(b.name,'it')));
+ shown.sort((a,b)=>String(b.portraitReviewedAt||'').localeCompare(String(a.portraitReviewedAt||''))||Number(b.socialCheckedAt==='2026-11-14')-Number(a.socialCheckedAt==='2026-11-14')||(['creators','adult','jav','onlyfans','gravure'].includes(active)?Number(hasPhoto(b))-Number(hasPhoto(a))||a.name.localeCompare(b.name,'it'):a.name.localeCompare(b.name,'it')));
  const display=shown.slice(0,limit),fragment=document.createDocumentFragment();
  if(!adultCats.has(active))window.YumeIdolCommonsPortraits?.ensure(display);
  for(const p of display)fragment.append(item(p));list.replaceChildren(fragment);
