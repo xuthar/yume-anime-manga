@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T14:52:17.248249+01:00",
+  "updatedAt": "2026-12-04T07:17:29.826417+01:00",
   "timezone": "Europe/Rome",
   "sources": [
     {
@@ -7,7 +7,7 @@
       "name": "AnimeClick · manga IT",
       "url": "https://www.animeclick.it/calendario-manga",
       "language": "IT",
-      "checkedAt": "2026-12-03T14:52:17.248249+01:00",
+      "checkedAt": "2026-12-04T07:17:29.826417+01:00",
       "status": "ok"
     },
     {
@@ -15,7 +15,7 @@
       "name": "AnimeClick · novel IT",
       "url": "https://www.animeclick.it/calendario-novel",
       "language": "IT",
-      "checkedAt": "2026-12-03T14:52:17.248249+01:00",
+      "checkedAt": "2026-12-04T07:17:29.826417+01:00",
       "status": "ok"
     },
     {
@@ -23,7 +23,7 @@
       "name": "Seven Seas · EN",
       "url": "https://sevenseasentertainment.com/release-dates/",
       "language": "EN",
-      "checkedAt": "2026-12-03T14:52:17.248249+01:00",
+      "checkedAt": "2026-12-04T07:17:29.826417+01:00",
       "status": "ok"
     },
     {
@@ -31,7 +31,7 @@
       "name": "Yen Press · EN",
       "url": "https://yenpress.com/calendar",
       "language": "EN",
-      "checkedAt": "2026-12-03T14:52:17.248249+01:00",
+      "checkedAt": "2026-12-04T07:17:29.826417+01:00",
       "status": "ok"
     },
     {
@@ -39,7 +39,7 @@
       "name": "J-Novel Club · ebook EN",
       "url": "https://j-novel.club/calendar",
       "language": "EN",
-      "checkedAt": "2026-12-03T14:52:17.248249+01:00",
+      "checkedAt": "2026-12-04T07:17:29.826417+01:00",
       "status": "ok"
     }
   ],
@@ -10449,6 +10449,17 @@
       "kind": "novel",
       "edition": "Ebook completo · non prepubblicazione",
       "url": "https://j-novel.club/series/the-diary-of-a-middle-aged-sage-s-carefree-life-in-another-world#volume-12",
+      "sourceId": "j-novel-club"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "A Wicked Lady’s Guide to Accidentally Saving the Kingdom: Volume 2",
+      "series": "A Wicked Lady’s Guide to Accidentally Saving the Kingdom",
+      "publisher": "J-Novel Club",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Ebook completo · non prepubblicazione",
+      "url": "https://j-novel.club/series/a-wicked-lady-s-guide-to-accidentally-saving-the-kingdom#volume-2",
       "sourceId": "j-novel-club"
     },
     {
