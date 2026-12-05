@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T07:17:29.826417+01:00",
+  "updatedAt": "2026-12-05T15:11:45.019373+01:00",
   "timezone": "Europe/Rome",
   "sources": [
     {
@@ -7,7 +7,7 @@
       "name": "AnimeClick · manga IT",
       "url": "https://www.animeclick.it/calendario-manga",
       "language": "IT",
-      "checkedAt": "2026-12-04T07:17:29.826417+01:00",
+      "checkedAt": "2026-12-05T15:11:45.019373+01:00",
       "status": "ok"
     },
     {
@@ -15,7 +15,7 @@
       "name": "AnimeClick · novel IT",
       "url": "https://www.animeclick.it/calendario-novel",
       "language": "IT",
-      "checkedAt": "2026-12-04T07:17:29.826417+01:00",
+      "checkedAt": "2026-12-05T15:11:45.019373+01:00",
       "status": "ok"
     },
     {
@@ -23,7 +23,7 @@
       "name": "Seven Seas · EN",
       "url": "https://sevenseasentertainment.com/release-dates/",
       "language": "EN",
-      "checkedAt": "2026-12-04T07:17:29.826417+01:00",
+      "checkedAt": "2026-12-05T15:11:45.019373+01:00",
       "status": "ok"
     },
     {
@@ -31,7 +31,7 @@
       "name": "Yen Press · EN",
       "url": "https://yenpress.com/calendar",
       "language": "EN",
-      "checkedAt": "2026-12-04T07:17:29.826417+01:00",
+      "checkedAt": "2026-12-05T15:11:45.019373+01:00",
       "status": "ok"
     },
     {
@@ -39,7 +39,7 @@
       "name": "J-Novel Club · ebook EN",
       "url": "https://j-novel.club/calendar",
       "language": "EN",
-      "checkedAt": "2026-12-04T07:17:29.826417+01:00",
+      "checkedAt": "2026-12-05T15:11:45.019373+01:00",
       "status": "ok"
     }
   ],
@@ -8804,17 +8804,6 @@
     },
     {
       "date": "2026-12-10",
-      "title": "Sakamoto Days Variant 27",
-      "series": "Sakamoto Days",
-      "publisher": "Panini Comics",
-      "language": "IT",
-      "kind": "manga",
-      "edition": "Edizione italiana",
-      "url": "https://www.animeclick.it/edizione/3113036/sakamoto-days-variant",
-      "sourceId": "animeclick-manga"
-    },
-    {
-      "date": "2026-12-10",
       "title": "Sense 14",
       "series": "Sense.",
       "publisher": "Magic Press",
@@ -10365,6 +10354,17 @@
     },
     {
       "date": "2026-12-17",
+      "title": "Sakamoto Days Variant 27",
+      "series": "Sakamoto Days",
+      "publisher": "Panini Comics",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113036/sakamoto-days-variant",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-17",
       "title": "Shigurui New Edition 9",
       "series": "Shigurui - Le spade della vendetta",
       "publisher": "Panini Comics",
@@ -10616,6 +10616,39 @@
       "isbn": "979-8-89863-275-5",
       "url": "https://sevenseasentertainment.com/books/young-ladies-dont-play-fighting-games-vol-10/",
       "sourceId": "seven-seas"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "A Late-Start Tamer’s Laid-Back Life (Manga) Volume 12",
+      "series": "A Late-Start Tamer’s Laid-Back Life (Manga)",
+      "publisher": "J-Novel Club",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Ebook completo · non prepubblicazione",
+      "url": "https://j-novel.club/series/a-late-start-tamer-s-laid-back-life-manga#volume-12",
+      "sourceId": "j-novel-club"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "A Late-Start Tamer’s Laid-Back Life: Volume 15",
+      "series": "A Late-Start Tamer’s Laid-Back Life",
+      "publisher": "J-Novel Club",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Ebook completo · non prepubblicazione",
+      "url": "https://j-novel.club/series/a-late-start-tamer-s-laid-back-life#volume-15",
+      "sourceId": "j-novel-club"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Hell Mode (Manga): Volume 12",
+      "series": "Hell Mode (Manga)",
+      "publisher": "J-Novel Club",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Ebook completo · non prepubblicazione",
+      "url": "https://j-novel.club/series/hell-mode-the-hardcore-gamer-dominates-in-another-world-with-garbage-balancing-manga#volume-12",
+      "sourceId": "j-novel-club"
     },
     {
       "date": "2026-12-23",
@@ -11261,30 +11294,6 @@
     },
     {
       "date": "2027-01-05",
-      "title": "Dungeon Elf: What’s a Dungeon without Treasure Chests? Vol. 3",
-      "series": "Dungeon Elf: What’s a Dungeon without Treasure Chests? Vol. 3",
-      "publisher": "Seven Seas",
-      "language": "EN",
-      "kind": "manga",
-      "edition": "Cartaceo · mercato anglofono",
-      "isbn": "979-8-89863-176-5",
-      "url": "https://sevenseasentertainment.com/books/dungeon-elf-whats-a-dungeon-without-treasure-chests-vol-3/",
-      "sourceId": "seven-seas"
-    },
-    {
-      "date": "2027-01-05",
-      "title": "Exotic Animal Doctor Vol. 3",
-      "series": "Exotic Animal Doctor Vol. 3",
-      "publisher": "Seven Seas",
-      "language": "EN",
-      "kind": "manga",
-      "edition": "Cartaceo · mercato anglofono",
-      "isbn": "979-8-89765-570-0",
-      "url": "https://sevenseasentertainment.com/books/exotic-animal-doctor-vol-3/",
-      "sourceId": "seven-seas"
-    },
-    {
-      "date": "2027-01-05",
       "title": "GAME: Between the Suits Vol. 6",
       "series": "GAME: Between the Suits Vol. 6",
       "publisher": "Seven Seas",
@@ -11341,18 +11350,6 @@
       "edition": "Cartaceo · mercato anglofono",
       "isbn": "979-8-89561-341-2",
       "url": "https://sevenseasentertainment.com/books/im-running-for-crown-princess-but-all-i-want-is-a-steady-paycheck-manga-vol-5/",
-      "sourceId": "seven-seas"
-    },
-    {
-      "date": "2027-01-05",
-      "title": "Joyful Reunion (Novel) Vol. 6",
-      "series": "Joyful Reunion (Novel) Vol. 6",
-      "publisher": "Seven Seas",
-      "language": "EN",
-      "kind": "novel",
-      "edition": "Cartaceo · mercato anglofono",
-      "isbn": "979-8-89765-566-3",
-      "url": "https://sevenseasentertainment.com/books/joyful-reunion-novel-vol-6/",
       "sourceId": "seven-seas"
     },
     {
@@ -11453,30 +11450,6 @@
     },
     {
       "date": "2027-01-05",
-      "title": "Reincarnated as a Sword (Light Novel) Vol. 20",
-      "series": "Reincarnated as a Sword (Light Novel) Vol. 20",
-      "publisher": "Seven Seas",
-      "language": "EN",
-      "kind": "novel",
-      "edition": "Cartaceo · mercato anglofono",
-      "isbn": "979-8-89863-154-3",
-      "url": "https://sevenseasentertainment.com/books/reincarnated-as-a-sword-light-novel-vol-20/",
-      "sourceId": "seven-seas"
-    },
-    {
-      "date": "2027-01-05",
-      "title": "Saving a Weapon Shop from Bankruptcy after the Demon King’s Defeat (Light Novel) Vol. 2",
-      "series": "Saving a Weapon Shop from Bankruptcy after the Demon King’s Defeat (Light Novel) Vol. 2",
-      "publisher": "Seven Seas",
-      "language": "EN",
-      "kind": "novel",
-      "edition": "Cartaceo · mercato anglofono",
-      "isbn": "979-8-89863-101-7",
-      "url": "https://sevenseasentertainment.com/books/saving-a-weapon-shop-from-bankruptcy-after-the-demon-kings-defeat-light-novel-vol-2/",
-      "sourceId": "seven-seas"
-    },
-    {
-      "date": "2027-01-05",
       "title": "She’s the Strongest Bride, But I’m Stronger in Night Battles: A Harem Chronicle of Advancing Through Cunning Tactics (Manga) Vol. 6",
       "series": "She’s the Strongest Bride, But I’m Stronger in Night Battles: A Harem Chronicle of Advancing Through Cunning Tactics (Manga) Vol. 6",
       "publisher": "Seven Seas",
@@ -11500,18 +11473,6 @@
       "sourceId": "seven-seas"
     },
     {
-      "date": "2027-01-05",
-      "title": "The Weakest Tamer Began a Journey to Pick Up Trash (Light Novel) Vol. 14",
-      "series": "The Weakest Tamer Began a Journey to Pick Up Trash (Light Novel) Vol. 14",
-      "publisher": "Seven Seas",
-      "language": "EN",
-      "kind": "novel",
-      "edition": "Cartaceo · mercato anglofono",
-      "isbn": "979-8-89863-262-5",
-      "url": "https://sevenseasentertainment.com/books/the-weakest-tamer-began-a-journey-to-pick-up-trash-light-novel-vol-14/",
-      "sourceId": "seven-seas"
-    },
-    {
       "date": "2027-01-07",
       "title": "Predator Witches (Light Novel) Vol. 2 [Ebook]",
       "series": "Predator Witches (Light Novel) Vol. 2 [Ebook]",
@@ -11524,7 +11485,7 @@
       "sourceId": "seven-seas"
     },
     {
-      "date": "2027-01-08",
+      "date": "2027-01-07",
       "title": "Villager A Wants to Save the Villainess No Matter What! (Light Novel) Vol. 1 [Ebook]",
       "series": "Villager A Wants to Save the Villainess No Matter What! (Light Novel) Vol. 1 [Ebook]",
       "publisher": "Seven Seas",
@@ -11593,6 +11554,30 @@
       "edition": "Cartaceo · mercato anglofono",
       "isbn": "979-8-89863-174-1",
       "url": "https://sevenseasentertainment.com/books/crossplay-love-otaku-x-punk-vol-15/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-01-12",
+      "title": "Dungeon Elf: What’s a Dungeon without Treasure Chests? Vol. 3",
+      "series": "Dungeon Elf: What’s a Dungeon without Treasure Chests? Vol. 3",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89863-176-5",
+      "url": "https://sevenseasentertainment.com/books/dungeon-elf-whats-a-dungeon-without-treasure-chests-vol-3/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-01-12",
+      "title": "Exotic Animal Doctor Vol. 3",
+      "series": "Exotic Animal Doctor Vol. 3",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89765-570-0",
+      "url": "https://sevenseasentertainment.com/books/exotic-animal-doctor-vol-3/",
       "sourceId": "seven-seas"
     },
     {
@@ -11669,6 +11654,18 @@
     },
     {
       "date": "2027-01-12",
+      "title": "Joyful Reunion (Novel) Vol. 6",
+      "series": "Joyful Reunion (Novel) Vol. 6",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89765-566-3",
+      "url": "https://sevenseasentertainment.com/books/joyful-reunion-novel-vol-6/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-01-12",
       "title": "Killer Shark in Another World Vol. 8",
       "series": "Killer Shark in Another World Vol. 8",
       "publisher": "Seven Seas",
@@ -11725,6 +11722,30 @@
       "edition": "Cartaceo · mercato anglofono",
       "isbn": "979-8-89765-636-3",
       "url": "https://sevenseasentertainment.com/books/reincarnated-as-a-dragon-hatchling-light-novel-vol-15/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-01-12",
+      "title": "Reincarnated as a Sword (Light Novel) Vol. 20",
+      "series": "Reincarnated as a Sword (Light Novel) Vol. 20",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89863-154-3",
+      "url": "https://sevenseasentertainment.com/books/reincarnated-as-a-sword-light-novel-vol-20/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-01-12",
+      "title": "Saving a Weapon Shop from Bankruptcy after the Demon King’s Defeat (Light Novel) Vol. 2",
+      "series": "Saving a Weapon Shop from Bankruptcy after the Demon King’s Defeat (Light Novel) Vol. 2",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89863-101-7",
+      "url": "https://sevenseasentertainment.com/books/saving-a-weapon-shop-from-bankruptcy-after-the-demon-kings-defeat-light-novel-vol-2/",
       "sourceId": "seven-seas"
     },
     {
@@ -11797,6 +11818,18 @@
       "edition": "Cartaceo · mercato anglofono",
       "isbn": "979-8-89863-882-5",
       "url": "https://sevenseasentertainment.com/books/the-villainous-noble-is-way-too-fond-of-milf-heroines-vol-1/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-01-12",
+      "title": "The Weakest Tamer Began a Journey to Pick Up Trash (Light Novel) Vol. 14",
+      "series": "The Weakest Tamer Began a Journey to Pick Up Trash (Light Novel) Vol. 14",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89863-262-5",
+      "url": "https://sevenseasentertainment.com/books/the-weakest-tamer-began-a-journey-to-pick-up-trash-light-novel-vol-14/",
       "sourceId": "seven-seas"
     },
     {
@@ -13153,18 +13186,6 @@
       "edition": "Cartaceo · mercato anglofono",
       "isbn": "979-8-89863-918-1",
       "url": "https://sevenseasentertainment.com/books/dinosaur-sanctuary-vol-9/",
-      "sourceId": "seven-seas"
-    },
-    {
-      "date": "2027-03-02",
-      "title": "Easygoing Territory Defense by the Optimistic Lord: Production Magic Turns a Nameless Village into the Strongest Fortified City (Light Novel) Vol. 9",
-      "series": "Easygoing Territory Defense by the Optimistic Lord: Production Magic Turns a Nameless Village into the Strongest Fortified City (Light Novel) Vol. 9",
-      "publisher": "Seven Seas",
-      "language": "EN",
-      "kind": "novel",
-      "edition": "Cartaceo · mercato anglofono",
-      "isbn": "979-8-89863-655-5",
-      "url": "https://sevenseasentertainment.com/books/easygoing-territory-defense-by-the-optimistic-lord-production-magic-turns-a-nameless-village-into-the-strongest-fortified-city-light-novel-vol-9/",
       "sourceId": "seven-seas"
     },
     {
@@ -15125,6 +15146,18 @@
     },
     {
       "date": "2027-05-04",
+      "title": "Easygoing Territory Defense by the Optimistic Lord: Production Magic Turns a Nameless Village into the Strongest Fortified City (Light Novel) Vol. 9",
+      "series": "Easygoing Territory Defense by the Optimistic Lord: Production Magic Turns a Nameless Village into the Strongest Fortified City (Light Novel) Vol. 9",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89863-655-5",
+      "url": "https://sevenseasentertainment.com/books/easygoing-territory-defense-by-the-optimistic-lord-production-magic-turns-a-nameless-village-into-the-strongest-fortified-city-light-novel-vol-9/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-05-04",
       "title": "Exotic Animal Doctor Vol. 4",
       "series": "Exotic Animal Doctor Vol. 4",
       "publisher": "Seven Seas",
@@ -15869,6 +15902,18 @@
     },
     {
       "date": "2027-05-25",
+      "title": "Kitayama and Minamiya Vol. 5",
+      "series": "Kitayama and Minamiya Vol. 5",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89765-742-1",
+      "url": "https://sevenseasentertainment.com/books/kitayama-and-minamiya-vol-5/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-05-25",
       "title": "Loving Moon Dog Vol. 8",
       "series": "Loving Moon Dog Vol. 8",
       "publisher": "Seven Seas",
@@ -15877,6 +15922,18 @@
       "edition": "Cartaceo · mercato anglofono",
       "isbn": "979-8-89561-378-8",
       "url": "https://sevenseasentertainment.com/books/loving-moon-dog-vol-8/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-05-25",
+      "title": "My Dear Detective: Mitsuko’s Case Files Vol. 8",
+      "series": "My Dear Detective: Mitsuko’s Case Files Vol. 8",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89765-627-1",
+      "url": "https://sevenseasentertainment.com/books/my-dear-detective-mitsukos-case-files-vol-8/",
       "sourceId": "seven-seas"
     },
     {
@@ -15913,6 +15970,18 @@
       "edition": "Cartaceo · mercato anglofono",
       "isbn": "979-8-89765-642-4",
       "url": "https://sevenseasentertainment.com/books/tamamoris-fantasies-never-stop-vol-7/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-05-25",
+      "title": "The Long Summer of August 31 Vol. 9",
+      "series": "The Long Summer of August 31 Vol. 9",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89863-032-4",
+      "url": "https://sevenseasentertainment.com/books/the-long-summer-of-august-31-vol-9/",
       "sourceId": "seven-seas"
     },
     {
@@ -15973,6 +16042,30 @@
       "edition": "Cartaceo · mercato anglofono",
       "isbn": "979-8-90209-088-5",
       "url": "https://sevenseasentertainment.com/books/yonoi-tsukihikos-happy-hell-vol-8/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-05-27",
+      "title": "A Serious Error in Chihaya-chan’s Reputation (Light Novel) Vol. 2 [Ebook]",
+      "series": "A Serious Error in Chihaya-chan’s Reputation (Light Novel) Vol. 2 [Ebook]",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "",
+      "url": "https://sevenseasentertainment.com/books/a-serious-error-in-chihaya-chans-reputation-light-novel-vol-2-ebook/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-01",
+      "title": "I Swear I Won’t Bother You Again! (Manga) Vol. 6",
+      "series": "I Swear I Won’t Bother You Again! (Manga) Vol. 6",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89373-328-0",
+      "url": "https://sevenseasentertainment.com/books/i-swear-i-wont-bother-you-again-manga-vol-6/",
       "sourceId": "seven-seas"
     }
   ]

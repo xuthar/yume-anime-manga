@@ -1,0 +1,559 @@
+{
+  "artist": "Sakurazaka46",
+  "groupImage": "assets/jpop/sakurazaka46/group.webp",
+  "checkedAt": "2026-12-05",
+  "photoCheckedAt": "2026-12-05",
+  "members": [
+    {
+      "name": "Konomi Asai",
+      "japanese": "浅井 恋乃未",
+      "image": "assets/jpop/sakurazaka46/member-70.webp",
+      "link": "https://sakurazaka46.com/s/s46/artist/70",
+      "imageSource": "https://sakurazaka46.com/s/s46/artist/70",
+      "imageCredit": "Foto promozionale dal profilo ufficiale · diritti riservati",
+      "bio": "Profilo presente nel repertorio ufficiale di Sakurazaka46."
+    },
+    {
+      "name": "Rika Ishimori",
+      "japanese": "石森 璃花",
+      "image": "assets/jpop/sakurazaka46/member-59.webp",
+      "link": "https://sakurazaka46.com/s/s46/artist/59",
+      "imageSource": "https://sakurazaka46.com/s/s46/artist/59",
+      "imageCredit": "Foto promozionale dal profilo ufficiale · diritti riservati",
+      "bio": "Profilo presente nel repertorio ufficiale di Sakurazaka46."
+    },
+    {
+      "name": "Hina Inaguma",
+      "japanese": "稲熊 ひな",
+      "image": "assets/jpop/sakurazaka46/member-71.webp",
+      "link": "https://sakurazaka46.com/s/s46/artist/71",
+      "imageSource": "https://sakurazaka46.com/s/s46/artist/71",
+      "imageCredit": "Foto promozionale dal profilo ufficiale · diritti riservati",
+      "bio": "Profilo presente nel repertorio ufficiale di Sakurazaka46."
+    },
+    {
+      "name": "Hikari Endo",
+      "japanese": "遠藤 光莉",
+      "image": "assets/jpop/sakurazaka46/member-53.webp",
+      "link": "https://sakurazaka46.com/s/s46/artist/53",
+      "imageSource": "https://sakurazaka46.com/s/s46/artist/53",
+      "imageCredit": "Foto promozionale dal profilo ufficiale · diritti riservati",
+      "bio": "Profilo presente nel repertorio ufficiale di Sakurazaka46."
+    },
+    {
+      "name": "Riko Endo",
+      "japanese": "遠藤 理子",
+      "image": "assets/jpop/sakurazaka46/member-60.webp",
+      "link": "https://sakurazaka46.com/s/s46/artist/60",
+      "imageSource": "https://sakurazaka46.com/s/s46/artist/60",
+      "imageCredit": "Foto promozionale dal profilo ufficiale · diritti riservati",
+      "bio": "Profilo presente nel repertorio ufficiale di Sakurazaka46."
+    },
+    {
+      "name": "Rei Ozono",
+      "japanese": "大園 玲",
+      "image": "assets/jpop/sakurazaka46/member-54.webp",
+      "link": "https://sakurazaka46.com/s/s46/artist/54",
+      "imageSource": "https://sakurazaka46.com/s/s46/artist/54",
+      "imageCredit": "Foto promozionale dal profilo ufficiale · diritti riservati",
+      "bio": "Profilo presente nel repertorio ufficiale di Sakurazaka46."
+    },
+    {
+      "name": "Akiho Onuma",
+      "japanese": "大沼 晶保",
+      "image": "assets/jpop/sakurazaka46/member-55.webp",
+      "link": "https://sakurazaka46.com/s/s46/artist/55",
+      "imageSource": "https://sakurazaka46.com/s/s46/artist/55",
+      "imageCredit": "Foto promozionale dal profilo ufficiale · diritti riservati",
+      "bio": "Profilo presente nel repertorio ufficiale di Sakurazaka46."
+    },
+    {
+      "name": "Reina Odakura",
+      "japanese": "小田倉 麗奈",
+      "image": "assets/jpop/sakurazaka46/member-61.webp",
+      "link": "https://sakurazaka46.com/s/s46/artist/61",
+      "imageSource": "https://sakurazaka46.com/s/s46/artist/61",
+      "imageCredit": "Foto promozionale dal profilo ufficiale · diritti riservati",
+      "bio": "Profilo presente nel repertorio ufficiale di Sakurazaka46."
+    },
+    {
+      "name": "Haru Katsumata",
+      "japanese": "勝又 春",
+      "image": "assets/jpop/sakurazaka46/member-72.webp",
+      "link": "https://sakurazaka46.com/s/s46/artist/72",
+      "imageSource": "https://sakurazaka46.com/s/s46/artist/72",
+      "imageCredit": "Foto promozionale dal profilo ufficiale · diritti riservati",
+      "bio": "Profilo presente nel repertorio ufficiale di Sakurazaka46."
+    },
+    {
+      "name": "Marino Kousaka",
+      "japanese": "幸阪 茉里乃",
+      "image": "assets/jpop/sakurazaka46/member-56.webp",
+      "link": "https://sakurazaka46.com/s/s46/artist/56",
+      "imageSource": "https://sakurazaka46.com/s/s46/artist/56",
+      "imageCredit": "Foto promozionale dal profilo ufficiale · diritti riservati",
+      "bio": "Profilo presente nel repertorio ufficiale di Sakurazaka46."
+    },
+    {
+      "name": "Nagisa Kojima",
+      "japanese": "小島 凪紗",
+      "image": "assets/jpop/sakurazaka46/member-62.webp",
+      "link": "https://sakurazaka46.com/s/s46/artist/62",
+      "imageSource": "https://sakurazaka46.com/s/s46/artist/62",
+      "imageCredit": "Foto promozionale dal profilo ufficiale · diritti riservati",
+      "bio": "Profilo presente nel repertorio ufficiale di Sakurazaka46."
+    },
+    {
+      "name": "Neo Sato",
+      "japanese": "佐藤 愛桜",
+      "image": "assets/jpop/sakurazaka46/member-73.webp",
+      "link": "https://sakurazaka46.com/s/s46/artist/73",
+      "imageSource": "https://sakurazaka46.com/s/s46/artist/73",
+      "imageCredit": "Foto promozionale dal profilo ufficiale · diritti riservati",
+      "bio": "Profilo presente nel repertorio ufficiale di Sakurazaka46."
+    },
+    {
+      "name": "Airi Taniguchi",
+      "japanese": "谷口 愛季",
+      "image": "assets/jpop/sakurazaka46/member-63.webp",
+      "link": "https://sakurazaka46.com/s/s46/artist/63",
+      "imageSource": "https://sakurazaka46.com/s/s46/artist/63",
+      "imageCredit": "Foto promozionale dal profilo ufficiale · diritti riservati",
+      "bio": "Profilo presente nel repertorio ufficiale di Sakurazaka46."
+    },
+    {
+      "name": "Hono Tamura",
+      "japanese": "田村 保乃",
+      "image": "assets/jpop/sakurazaka46/member-46.webp",
+      "link": "https://sakurazaka46.com/s/s46/artist/46",
+      "imageSource": "https://sakurazaka46.com/s/s46/artist/46",
+      "imageCredit": "Foto promozionale dal profilo ufficiale · diritti riservati",
+      "bio": "Profilo presente nel repertorio ufficiale di Sakurazaka46."
+    },
+    {
+      "name": "Chihiro Nakagawa",
+      "japanese": "中川 智尋",
+      "image": "assets/jpop/sakurazaka46/member-74.webp",
+      "link": "https://sakurazaka46.com/s/s46/artist/74",
+      "imageSource": "https://sakurazaka46.com/s/s46/artist/74",
+      "imageCredit": "Foto promozionale dal profilo ufficiale · diritti riservati",
+      "bio": "Profilo presente nel repertorio ufficiale di Sakurazaka46."
+    },
+    {
+      "name": "Yuzuki Nakashima",
+      "japanese": "中嶋 優月",
+      "image": "assets/jpop/sakurazaka46/member-64.webp",
+      "link": "https://sakurazaka46.com/s/s46/artist/64",
+      "imageSource": "https://sakurazaka46.com/s/s46/artist/64",
+      "imageCredit": "Foto promozionale dal profilo ufficiale · diritti riservati",
+      "bio": "Profilo presente nel repertorio ufficiale di Sakurazaka46."
+    },
+    {
+      "name": "Karin Fujiyoshi",
+      "japanese": "藤吉 夏鈴",
+      "image": "assets/jpop/sakurazaka46/member-47.webp",
+      "link": "https://sakurazaka46.com/s/s46/artist/47",
+      "imageSource": "https://sakurazaka46.com/s/s46/artist/47",
+      "imageCredit": "Foto promozionale dal profilo ufficiale · diritti riservati",
+      "bio": "Profilo presente nel repertorio ufficiale di Sakurazaka46."
+    },
+    {
+      "name": "Rina Matsuda",
+      "japanese": "松田 里奈",
+      "image": "assets/jpop/sakurazaka46/member-48.webp",
+      "link": "https://sakurazaka46.com/s/s46/artist/48",
+      "imageSource": "https://sakurazaka46.com/s/s46/artist/48",
+      "imageCredit": "Foto promozionale dal profilo ufficiale · diritti riservati",
+      "bio": "Profilo presente nel repertorio ufficiale di Sakurazaka46."
+    },
+    {
+      "name": "Wako Matsumoto",
+      "japanese": "松本 和子",
+      "image": "assets/jpop/sakurazaka46/member-75.webp",
+      "link": "https://sakurazaka46.com/s/s46/artist/75",
+      "imageSource": "https://sakurazaka46.com/s/s46/artist/75",
+      "imageCredit": "Foto promozionale dal profilo ufficiale · diritti riservati",
+      "bio": "Profilo presente nel repertorio ufficiale di Sakurazaka46."
+    },
+    {
+      "name": "Mio Matono",
+      "japanese": "的野 美青",
+      "image": "assets/jpop/sakurazaka46/member-65.webp",
+      "link": "https://sakurazaka46.com/s/s46/artist/65",
+      "imageSource": "https://sakurazaka46.com/s/s46/artist/65",
+      "imageCredit": "Foto promozionale dal profilo ufficiale · diritti riservati",
+      "bio": "Profilo presente nel repertorio ufficiale di Sakurazaka46."
+    },
+    {
+      "name": "Itoha Mukai",
+      "japanese": "向井 純葉",
+      "image": "assets/jpop/sakurazaka46/member-66.webp",
+      "link": "https://sakurazaka46.com/s/s46/artist/66",
+      "imageSource": "https://sakurazaka46.com/s/s46/artist/66",
+      "imageCredit": "Foto promozionale dal profilo ufficiale · diritti riservati",
+      "bio": "Profilo presente nel repertorio ufficiale di Sakurazaka46."
+    },
+    {
+      "name": "Yu Murai",
+      "japanese": "村井 優",
+      "image": "assets/jpop/sakurazaka46/member-67.webp",
+      "link": "https://sakurazaka46.com/s/s46/artist/67",
+      "imageSource": "https://sakurazaka46.com/s/s46/artist/67",
+      "imageCredit": "Foto promozionale dal profilo ufficiale · diritti riservati",
+      "bio": "Profilo presente nel repertorio ufficiale di Sakurazaka46."
+    },
+    {
+      "name": "Miu Murayama",
+      "japanese": "村山 美羽",
+      "image": "assets/jpop/sakurazaka46/member-68.webp",
+      "link": "https://sakurazaka46.com/s/s46/artist/68",
+      "imageSource": "https://sakurazaka46.com/s/s46/artist/68",
+      "imageCredit": "Foto promozionale dal profilo ufficiale · diritti riservati",
+      "bio": "Profilo presente nel repertorio ufficiale di Sakurazaka46."
+    },
+    {
+      "name": "Hiiro Meguro",
+      "japanese": "目黒 陽色",
+      "image": "assets/jpop/sakurazaka46/member-76.webp",
+      "link": "https://sakurazaka46.com/s/s46/artist/76",
+      "imageSource": "https://sakurazaka46.com/s/s46/artist/76",
+      "imageCredit": "Foto promozionale dal profilo ufficiale · diritti riservati",
+      "bio": "Profilo presente nel repertorio ufficiale di Sakurazaka46."
+    },
+    {
+      "name": "Hikaru Morita",
+      "japanese": "森田 ひかる",
+      "image": "assets/jpop/sakurazaka46/member-50.webp",
+      "link": "https://sakurazaka46.com/s/s46/artist/50",
+      "imageSource": "https://sakurazaka46.com/s/s46/artist/50",
+      "imageCredit": "Foto promozionale dal profilo ufficiale · diritti riservati",
+      "bio": "Profilo presente nel repertorio ufficiale di Sakurazaka46."
+    },
+    {
+      "name": "Rena Moriya",
+      "japanese": "守屋 麗奈",
+      "image": "assets/jpop/sakurazaka46/member-58.webp",
+      "link": "https://sakurazaka46.com/s/s46/artist/58",
+      "imageSource": "https://sakurazaka46.com/s/s46/artist/58",
+      "imageCredit": "Foto promozionale dal profilo ufficiale · diritti riservati",
+      "bio": "Profilo presente nel repertorio ufficiale di Sakurazaka46."
+    },
+    {
+      "name": "Ui Yamakawa",
+      "japanese": "山川 宇衣",
+      "image": "assets/jpop/sakurazaka46/member-77.webp",
+      "link": "https://sakurazaka46.com/s/s46/artist/77",
+      "imageSource": "https://sakurazaka46.com/s/s46/artist/77",
+      "imageCredit": "Foto promozionale dal profilo ufficiale · diritti riservati",
+      "bio": "Profilo presente nel repertorio ufficiale di Sakurazaka46."
+    },
+    {
+      "name": "Ten Yamasaki",
+      "japanese": "山﨑 天",
+      "image": "assets/jpop/sakurazaka46/member-51.webp",
+      "link": "https://sakurazaka46.com/s/s46/artist/51",
+      "imageSource": "https://sakurazaka46.com/s/s46/artist/51",
+      "imageCredit": "Foto promozionale dal profilo ufficiale · diritti riservati",
+      "bio": "Profilo presente nel repertorio ufficiale di Sakurazaka46."
+    },
+    {
+      "name": "Shizuki Yamashita",
+      "japanese": "山下 瞳月",
+      "image": "assets/jpop/sakurazaka46/member-69.webp",
+      "link": "https://sakurazaka46.com/s/s46/artist/69",
+      "imageSource": "https://sakurazaka46.com/s/s46/artist/69",
+      "imageCredit": "Foto promozionale dal profilo ufficiale · diritti riservati",
+      "bio": "Profilo presente nel repertorio ufficiale di Sakurazaka46."
+    },
+    {
+      "name": "Momomi Yamada",
+      "japanese": "山田 桃実",
+      "image": "assets/jpop/sakurazaka46/member-78.webp",
+      "link": "https://sakurazaka46.com/s/s46/artist/78",
+      "imageSource": "https://sakurazaka46.com/s/s46/artist/78",
+      "imageCredit": "Foto promozionale dal profilo ufficiale · diritti riservati",
+      "bio": "Profilo presente nel repertorio ufficiale di Sakurazaka46."
+    }
+  ],
+  "albums": [
+    {
+      "id": "sakurazaka46-ai-must-be",
+      "title": "愛MUST BE",
+      "date": "2026-10-14",
+      "kind": "single",
+      "note": "Sedicesimo singolo. Ogni edizione conserva i sei brani del proprio CD, comprese le versioni strumentali; i contenuti Blu-ray restano nella scheda della fonte.",
+      "source": "https://sakurazaka46.com/s/s46/page/16th_single",
+      "trackSource": "https://sakurazaka46.com/s/s46/page/16th_single",
+      "defaultEdition": 4,
+      "editions": [
+        {
+          "label": "TYPE-A",
+          "cover": "assets/jpop/sakurazaka46/ai-must-be-0.webp",
+          "source": "https://sakurazaka46.com/s/s46/page/16th_single#SRCL-13890",
+          "sourceLabel": "Scaletta CD sul sito ufficiale",
+          "discs": [
+            {
+              "label": "CD audio",
+              "tracks": [
+                {
+                  "title": "愛MUST BE",
+                  "youtube": "https://www.youtube.com/results?search_query=Sakurazaka46%20%E6%84%9BMUST%20BE%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Sakurazaka46%20%E6%84%9BMUST%20BE"
+                },
+                {
+                  "title": "元凶",
+                  "youtube": "https://www.youtube.com/results?search_query=Sakurazaka46%20%E5%85%83%E5%87%B6%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Sakurazaka46%20%E5%85%83%E5%87%B6"
+                },
+                {
+                  "title": "自称バレエダンサー",
+                  "youtube": "https://www.youtube.com/results?search_query=Sakurazaka46%20%E8%87%AA%E7%A7%B0%E3%83%90%E3%83%AC%E3%82%A8%E3%83%80%E3%83%B3%E3%82%B5%E3%83%BC%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Sakurazaka46%20%E8%87%AA%E7%A7%B0%E3%83%90%E3%83%AC%E3%82%A8%E3%83%80%E3%83%B3%E3%82%B5%E3%83%BC"
+                },
+                {
+                  "title": "愛MUST BE -OFF VOCAL ver.-",
+                  "youtube": "https://www.youtube.com/results?search_query=Sakurazaka46%20%E6%84%9BMUST%20BE%20-OFF%20VOCAL%20ver.-%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Sakurazaka46%20%E6%84%9BMUST%20BE%20-OFF%20VOCAL%20ver.-"
+                },
+                {
+                  "title": "元凶 -OFF VOCAL ver.-",
+                  "youtube": "https://www.youtube.com/results?search_query=Sakurazaka46%20%E5%85%83%E5%87%B6%20-OFF%20VOCAL%20ver.-%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Sakurazaka46%20%E5%85%83%E5%87%B6%20-OFF%20VOCAL%20ver.-"
+                },
+                {
+                  "title": "自称バレエダンサー -OFF VOCAL ver.-",
+                  "youtube": "https://www.youtube.com/results?search_query=Sakurazaka46%20%E8%87%AA%E7%A7%B0%E3%83%90%E3%83%AC%E3%82%A8%E3%83%80%E3%83%B3%E3%82%B5%E3%83%BC%20-OFF%20VOCAL%20ver.-%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Sakurazaka46%20%E8%87%AA%E7%A7%B0%E3%83%90%E3%83%AC%E3%82%A8%E3%83%80%E3%83%B3%E3%82%B5%E3%83%BC%20-OFF%20VOCAL%20ver.-"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": "TYPE-B",
+          "cover": "assets/jpop/sakurazaka46/ai-must-be-1.webp",
+          "source": "https://sakurazaka46.com/s/s46/page/16th_single#SRCL-13892",
+          "sourceLabel": "Scaletta CD sul sito ufficiale",
+          "discs": [
+            {
+              "label": "CD audio",
+              "tracks": [
+                {
+                  "title": "愛MUST BE",
+                  "youtube": "https://www.youtube.com/results?search_query=Sakurazaka46%20%E6%84%9BMUST%20BE%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Sakurazaka46%20%E6%84%9BMUST%20BE"
+                },
+                {
+                  "title": "元凶",
+                  "youtube": "https://www.youtube.com/results?search_query=Sakurazaka46%20%E5%85%83%E5%87%B6%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Sakurazaka46%20%E5%85%83%E5%87%B6"
+                },
+                {
+                  "title": "アベセン",
+                  "youtube": "https://www.youtube.com/results?search_query=Sakurazaka46%20%E3%82%A2%E3%83%99%E3%82%BB%E3%83%B3%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Sakurazaka46%20%E3%82%A2%E3%83%99%E3%82%BB%E3%83%B3"
+                },
+                {
+                  "title": "愛MUST BE -OFF VOCAL ver.-",
+                  "youtube": "https://www.youtube.com/results?search_query=Sakurazaka46%20%E6%84%9BMUST%20BE%20-OFF%20VOCAL%20ver.-%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Sakurazaka46%20%E6%84%9BMUST%20BE%20-OFF%20VOCAL%20ver.-"
+                },
+                {
+                  "title": "元凶 -OFF VOCAL ver.-",
+                  "youtube": "https://www.youtube.com/results?search_query=Sakurazaka46%20%E5%85%83%E5%87%B6%20-OFF%20VOCAL%20ver.-%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Sakurazaka46%20%E5%85%83%E5%87%B6%20-OFF%20VOCAL%20ver.-"
+                },
+                {
+                  "title": "アベセン -OFF VOCAL ver.-",
+                  "youtube": "https://www.youtube.com/results?search_query=Sakurazaka46%20%E3%82%A2%E3%83%99%E3%82%BB%E3%83%B3%20-OFF%20VOCAL%20ver.-%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Sakurazaka46%20%E3%82%A2%E3%83%99%E3%82%BB%E3%83%B3%20-OFF%20VOCAL%20ver.-"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": "TYPE-C",
+          "cover": "assets/jpop/sakurazaka46/ai-must-be-2.webp",
+          "source": "https://sakurazaka46.com/s/s46/page/16th_single#SRCL-13894",
+          "sourceLabel": "Scaletta CD sul sito ufficiale",
+          "discs": [
+            {
+              "label": "CD audio",
+              "tracks": [
+                {
+                  "title": "愛MUST BE",
+                  "youtube": "https://www.youtube.com/results?search_query=Sakurazaka46%20%E6%84%9BMUST%20BE%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Sakurazaka46%20%E6%84%9BMUST%20BE"
+                },
+                {
+                  "title": "元凶",
+                  "youtube": "https://www.youtube.com/results?search_query=Sakurazaka46%20%E5%85%83%E5%87%B6%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Sakurazaka46%20%E5%85%83%E5%87%B6"
+                },
+                {
+                  "title": "1mmも飛ばない鳥",
+                  "youtube": "https://www.youtube.com/results?search_query=Sakurazaka46%201mm%E3%82%82%E9%A3%9B%E3%81%B0%E3%81%AA%E3%81%84%E9%B3%A5%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Sakurazaka46%201mm%E3%82%82%E9%A3%9B%E3%81%B0%E3%81%AA%E3%81%84%E9%B3%A5"
+                },
+                {
+                  "title": "愛MUST BE -OFF VOCAL ver.-",
+                  "youtube": "https://www.youtube.com/results?search_query=Sakurazaka46%20%E6%84%9BMUST%20BE%20-OFF%20VOCAL%20ver.-%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Sakurazaka46%20%E6%84%9BMUST%20BE%20-OFF%20VOCAL%20ver.-"
+                },
+                {
+                  "title": "元凶 -OFF VOCAL ver.-",
+                  "youtube": "https://www.youtube.com/results?search_query=Sakurazaka46%20%E5%85%83%E5%87%B6%20-OFF%20VOCAL%20ver.-%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Sakurazaka46%20%E5%85%83%E5%87%B6%20-OFF%20VOCAL%20ver.-"
+                },
+                {
+                  "title": "1mmも飛ばない鳥 -OFF VOCAL ver.-",
+                  "youtube": "https://www.youtube.com/results?search_query=Sakurazaka46%201mm%E3%82%82%E9%A3%9B%E3%81%B0%E3%81%AA%E3%81%84%E9%B3%A5%20-OFF%20VOCAL%20ver.-%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Sakurazaka46%201mm%E3%82%82%E9%A3%9B%E3%81%B0%E3%81%AA%E3%81%84%E9%B3%A5%20-OFF%20VOCAL%20ver.-"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": "TYPE-D",
+          "cover": "assets/jpop/sakurazaka46/ai-must-be-3.webp",
+          "source": "https://sakurazaka46.com/s/s46/page/16th_single#SRCL-13896",
+          "sourceLabel": "Scaletta CD sul sito ufficiale",
+          "discs": [
+            {
+              "label": "CD audio",
+              "tracks": [
+                {
+                  "title": "愛MUST BE",
+                  "youtube": "https://www.youtube.com/results?search_query=Sakurazaka46%20%E6%84%9BMUST%20BE%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Sakurazaka46%20%E6%84%9BMUST%20BE"
+                },
+                {
+                  "title": "元凶",
+                  "youtube": "https://www.youtube.com/results?search_query=Sakurazaka46%20%E5%85%83%E5%87%B6%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Sakurazaka46%20%E5%85%83%E5%87%B6"
+                },
+                {
+                  "title": "あの日の私で",
+                  "youtube": "https://www.youtube.com/results?search_query=Sakurazaka46%20%E3%81%82%E3%81%AE%E6%97%A5%E3%81%AE%E7%A7%81%E3%81%A7%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Sakurazaka46%20%E3%81%82%E3%81%AE%E6%97%A5%E3%81%AE%E7%A7%81%E3%81%A7"
+                },
+                {
+                  "title": "愛MUST BE -OFF VOCAL ver.-",
+                  "youtube": "https://www.youtube.com/results?search_query=Sakurazaka46%20%E6%84%9BMUST%20BE%20-OFF%20VOCAL%20ver.-%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Sakurazaka46%20%E6%84%9BMUST%20BE%20-OFF%20VOCAL%20ver.-"
+                },
+                {
+                  "title": "元凶 -OFF VOCAL ver.-",
+                  "youtube": "https://www.youtube.com/results?search_query=Sakurazaka46%20%E5%85%83%E5%87%B6%20-OFF%20VOCAL%20ver.-%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Sakurazaka46%20%E5%85%83%E5%87%B6%20-OFF%20VOCAL%20ver.-"
+                },
+                {
+                  "title": "あの日の私で -OFF VOCAL ver.-",
+                  "youtube": "https://www.youtube.com/results?search_query=Sakurazaka46%20%E3%81%82%E3%81%AE%E6%97%A5%E3%81%AE%E7%A7%81%E3%81%A7%20-OFF%20VOCAL%20ver.-%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Sakurazaka46%20%E3%81%82%E3%81%AE%E6%97%A5%E3%81%AE%E7%A7%81%E3%81%A7%20-OFF%20VOCAL%20ver.-"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Edizione standard",
+          "cover": "assets/jpop/sakurazaka46/ai-must-be-4.webp",
+          "source": "https://sakurazaka46.com/s/s46/page/16th_single#SRCL-13898",
+          "sourceLabel": "Scaletta CD sul sito ufficiale",
+          "discs": [
+            {
+              "label": "CD audio",
+              "tracks": [
+                {
+                  "title": "愛MUST BE",
+                  "youtube": "https://www.youtube.com/results?search_query=Sakurazaka46%20%E6%84%9BMUST%20BE%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Sakurazaka46%20%E6%84%9BMUST%20BE"
+                },
+                {
+                  "title": "元凶",
+                  "youtube": "https://www.youtube.com/results?search_query=Sakurazaka46%20%E5%85%83%E5%87%B6%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Sakurazaka46%20%E5%85%83%E5%87%B6"
+                },
+                {
+                  "title": "I’m the law",
+                  "youtube": "https://www.youtube.com/results?search_query=Sakurazaka46%20I%E2%80%99m%20the%20law%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Sakurazaka46%20I%E2%80%99m%20the%20law"
+                },
+                {
+                  "title": "愛MUST BE -OFF VOCAL ver.-",
+                  "youtube": "https://www.youtube.com/results?search_query=Sakurazaka46%20%E6%84%9BMUST%20BE%20-OFF%20VOCAL%20ver.-%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Sakurazaka46%20%E6%84%9BMUST%20BE%20-OFF%20VOCAL%20ver.-"
+                },
+                {
+                  "title": "元凶 -OFF VOCAL ver.-",
+                  "youtube": "https://www.youtube.com/results?search_query=Sakurazaka46%20%E5%85%83%E5%87%B6%20-OFF%20VOCAL%20ver.-%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Sakurazaka46%20%E5%85%83%E5%87%B6%20-OFF%20VOCAL%20ver.-"
+                },
+                {
+                  "title": "I’m the law -OFF VOCAL ver.-",
+                  "youtube": "https://www.youtube.com/results?search_query=Sakurazaka46%20I%E2%80%99m%20the%20law%20-OFF%20VOCAL%20ver.-%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Sakurazaka46%20I%E2%80%99m%20the%20law%20-OFF%20VOCAL%20ver.-"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "spotlight": [],
+  "officialVideos": [],
+  "videoEditions": [],
+  "excluded": [
+    {
+      "name": "Minami Koike",
+      "japanese": "小池 美波",
+      "source": "https://sakurazaka46.com/s/s46/artist/06",
+      "reason": "Il profilo ufficiale non pubblica più un ritratto utilizzabile; voce esclusa dal nuovo ampliamento fotografico."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Profili e fotografie del repertorio ufficiale",
+      "url": "https://sakurazaka46.com/s/s46/search/artist"
+    },
+    {
+      "label": "Edizioni e scalette ufficiali",
+      "url": "https://sakurazaka46.com/s/s46/page/16th_single"
+    }
+  ],
+  "catalogNote": "Selezione discografica iniziale. I profili sono quelli ancora consultabili nel repertorio ufficiale al 5 dicembre 2026; le formazioni delle immagini si riferiscono alla relativa pubblicazione."
+}

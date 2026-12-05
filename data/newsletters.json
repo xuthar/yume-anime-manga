@@ -1,7 +1,75 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-03T15:04:18.551036+01:00",
+  "updatedAt": "2026-12-05T15:19:18.474273+01:00",
   "entries": [
+    {
+      "id": "53f618d6ffcfbed842f7978d",
+      "publisher": "Star Comics",
+      "language": "IT",
+      "tags": [
+        "Manga",
+        "Uscite",
+        "Ristampe",
+        "Promozioni"
+      ],
+      "subject": "Ultime novità dall'universo STAR COMICS",
+      "receivedAt": "2026-12-05T10:01:52.000Z",
+      "summary": "Segnalibri magnetici natalizi, contenuti dedicati a Solo Leveling e Manga Issho!, ristampe e prossime uscite.",
+      "highlights": [
+        "Segnalibro magnetico natalizio in omaggio con l’acquisto di due volumi",
+        "Contenuti social dedicati a Solo Leveling e Manga Issho!",
+        "Richiami alle ristampe e alle uscite del 1º dicembre 2026"
+      ],
+      "sourceUrl": "https://www.starcomics.com/",
+      "sourceType": "publisher-site",
+      "sections": [
+        {
+          "title": "Segnalazioni della newsletter",
+          "items": [
+            "Segnalibro magnetico natalizio in omaggio con l’acquisto di due volumi",
+            "Contenuti social dedicati a Solo Leveling e Manga Issho!",
+            "Richiami alle ristampe e alle uscite del 1º dicembre 2026"
+          ]
+        }
+      ],
+      "detailNote": "Comunicazione archiviata alla data di ricezione. Prezzi e condizioni sono quelli riportati nella newsletter e non certificano la disponibilità attuale.",
+      "fullText": "ULTIME NEWS DAL SITO\nSEGNALIBRI NATALIZI STAR COMICS: un segnalibro magnetico in omaggio con l’acquisto di 2 volumi qualsiasi!\nSEGNALIBRI NATALIZI STAR COMICS: un segnalibro magnetico in omaggio con l’acquisto di 2 volumi qualsiasi!\nScopri di più >\nIL MEGLIO DAI SOCIAL\nSolo Leveling!\nTutte le info qui >\nManga Issho!\nTutte le info qui >\nRISTAMPE\nUscite 01.12.2026\nTutte le info qui >\nSCOPRI LE PROSSIME USCITE",
+      "fullLinks": [],
+      "fullTextNote": "Testo editoriale originale. Rimossi footer amministrativo, dati del destinatario, markup e link di tracciamento. Per le immagini sono conservate le didascalie testuali disponibili; i contenuti privi di testo estraibile non sono ricostruiti."
+    },
+    {
+      "id": "a969a9f412ad4664e5b5bde5",
+      "publisher": "MangaComicsMarket",
+      "language": "IT",
+      "tags": [
+        "Manga",
+        "Uscite"
+      ],
+      "subject": "💫 Fool Night 11, Stella Next to Me 1 e le novità Dynit",
+      "receivedAt": "2026-12-04T13:28:22.000Z",
+      "summary": "Le sei novità Dynit segnalate dal negozio: Fool Night 11, And Then, She Became Mina 2, Honey Lemon Soda 9, Dealing With Mikadono Sisters 3 e Stella Next To Me 1 in due versioni.",
+      "highlights": [
+        "Fool Night 11 · € 12,90",
+        "And Then, She Became Mina 2 · € 12,90",
+        "Stella Next To Me 1, anche in variant · € 7,50"
+      ],
+      "sourceUrl": "https://www.mangacomicsmarket.it/",
+      "sourceType": "publisher-site",
+      "sections": [
+        {
+          "title": "Segnalazioni della newsletter",
+          "items": [
+            "Fool Night 11 · € 12,90",
+            "And Then, She Became Mina 2 · € 12,90",
+            "Stella Next To Me 1, anche in variant · € 7,50"
+          ]
+        }
+      ],
+      "detailNote": "Comunicazione archiviata alla data di ricezione. Prezzi e condizioni sono quelli riportati nella newsletter e non certificano la disponibilità attuale.",
+      "fullText": "6 novità Dynit questa settimana! 💫\nDYNIT · 30 NOVEMBRE-6 DICEMBRE\n6 novità Dynit questa settimana! 💫\nFool Night 11, And Then, She Became Mina 2, Honey Lemon Soda 9 e il primo volume di Stella Next to Me, anche in variant.\nTUTTE LE USCITE DYNIT\nFool Night 11\n€ 12,90\nVEDI LA SCHEDA\nAnd Then, She Became Mina 2 (Dynit)\n€ 12,90\nVEDI LA SCHEDA\nHoney Lemon Soda 9 (Dynit)\n€ 7,50\nVEDI LA SCHEDA\nDealing With Mikadono Sisters Is A Breeze 3 (Dynit)\n€ 7,50\nVEDI LA SCHEDA\nStella Next To Me 1 (Dynit)\n€ 7,50\nVEDI LA SCHEDA\nVARIANT\nStella Next To Me 1 (Dynit)\n€ 7,50\nVEDI LA SCHEDA\nTUTTE LE USCITE DYNIT",
+      "fullLinks": [],
+      "fullTextNote": "Testo editoriale originale. Rimossi footer amministrativo, dati del destinatario, markup e link di tracciamento. Per le immagini sono conservate le didascalie testuali disponibili; i contenuti privi di testo estraibile non sono ricostruiti."
+    },
     {
       "id": "efbcb41a3eb943379fdd958a",
       "publisher": "MangaComicsMarket",

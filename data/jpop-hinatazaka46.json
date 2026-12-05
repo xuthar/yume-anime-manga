@@ -1,0 +1,544 @@
+{
+  "artist": "Hinatazaka46",
+  "groupImage": "assets/jpop/hinatazaka46/group.webp",
+  "checkedAt": "2026-12-05",
+  "photoCheckedAt": "2026-12-05",
+  "members": [
+    {
+      "name": "Tamaki Ishizuka",
+      "japanese": "石塚 瑶季",
+      "image": "assets/jpop/hinatazaka46/member-25.webp",
+      "link": "https://www.hinatazaka46.com/s/official/artist/25",
+      "imageSource": "https://www.hinatazaka46.com/s/official/artist/25",
+      "imageCredit": "Foto promozionale dal profilo ufficiale · diritti riservati",
+      "bio": "Profilo presente nel repertorio ufficiale di Hinatazaka46."
+    },
+    {
+      "name": "Mizuki Ota",
+      "japanese": "大田 美月",
+      "image": "assets/jpop/hinatazaka46/member-37.webp",
+      "link": "https://www.hinatazaka46.com/s/official/artist/37",
+      "imageSource": "https://www.hinatazaka46.com/s/official/artist/37",
+      "imageCredit": "Foto promozionale dal profilo ufficiale · diritti riservati",
+      "bio": "Profilo presente nel repertorio ufficiale di Hinatazaka46."
+    },
+    {
+      "name": "Manami Ono",
+      "japanese": "大野 愛実",
+      "image": "assets/jpop/hinatazaka46/member-38.webp",
+      "link": "https://www.hinatazaka46.com/s/official/artist/38",
+      "imageSource": "https://www.hinatazaka46.com/s/official/artist/38",
+      "imageCredit": "Foto promozionale dal profilo ufficiale · diritti riservati",
+      "bio": "Profilo presente nel repertorio ufficiale di Hinatazaka46."
+    },
+    {
+      "name": "Saki Katayama",
+      "japanese": "片山 紗希",
+      "image": "assets/jpop/hinatazaka46/member-39.webp",
+      "link": "https://www.hinatazaka46.com/s/official/artist/39",
+      "imageSource": "https://www.hinatazaka46.com/s/official/artist/39",
+      "imageCredit": "Foto promozionale dal profilo ufficiale · diritti riservati",
+      "bio": "Profilo presente nel repertorio ufficiale di Hinatazaka46."
+    },
+    {
+      "name": "Miku Kanemura",
+      "japanese": "金村 美玖",
+      "image": "assets/jpop/hinatazaka46/member-12.webp",
+      "link": "https://www.hinatazaka46.com/s/official/artist/12",
+      "imageSource": "https://www.hinatazaka46.com/s/official/artist/12",
+      "imageCredit": "Foto promozionale dal profilo ufficiale · diritti riservati",
+      "bio": "Profilo presente nel repertorio ufficiale di Hinatazaka46."
+    },
+    {
+      "name": "Hinano Kamimura",
+      "japanese": "上村 ひなの",
+      "image": "assets/jpop/hinatazaka46/member-21.webp",
+      "link": "https://www.hinatazaka46.com/s/official/artist/21",
+      "imageSource": "https://www.hinatazaka46.com/s/official/artist/21",
+      "imageCredit": "Foto promozionale dal profilo ufficiale · diritti riservati",
+      "bio": "Profilo presente nel repertorio ufficiale di Hinatazaka46."
+    },
+    {
+      "name": "Hinano Kuramori",
+      "japanese": "蔵盛 妃那乃",
+      "image": "assets/jpop/hinatazaka46/member-40.webp",
+      "link": "https://www.hinatazaka46.com/s/official/artist/40",
+      "imageSource": "https://www.hinatazaka46.com/s/official/artist/40",
+      "imageCredit": "Foto promozionale dal profilo ufficiale · diritti riservati",
+      "bio": "Profilo presente nel repertorio ufficiale di Hinatazaka46."
+    },
+    {
+      "name": "Nao Kosaka",
+      "japanese": "小坂 菜緒",
+      "image": "assets/jpop/hinatazaka46/member-14.webp",
+      "link": "https://www.hinatazaka46.com/s/official/artist/14",
+      "imageSource": "https://www.hinatazaka46.com/s/official/artist/14",
+      "imageCredit": "Foto promozionale dal profilo ufficiale · diritti riservati",
+      "bio": "Profilo presente nel repertorio ufficiale di Hinatazaka46."
+    },
+    {
+      "name": "Nanami Konishi",
+      "japanese": "小西 夏菜実",
+      "image": "assets/jpop/hinatazaka46/member-27.webp",
+      "link": "https://www.hinatazaka46.com/s/official/artist/27",
+      "imageSource": "https://www.hinatazaka46.com/s/official/artist/27",
+      "imageCredit": "Foto promozionale dal profilo ufficiale · diritti riservati",
+      "bio": "Profilo presente nel repertorio ufficiale di Hinatazaka46."
+    },
+    {
+      "name": "Nina Sakai",
+      "japanese": "坂井 新奈",
+      "image": "assets/jpop/hinatazaka46/member-41.webp",
+      "link": "https://www.hinatazaka46.com/s/official/artist/41",
+      "imageSource": "https://www.hinatazaka46.com/s/official/artist/41",
+      "imageCredit": "Foto promozionale dal profilo ufficiale · diritti riservati",
+      "bio": "Profilo presente nel repertorio ufficiale di Hinatazaka46."
+    },
+    {
+      "name": "Yu Sato",
+      "japanese": "佐藤 優羽",
+      "image": "assets/jpop/hinatazaka46/member-42.webp",
+      "link": "https://www.hinatazaka46.com/s/official/artist/42",
+      "imageSource": "https://www.hinatazaka46.com/s/official/artist/42",
+      "imageCredit": "Foto promozionale dal profilo ufficiale · diritti riservati",
+      "bio": "Profilo presente nel repertorio ufficiale di Hinatazaka46."
+    },
+    {
+      "name": "Rio Shimizu",
+      "japanese": "清水 理央",
+      "image": "assets/jpop/hinatazaka46/member-28.webp",
+      "link": "https://www.hinatazaka46.com/s/official/artist/28",
+      "imageSource": "https://www.hinatazaka46.com/s/official/artist/28",
+      "imageCredit": "Foto promozionale dal profilo ufficiale · diritti riservati",
+      "bio": "Profilo presente nel repertorio ufficiale di Hinatazaka46."
+    },
+    {
+      "name": "Izuki Shimoda",
+      "japanese": "下田 衣珠季",
+      "image": "assets/jpop/hinatazaka46/member-43.webp",
+      "link": "https://www.hinatazaka46.com/s/official/artist/43",
+      "imageSource": "https://www.hinatazaka46.com/s/official/artist/43",
+      "imageCredit": "Foto promozionale dal profilo ufficiale · diritti riservati",
+      "bio": "Profilo presente nel repertorio ufficiale di Hinatazaka46."
+    },
+    {
+      "name": "Yoko Shogenji",
+      "japanese": "正源司 陽子",
+      "image": "assets/jpop/hinatazaka46/member-29.webp",
+      "link": "https://www.hinatazaka46.com/s/official/artist/29",
+      "imageSource": "https://www.hinatazaka46.com/s/official/artist/29",
+      "imageCredit": "Foto promozionale dal profilo ufficiale · diritti riservati",
+      "bio": "Profilo presente nel repertorio ufficiale di Hinatazaka46."
+    },
+    {
+      "name": "Rika Takai",
+      "japanese": "高井 俐香",
+      "image": "assets/jpop/hinatazaka46/member-44.webp",
+      "link": "https://www.hinatazaka46.com/s/official/artist/44",
+      "imageSource": "https://www.hinatazaka46.com/s/official/artist/44",
+      "imageCredit": "Foto promozionale dal profilo ufficiale · diritti riservati",
+      "bio": "Profilo presente nel repertorio ufficiale di Hinatazaka46."
+    },
+    {
+      "name": "Mikuni Takahashi",
+      "japanese": "髙橋 未来虹",
+      "image": "assets/jpop/hinatazaka46/member-22.webp",
+      "link": "https://www.hinatazaka46.com/s/official/artist/22",
+      "imageSource": "https://www.hinatazaka46.com/s/official/artist/22",
+      "imageCredit": "Foto promozionale dal profilo ufficiale · diritti riservati",
+      "bio": "Profilo presente nel repertorio ufficiale di Hinatazaka46."
+    },
+    {
+      "name": "Kirari Takeuchi",
+      "japanese": "竹内 希来里",
+      "image": "assets/jpop/hinatazaka46/member-30.webp",
+      "link": "https://www.hinatazaka46.com/s/official/artist/30",
+      "imageSource": "https://www.hinatazaka46.com/s/official/artist/30",
+      "imageCredit": "Foto promozionale dal profilo ufficiale · diritti riservati",
+      "bio": "Profilo presente nel repertorio ufficiale di Hinatazaka46."
+    },
+    {
+      "name": "Niko Tsurusaki",
+      "japanese": "鶴崎 仁香",
+      "image": "assets/jpop/hinatazaka46/member-45.webp",
+      "link": "https://www.hinatazaka46.com/s/official/artist/45",
+      "imageSource": "https://www.hinatazaka46.com/s/official/artist/45",
+      "imageCredit": "Foto promozionale dal profilo ufficiale · diritti riservati",
+      "bio": "Profilo presente nel repertorio ufficiale di Hinatazaka46."
+    },
+    {
+      "name": "Honoka Hirao",
+      "japanese": "平尾 帆夏",
+      "image": "assets/jpop/hinatazaka46/member-31.webp",
+      "link": "https://www.hinatazaka46.com/s/official/artist/31",
+      "imageSource": "https://www.hinatazaka46.com/s/official/artist/31",
+      "imageCredit": "Foto promozionale dal profilo ufficiale · diritti riservati",
+      "bio": "Profilo presente nel repertorio ufficiale di Hinatazaka46."
+    },
+    {
+      "name": "Mitsuki Hiraoka",
+      "japanese": "平岡 海月",
+      "image": "assets/jpop/hinatazaka46/member-32.webp",
+      "link": "https://www.hinatazaka46.com/s/official/artist/32",
+      "imageSource": "https://www.hinatazaka46.com/s/official/artist/32",
+      "imageCredit": "Foto promozionale dal profilo ufficiale · diritti riservati",
+      "bio": "Profilo presente nel repertorio ufficiale di Hinatazaka46."
+    },
+    {
+      "name": "Kaho Fujishima",
+      "japanese": "藤嶌 果歩",
+      "image": "assets/jpop/hinatazaka46/member-33.webp",
+      "link": "https://www.hinatazaka46.com/s/official/artist/33",
+      "imageSource": "https://www.hinatazaka46.com/s/official/artist/33",
+      "imageCredit": "Foto promozionale dal profilo ufficiale · diritti riservati",
+      "bio": "Profilo presente nel repertorio ufficiale di Hinatazaka46."
+    },
+    {
+      "name": "Sakura Matsuo",
+      "japanese": "松尾 桜",
+      "image": "assets/jpop/hinatazaka46/member-46.webp",
+      "link": "https://www.hinatazaka46.com/s/official/artist/46",
+      "imageSource": "https://www.hinatazaka46.com/s/official/artist/46",
+      "imageCredit": "Foto promozionale dal profilo ufficiale · diritti riservati",
+      "bio": "Profilo presente nel repertorio ufficiale di Hinatazaka46."
+    },
+    {
+      "name": "Sumire Miyachi",
+      "japanese": "宮地 すみれ",
+      "image": "assets/jpop/hinatazaka46/member-34.webp",
+      "link": "https://www.hinatazaka46.com/s/official/artist/34",
+      "imageSource": "https://www.hinatazaka46.com/s/official/artist/34",
+      "imageCredit": "Foto promozionale dal profilo ufficiale · diritti riservati",
+      "bio": "Profilo presente nel repertorio ufficiale di Hinatazaka46."
+    },
+    {
+      "name": "Marie Morimoto",
+      "japanese": "森本 茉莉",
+      "image": "assets/jpop/hinatazaka46/member-23.webp",
+      "link": "https://www.hinatazaka46.com/s/official/artist/23",
+      "imageSource": "https://www.hinatazaka46.com/s/official/artist/23",
+      "imageCredit": "Foto promozionale dal profilo ufficiale · diritti riservati",
+      "bio": "Profilo presente nel repertorio ufficiale di Hinatazaka46."
+    },
+    {
+      "name": "Haruka Yamashita",
+      "japanese": "山下 葉留花",
+      "image": "assets/jpop/hinatazaka46/member-35.webp",
+      "link": "https://www.hinatazaka46.com/s/official/artist/35",
+      "imageSource": "https://www.hinatazaka46.com/s/official/artist/35",
+      "imageCredit": "Foto promozionale dal profilo ufficiale · diritti riservati",
+      "bio": "Profilo presente nel repertorio ufficiale di Hinatazaka46."
+    },
+    {
+      "name": "Rina Watanabe",
+      "japanese": "渡辺 莉奈",
+      "image": "assets/jpop/hinatazaka46/member-36.webp",
+      "link": "https://www.hinatazaka46.com/s/official/artist/36",
+      "imageSource": "https://www.hinatazaka46.com/s/official/artist/36",
+      "imageCredit": "Foto promozionale dal profilo ufficiale · diritti riservati",
+      "bio": "Profilo presente nel repertorio ufficiale di Hinatazaka46."
+    }
+  ],
+  "albums": [
+    {
+      "id": "hinatazaka46-ichaicha-mushi",
+      "title": "イチャイチャ虫",
+      "date": "2026-09-30",
+      "kind": "single",
+      "note": "Diciottesimo singolo. Le cinque confezioni audio sono distinte; le scalette dei bonus Blu-ray non vengono mescolate con il CD.",
+      "source": "https://www.hinatazaka46.com/18th_single/",
+      "trackSource": "https://www.hinatazaka46.com/18th_single/",
+      "defaultEdition": 4,
+      "editions": [
+        {
+          "label": "TYPE-A",
+          "cover": "assets/jpop/hinatazaka46/ichaicha-mushi-0.webp",
+          "source": "https://www.hinatazaka46.com/18th_single/",
+          "sourceLabel": "Scaletta CD sul sito ufficiale",
+          "discs": [
+            {
+              "label": "CD audio",
+              "tracks": [
+                {
+                  "title": "イチャイチャ虫",
+                  "youtube": "https://www.youtube.com/results?search_query=Hinatazaka46%20%E3%82%A4%E3%83%81%E3%83%A3%E3%82%A4%E3%83%81%E3%83%A3%E8%99%AB%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Hinatazaka46%20%E3%82%A4%E3%83%81%E3%83%A3%E3%82%A4%E3%83%81%E3%83%A3%E8%99%AB"
+                },
+                {
+                  "title": "風にキンモクセイ",
+                  "youtube": "https://www.youtube.com/results?search_query=Hinatazaka46%20%E9%A2%A8%E3%81%AB%E3%82%AD%E3%83%B3%E3%83%A2%E3%82%AF%E3%82%BB%E3%82%A4%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Hinatazaka46%20%E9%A2%A8%E3%81%AB%E3%82%AD%E3%83%B3%E3%83%A2%E3%82%AF%E3%82%BB%E3%82%A4"
+                },
+                {
+                  "title": "それでもいつか",
+                  "youtube": "https://www.youtube.com/results?search_query=Hinatazaka46%20%E3%81%9D%E3%82%8C%E3%81%A7%E3%82%82%E3%81%84%E3%81%A4%E3%81%8B%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Hinatazaka46%20%E3%81%9D%E3%82%8C%E3%81%A7%E3%82%82%E3%81%84%E3%81%A4%E3%81%8B"
+                },
+                {
+                  "title": "イチャイチャ虫 off vocal ver.",
+                  "youtube": "https://www.youtube.com/results?search_query=Hinatazaka46%20%E3%82%A4%E3%83%81%E3%83%A3%E3%82%A4%E3%83%81%E3%83%A3%E8%99%AB%20off%20vocal%20ver.%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Hinatazaka46%20%E3%82%A4%E3%83%81%E3%83%A3%E3%82%A4%E3%83%81%E3%83%A3%E8%99%AB%20off%20vocal%20ver."
+                },
+                {
+                  "title": "風にキンモクセイ off vocal ver.",
+                  "youtube": "https://www.youtube.com/results?search_query=Hinatazaka46%20%E9%A2%A8%E3%81%AB%E3%82%AD%E3%83%B3%E3%83%A2%E3%82%AF%E3%82%BB%E3%82%A4%20off%20vocal%20ver.%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Hinatazaka46%20%E9%A2%A8%E3%81%AB%E3%82%AD%E3%83%B3%E3%83%A2%E3%82%AF%E3%82%BB%E3%82%A4%20off%20vocal%20ver."
+                },
+                {
+                  "title": "それでもいつか off vocal ver.",
+                  "youtube": "https://www.youtube.com/results?search_query=Hinatazaka46%20%E3%81%9D%E3%82%8C%E3%81%A7%E3%82%82%E3%81%84%E3%81%A4%E3%81%8B%20off%20vocal%20ver.%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Hinatazaka46%20%E3%81%9D%E3%82%8C%E3%81%A7%E3%82%82%E3%81%84%E3%81%A4%E3%81%8B%20off%20vocal%20ver."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": "TYPE-B",
+          "cover": "assets/jpop/hinatazaka46/ichaicha-mushi-1.webp",
+          "source": "https://www.hinatazaka46.com/18th_single/",
+          "sourceLabel": "Scaletta CD sul sito ufficiale",
+          "discs": [
+            {
+              "label": "CD audio",
+              "tracks": [
+                {
+                  "title": "イチャイチャ虫",
+                  "youtube": "https://www.youtube.com/results?search_query=Hinatazaka46%20%E3%82%A4%E3%83%81%E3%83%A3%E3%82%A4%E3%83%81%E3%83%A3%E8%99%AB%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Hinatazaka46%20%E3%82%A4%E3%83%81%E3%83%A3%E3%82%A4%E3%83%81%E3%83%A3%E8%99%AB"
+                },
+                {
+                  "title": "風にキンモクセイ",
+                  "youtube": "https://www.youtube.com/results?search_query=Hinatazaka46%20%E9%A2%A8%E3%81%AB%E3%82%AD%E3%83%B3%E3%83%A2%E3%82%AF%E3%82%BB%E3%82%A4%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Hinatazaka46%20%E9%A2%A8%E3%81%AB%E3%82%AD%E3%83%B3%E3%83%A2%E3%82%AF%E3%82%BB%E3%82%A4"
+                },
+                {
+                  "title": "ピンクのコスモス",
+                  "youtube": "https://www.youtube.com/results?search_query=Hinatazaka46%20%E3%83%94%E3%83%B3%E3%82%AF%E3%81%AE%E3%82%B3%E3%82%B9%E3%83%A2%E3%82%B9%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Hinatazaka46%20%E3%83%94%E3%83%B3%E3%82%AF%E3%81%AE%E3%82%B3%E3%82%B9%E3%83%A2%E3%82%B9"
+                },
+                {
+                  "title": "イチャイチャ虫 off vocal ver.",
+                  "youtube": "https://www.youtube.com/results?search_query=Hinatazaka46%20%E3%82%A4%E3%83%81%E3%83%A3%E3%82%A4%E3%83%81%E3%83%A3%E8%99%AB%20off%20vocal%20ver.%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Hinatazaka46%20%E3%82%A4%E3%83%81%E3%83%A3%E3%82%A4%E3%83%81%E3%83%A3%E8%99%AB%20off%20vocal%20ver."
+                },
+                {
+                  "title": "風にキンモクセイ off vocal ver.",
+                  "youtube": "https://www.youtube.com/results?search_query=Hinatazaka46%20%E9%A2%A8%E3%81%AB%E3%82%AD%E3%83%B3%E3%83%A2%E3%82%AF%E3%82%BB%E3%82%A4%20off%20vocal%20ver.%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Hinatazaka46%20%E9%A2%A8%E3%81%AB%E3%82%AD%E3%83%B3%E3%83%A2%E3%82%AF%E3%82%BB%E3%82%A4%20off%20vocal%20ver."
+                },
+                {
+                  "title": "ピンクのコスモス off vocal ver.",
+                  "youtube": "https://www.youtube.com/results?search_query=Hinatazaka46%20%E3%83%94%E3%83%B3%E3%82%AF%E3%81%AE%E3%82%B3%E3%82%B9%E3%83%A2%E3%82%B9%20off%20vocal%20ver.%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Hinatazaka46%20%E3%83%94%E3%83%B3%E3%82%AF%E3%81%AE%E3%82%B3%E3%82%B9%E3%83%A2%E3%82%B9%20off%20vocal%20ver."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": "TYPE-C",
+          "cover": "assets/jpop/hinatazaka46/ichaicha-mushi-2.webp",
+          "source": "https://www.hinatazaka46.com/18th_single/",
+          "sourceLabel": "Scaletta CD sul sito ufficiale",
+          "discs": [
+            {
+              "label": "CD audio",
+              "tracks": [
+                {
+                  "title": "イチャイチャ虫",
+                  "youtube": "https://www.youtube.com/results?search_query=Hinatazaka46%20%E3%82%A4%E3%83%81%E3%83%A3%E3%82%A4%E3%83%81%E3%83%A3%E8%99%AB%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Hinatazaka46%20%E3%82%A4%E3%83%81%E3%83%A3%E3%82%A4%E3%83%81%E3%83%A3%E8%99%AB"
+                },
+                {
+                  "title": "風にキンモクセイ",
+                  "youtube": "https://www.youtube.com/results?search_query=Hinatazaka46%20%E9%A2%A8%E3%81%AB%E3%82%AD%E3%83%B3%E3%83%A2%E3%82%AF%E3%82%BB%E3%82%A4%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Hinatazaka46%20%E9%A2%A8%E3%81%AB%E3%82%AD%E3%83%B3%E3%83%A2%E3%82%AF%E3%82%BB%E3%82%A4"
+                },
+                {
+                  "title": "イントロ",
+                  "youtube": "https://www.youtube.com/results?search_query=Hinatazaka46%20%E3%82%A4%E3%83%B3%E3%83%88%E3%83%AD%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Hinatazaka46%20%E3%82%A4%E3%83%B3%E3%83%88%E3%83%AD"
+                },
+                {
+                  "title": "イチャイチャ虫 off vocal ver.",
+                  "youtube": "https://www.youtube.com/results?search_query=Hinatazaka46%20%E3%82%A4%E3%83%81%E3%83%A3%E3%82%A4%E3%83%81%E3%83%A3%E8%99%AB%20off%20vocal%20ver.%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Hinatazaka46%20%E3%82%A4%E3%83%81%E3%83%A3%E3%82%A4%E3%83%81%E3%83%A3%E8%99%AB%20off%20vocal%20ver."
+                },
+                {
+                  "title": "風にキンモクセイ off vocal ver.",
+                  "youtube": "https://www.youtube.com/results?search_query=Hinatazaka46%20%E9%A2%A8%E3%81%AB%E3%82%AD%E3%83%B3%E3%83%A2%E3%82%AF%E3%82%BB%E3%82%A4%20off%20vocal%20ver.%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Hinatazaka46%20%E9%A2%A8%E3%81%AB%E3%82%AD%E3%83%B3%E3%83%A2%E3%82%AF%E3%82%BB%E3%82%A4%20off%20vocal%20ver."
+                },
+                {
+                  "title": "イントロ off vocal ver.",
+                  "youtube": "https://www.youtube.com/results?search_query=Hinatazaka46%20%E3%82%A4%E3%83%B3%E3%83%88%E3%83%AD%20off%20vocal%20ver.%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Hinatazaka46%20%E3%82%A4%E3%83%B3%E3%83%88%E3%83%AD%20off%20vocal%20ver."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": "TYPE-D",
+          "cover": "assets/jpop/hinatazaka46/ichaicha-mushi-3.webp",
+          "source": "https://www.hinatazaka46.com/18th_single/",
+          "sourceLabel": "Scaletta CD sul sito ufficiale",
+          "discs": [
+            {
+              "label": "CD audio",
+              "tracks": [
+                {
+                  "title": "イチャイチャ虫",
+                  "youtube": "https://www.youtube.com/results?search_query=Hinatazaka46%20%E3%82%A4%E3%83%81%E3%83%A3%E3%82%A4%E3%83%81%E3%83%A3%E8%99%AB%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Hinatazaka46%20%E3%82%A4%E3%83%81%E3%83%A3%E3%82%A4%E3%83%81%E3%83%A3%E8%99%AB"
+                },
+                {
+                  "title": "風にキンモクセイ",
+                  "youtube": "https://www.youtube.com/results?search_query=Hinatazaka46%20%E9%A2%A8%E3%81%AB%E3%82%AD%E3%83%B3%E3%83%A2%E3%82%AF%E3%82%BB%E3%82%A4%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Hinatazaka46%20%E9%A2%A8%E3%81%AB%E3%82%AD%E3%83%B3%E3%83%A2%E3%82%AF%E3%82%BB%E3%82%A4"
+                },
+                {
+                  "title": "クリスマスカウントダウン",
+                  "youtube": "https://www.youtube.com/results?search_query=Hinatazaka46%20%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E3%83%80%E3%82%A6%E3%83%B3%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Hinatazaka46%20%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E3%83%80%E3%82%A6%E3%83%B3"
+                },
+                {
+                  "title": "イチャイチャ虫 off vocal ver.",
+                  "youtube": "https://www.youtube.com/results?search_query=Hinatazaka46%20%E3%82%A4%E3%83%81%E3%83%A3%E3%82%A4%E3%83%81%E3%83%A3%E8%99%AB%20off%20vocal%20ver.%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Hinatazaka46%20%E3%82%A4%E3%83%81%E3%83%A3%E3%82%A4%E3%83%81%E3%83%A3%E8%99%AB%20off%20vocal%20ver."
+                },
+                {
+                  "title": "風にキンモクセイ off vocal ver.",
+                  "youtube": "https://www.youtube.com/results?search_query=Hinatazaka46%20%E9%A2%A8%E3%81%AB%E3%82%AD%E3%83%B3%E3%83%A2%E3%82%AF%E3%82%BB%E3%82%A4%20off%20vocal%20ver.%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Hinatazaka46%20%E9%A2%A8%E3%81%AB%E3%82%AD%E3%83%B3%E3%83%A2%E3%82%AF%E3%82%BB%E3%82%A4%20off%20vocal%20ver."
+                },
+                {
+                  "title": "クリスマスカウントダウン off vocal ver.",
+                  "youtube": "https://www.youtube.com/results?search_query=Hinatazaka46%20%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E3%83%80%E3%82%A6%E3%83%B3%20off%20vocal%20ver.%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Hinatazaka46%20%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E3%83%80%E3%82%A6%E3%83%B3%20off%20vocal%20ver."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Edizione standard",
+          "cover": "assets/jpop/hinatazaka46/ichaicha-mushi-4.webp",
+          "source": "https://www.hinatazaka46.com/18th_single/",
+          "sourceLabel": "Scaletta CD sul sito ufficiale",
+          "discs": [
+            {
+              "label": "CD audio",
+              "tracks": [
+                {
+                  "title": "イチャイチャ虫",
+                  "youtube": "https://www.youtube.com/results?search_query=Hinatazaka46%20%E3%82%A4%E3%83%81%E3%83%A3%E3%82%A4%E3%83%81%E3%83%A3%E8%99%AB%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Hinatazaka46%20%E3%82%A4%E3%83%81%E3%83%A3%E3%82%A4%E3%83%81%E3%83%A3%E8%99%AB"
+                },
+                {
+                  "title": "風にキンモクセイ",
+                  "youtube": "https://www.youtube.com/results?search_query=Hinatazaka46%20%E9%A2%A8%E3%81%AB%E3%82%AD%E3%83%B3%E3%83%A2%E3%82%AF%E3%82%BB%E3%82%A4%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Hinatazaka46%20%E9%A2%A8%E3%81%AB%E3%82%AD%E3%83%B3%E3%83%A2%E3%82%AF%E3%82%BB%E3%82%A4"
+                },
+                {
+                  "title": "僕はAnytime",
+                  "youtube": "https://www.youtube.com/results?search_query=Hinatazaka46%20%E5%83%95%E3%81%AFAnytime%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Hinatazaka46%20%E5%83%95%E3%81%AFAnytime"
+                },
+                {
+                  "title": "イチャイチャ虫 off vocal ver.",
+                  "youtube": "https://www.youtube.com/results?search_query=Hinatazaka46%20%E3%82%A4%E3%83%81%E3%83%A3%E3%82%A4%E3%83%81%E3%83%A3%E8%99%AB%20off%20vocal%20ver.%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Hinatazaka46%20%E3%82%A4%E3%83%81%E3%83%A3%E3%82%A4%E3%83%81%E3%83%A3%E8%99%AB%20off%20vocal%20ver."
+                },
+                {
+                  "title": "風にキンモクセイ off vocal ver.",
+                  "youtube": "https://www.youtube.com/results?search_query=Hinatazaka46%20%E9%A2%A8%E3%81%AB%E3%82%AD%E3%83%B3%E3%83%A2%E3%82%AF%E3%82%BB%E3%82%A4%20off%20vocal%20ver.%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Hinatazaka46%20%E9%A2%A8%E3%81%AB%E3%82%AD%E3%83%B3%E3%83%A2%E3%82%AF%E3%82%BB%E3%82%A4%20off%20vocal%20ver."
+                },
+                {
+                  "title": "僕はAnytime off vocal ver.",
+                  "youtube": "https://www.youtube.com/results?search_query=Hinatazaka46%20%E5%83%95%E3%81%AFAnytime%20off%20vocal%20ver.%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/Hinatazaka46%20%E5%83%95%E3%81%AFAnytime%20off%20vocal%20ver."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hinatazaka46-archive-announced",
+      "title": "アーカイブ",
+      "date": "2027-01-20",
+      "kind": "single",
+      "note": "Diciannovesimo singolo annunciato per il 20 gennaio 2027. Formati e data sono documentati sul sito ufficiale; copertine definitive e scalette audio non ancora trascritte.",
+      "source": "https://www.hinatazaka46.com/19th_single/",
+      "trackSource": "https://www.hinatazaka46.com/19th_single/",
+      "defaultEdition": 0,
+      "editions": [
+        {
+          "label": "Annuncio · CD e CD+Blu-ray",
+          "cover": "",
+          "source": "https://www.hinatazaka46.com/19th_single/",
+          "sourceLabel": "Scaletta CD sul sito ufficiale",
+          "discs": [
+            {
+              "label": "CD audio",
+              "tracks": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "spotlight": [],
+  "officialVideos": [],
+  "videoEditions": [],
+  "excluded": [],
+  "sources": [
+    {
+      "label": "Profili e fotografie del repertorio ufficiale",
+      "url": "https://www.hinatazaka46.com/s/official/search/artist"
+    },
+    {
+      "label": "Edizioni e scalette ufficiali",
+      "url": "https://www.hinatazaka46.com/18th_single/"
+    },
+    {
+      "label": "Annuncio e formazione di Archive",
+      "url": "https://www.hinatazaka46.com/19th_single/"
+    }
+  ],
+  "catalogNote": "Selezione discografica iniziale. I profili sono quelli ancora consultabili nel repertorio ufficiale al 5 dicembre 2026; le formazioni delle immagini si riferiscono alla relativa pubblicazione."
+}

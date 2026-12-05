@@ -1,0 +1,76 @@
+{
+  "checkedAt": "2026-12-05T15:11:46.213469+01:00",
+  "source": "MyAnimeList seasonal listings",
+  "seasons": [
+    {
+      "key": "autumn-2026",
+      "before": 199,
+      "after": 199,
+      "sourceUrl": "https://myanimelist.net/anime/season/2026/fall"
+    },
+    {
+      "key": "winter-2027",
+      "before": 81,
+      "after": 81,
+      "sourceUrl": "https://myanimelist.net/anime/season/2027/winter"
+    },
+    {
+      "key": "spring-2027",
+      "before": 34,
+      "after": 35,
+      "sourceUrl": "https://myanimelist.net/anime/season/2027/spring"
+    }
+  ],
+  "added": [
+    {
+      "id": "anime-64694",
+      "title": "Senren*Banka"
+    }
+  ],
+  "officialDateConflicts": [
+    {
+      "id": "anime-57612",
+      "official": "2026-10-07",
+      "mal": "2026-10-08",
+      "source": "https://www.crunchyroll.com/it/news/seasonal-lineup/2026/9/15/autunno-anime-2026-crunchyroll"
+    },
+    {
+      "id": "anime-63140",
+      "official": "2026-09-26",
+      "mal": "2026-10-03",
+      "source": "https://www.crunchyroll.com/it/news/seasonal-lineup/2026/9/15/autunno-anime-2026-crunchyroll"
+    },
+    {
+      "id": "anime-58934",
+      "official": "2027-01-09",
+      "mal": "2027-01-10",
+      "source": "https://www.aniplex.co.jp/lineup/mashle-3rd/news/detail/?id=71682"
+    }
+  ],
+  "errors": [
+    {
+      "id": "anime-65325",
+      "reason": "New detail unavailable or editorial review required"
+    },
+    {
+      "id": "anime-65568",
+      "reason": "New detail unavailable or editorial review required"
+    },
+    {
+      "id": "anime-65326",
+      "reason": "New detail unavailable or editorial review required"
+    },
+    {
+      "id": "anime-65567",
+      "reason": "New detail unavailable or editorial review required"
+    },
+    {
+      "id": "anime-65569",
+      "reason": "New detail unavailable or editorial review required"
+    },
+    {
+      "id": "anime-65566",
+      "reason": "New detail unavailable or editorial review required"
+    }
+  ]
+}

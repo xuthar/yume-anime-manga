@@ -28,7 +28,7 @@ Registro delle modifiche: `CHANGELOG.md`. Contesto per riprendere il progetto: `
 Importazione riprendibile: `python import-anime-details.py` (richiede `lxml`). Verifiche: `python test-anime-import.py`, `node verify-anime-credits.cjs`, `node --check app.js`, `node --check anime-credits.js`.
 
 ## Seasons 2026
-La pagina `seasons.html` raccoglie Summer 2026 (265 presenze), Autumn 2026 (199), Winter 2026 (230), Winter 2027 (81) e Spring 2027 (34): 702 schede conservate. Aggiornamento del 3 dicembre: 44 nuove schede verificate, date complete distinte dai periodi indicativi e conferme ufficiali conservate in caso di differenze con MAL. TV, ONA, OVA, film e special sono ricercabili e filtrabili per formato e streaming italiano.
+La pagina `seasons.html` raccoglie Summer 2026 (265 presenze), Autumn 2026 (199), Winter 2026 (230), Winter 2027 (81) e Spring 2027 (35): 703 schede conservate. Aggiornamento del 5 dicembre: aggiunta Senren*Banka e ricontrollate le tre stagioni più recenti, date complete distinte dai periodi indicativi e conferme ufficiali conservate in caso di differenze con MAL. TV, ONA, OVA, film e special sono ricercabili e filtrabili per formato e streaming italiano.
 
 `seasons.json` conserva il catalogo; `data/season-summaries-it.json` le sintesi editoriali e `data/season-italian-metadata.json` le denominazioni italiane documentate. Le informazioni assenti sono esplicite. Acquisti e noleggi sono distinti dagli abbonamenti. Le copertine aggiuntive sono caricate direttamente da MAL senza referrer; quelle per adulti non vengono mostrate.
 
@@ -96,3 +96,5 @@ Confermati otto titoli Autumn 2026 tramite il palinsesto Crunchyroll Italia. Cor
 `python scripts/update-seasons.py` aggiorna la stagione corrente e quelle future già esposte, preservando sintesi italiane, fonti ufficiali e dati personali. I nuovi titoli richiedono una scheda MAL valida; gli inserimenti adulti richiedono una revisione editoriale distinta. Il rapporto datato documenta variazioni e conflitti.
 
 Tre nuove pagine musicali: Task have Fun, Peel the Apple e FES☆TIVE. Le fotografie promozionali del 3 dicembre sono documentate in `data/music-photo-sources-2026-12-03.json`. `scripts/cache-idol-portraits.py` produce copie leggere degli stessi file Commons già verificati, conservando autore, licenza e fonte nell’indice. In caso di rate limit interrompe nuove richieste e conserva i riferimenti remoti.
+
+Aggiornamento del 5 dicembre: aggiunte Sakurazaka46 e Hinatazaka46 con 56 profili ufficiali fotografati, cinque edizioni CD per ciascun singolo 2026 e annuncio separato del singolo Hinatazaka46 di gennaio 2027. Fonti e crediti delle 68 immagini in `data/music-photo-sources-2026-12-05.json`. L’indice Commons dispone ora di copie locali per 307 voci, 32 in più rispetto al 3 dicembre. Calendario manga/novel con 1.400 registrazioni e archivio newsletter con 40 comunicazioni.

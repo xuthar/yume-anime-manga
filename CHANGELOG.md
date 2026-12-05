@@ -1,8 +1,12 @@
-## 2026-11-07 · Fix definitivo notifiche workflow calendario episodi
+## 5 dicembre 2026
+
+Ricontrollati calendari anime, manga e light novel IT/EN, storico e ISBN; aggiunto Senren*Banka a Spring 2027. Nuove pagine Sakurazaka46 e Hinatazaka46 con 56 profili fotografici, 68 immagini documentate e scalette CD distinte per edizione. Recuperate immagini locali per altre 32 voci dell’indice fotografico e archiviate due newsletter. Aggiornati home e diario delle novità.
 
 ## 3 dicembre 2026
 
 Aggiornati calendari anime, manga e light novel IT/EN e relativo storico; 44 nuove schede Seasons. Aggiunte le pagine Task have Fun, Peel the Apple e FES☆TIVE, aggiornati ritratti ufficiali e miniature Commons, archiviate quattro newsletter. Verifiche su dati, collegamenti e pubblicazione Pages.
+## 2026-11-07 · Fix definitivo notifiche workflow calendario episodi
+
 - Un errore HTTP 429, una pagina HTML differente o dati non verificabili da AnimeClick producono un warning GitHub Actions, **non** un fallimento del workflow quando esiste uno snapshot valido.
 - In caso di indisponibilità, il file del calendario e il suo timestamp restano intatti; non si inventano episodi.
 - Il commit dei calendari e il deploy GitHub Pages vengono eseguiti soltanto in presenza di dati nuovi validi; altrimenti entrambi sono saltati.
