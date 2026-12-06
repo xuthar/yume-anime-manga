@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T15:39:51.555616+01:00",
+  "updatedAt": "2026-12-06T15:39:09.213334+01:00",
   "timezone": "Europe/Rome",
   "sources": [
     {
@@ -7,7 +7,7 @@
       "name": "AnimeClick · manga IT",
       "url": "https://www.animeclick.it/calendario-manga",
       "language": "IT",
-      "checkedAt": "2026-12-05T15:39:51.555616+01:00",
+      "checkedAt": "2026-12-06T15:39:09.213334+01:00",
       "status": "ok"
     },
     {
@@ -15,7 +15,7 @@
       "name": "AnimeClick · novel IT",
       "url": "https://www.animeclick.it/calendario-novel",
       "language": "IT",
-      "checkedAt": "2026-12-05T15:39:51.555616+01:00",
+      "checkedAt": "2026-12-06T15:39:09.213334+01:00",
       "status": "ok"
     },
     {
@@ -24,14 +24,14 @@
       "url": "https://sevenseasentertainment.com/release-dates/",
       "language": "EN",
       "checkedAt": "2026-12-05T15:39:51.555616+01:00",
-      "status": "ok"
+      "status": "error"
     },
     {
       "id": "yen-press",
       "name": "Yen Press · EN",
       "url": "https://yenpress.com/calendar",
       "language": "EN",
-      "checkedAt": "2026-12-05T15:39:51.555616+01:00",
+      "checkedAt": "2026-12-06T15:39:09.213334+01:00",
       "status": "ok"
     },
     {
@@ -39,7 +39,7 @@
       "name": "J-Novel Club · ebook EN",
       "url": "https://j-novel.club/calendar",
       "language": "EN",
-      "checkedAt": "2026-12-05T15:39:51.555616+01:00",
+      "checkedAt": "2026-12-06T15:39:09.213334+01:00",
       "status": "ok"
     }
   ],
@@ -8690,6 +8690,17 @@
       "kind": "manga",
       "edition": "Edizione italiana",
       "url": "https://www.animeclick.it/edizione/3113034/blue-lock",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Campfire Cooking 9",
+      "series": "Campfire Cooking",
+      "publisher": "Magic Press",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113333/campfire-cooking",
       "sourceId": "animeclick-manga"
     },
     {
