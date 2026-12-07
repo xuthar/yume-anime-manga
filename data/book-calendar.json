@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T15:39:09.213334+01:00",
+  "updatedAt": "2026-12-07T18:28:54.382594+01:00",
   "timezone": "Europe/Rome",
   "sources": [
     {
@@ -7,7 +7,7 @@
       "name": "AnimeClick · manga IT",
       "url": "https://www.animeclick.it/calendario-manga",
       "language": "IT",
-      "checkedAt": "2026-12-06T15:39:09.213334+01:00",
+      "checkedAt": "2026-12-07T18:28:54.382594+01:00",
       "status": "ok"
     },
     {
@@ -15,7 +15,7 @@
       "name": "AnimeClick · novel IT",
       "url": "https://www.animeclick.it/calendario-novel",
       "language": "IT",
-      "checkedAt": "2026-12-06T15:39:09.213334+01:00",
+      "checkedAt": "2026-12-07T18:28:54.382594+01:00",
       "status": "ok"
     },
     {
@@ -31,7 +31,7 @@
       "name": "Yen Press · EN",
       "url": "https://yenpress.com/calendar",
       "language": "EN",
-      "checkedAt": "2026-12-06T15:39:09.213334+01:00",
+      "checkedAt": "2026-12-07T18:28:54.382594+01:00",
       "status": "ok"
     },
     {
@@ -39,7 +39,7 @@
       "name": "J-Novel Club · ebook EN",
       "url": "https://j-novel.club/calendar",
       "language": "EN",
-      "checkedAt": "2026-12-06T15:39:09.213334+01:00",
+      "checkedAt": "2026-12-07T18:28:54.382594+01:00",
       "status": "ok"
     }
   ],
@@ -10211,28 +10211,6 @@
     },
     {
       "date": "2026-12-17",
-      "title": "Avengers: l'ascesa di Red Ronin",
-      "series": "Avengers: l'ascesa di Red Ronin",
-      "publisher": "Panini Comics",
-      "language": "IT",
-      "kind": "manga",
-      "edition": "Edizione italiana",
-      "url": "https://www.animeclick.it/edizione/3113029/avengers-lascesa-di-red-ronin",
-      "sourceId": "animeclick-manga"
-    },
-    {
-      "date": "2026-12-17",
-      "title": "Avengers: l'ascesa di Red Ronin Variant Edition",
-      "series": "Avengers: l'ascesa di Red Ronin",
-      "publisher": "Panini Comics",
-      "language": "IT",
-      "kind": "manga",
-      "edition": "Edizione italiana",
-      "url": "https://www.animeclick.it/edizione/3113030/avengers-lascesa-di-red-ronin-variant-edition",
-      "sourceId": "animeclick-manga"
-    },
-    {
-      "date": "2026-12-17",
       "title": "D.Gray-man 8",
       "series": "D.Gray-man",
       "publisher": "Panini Comics",
@@ -10288,6 +10266,17 @@
     },
     {
       "date": "2026-12-17",
+      "title": "Ken il guerriero spin-off - La leggenda di Amiba il genio, conquistatore di un altro mondo 3",
+      "series": "Ken il guerriero spin-off - La leggenda di Amiba il genio, conquistatore di un altro mondo",
+      "publisher": "Panini Comics",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113048/ken-il-guerriero-spin-off-la-leggenda-di-amiba-il-genio-conquistatore-di-un-altro-mondo",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-17",
       "title": "Kijin Gentosho - Demon Hunter 10",
       "series": "Kijin Gentosho - Demon Hunter",
       "publisher": "Panini Comics",
@@ -10321,24 +10310,13 @@
     },
     {
       "date": "2026-12-17",
-      "title": "Nana Deluxe Honey Edition 3",
-      "series": "Nana",
+      "title": "Murciélago 28",
+      "series": "Murciélago",
       "publisher": "Panini Comics",
       "language": "IT",
       "kind": "manga",
       "edition": "Edizione italiana",
-      "url": "https://www.animeclick.it/edizione/3113028/nana-deluxe-honey-edition",
-      "sourceId": "animeclick-manga"
-    },
-    {
-      "date": "2026-12-17",
-      "title": "Nana Deluxe Punk Edition 3",
-      "series": "Nana",
-      "publisher": "Panini Comics",
-      "language": "IT",
-      "kind": "manga",
-      "edition": "Edizione italiana",
-      "url": "https://www.animeclick.it/edizione/3113027/nana-deluxe-punk-edition",
+      "url": "https://www.animeclick.it/edizione/3113067/murci%C3%A9lago",
       "sourceId": "animeclick-manga"
     },
     {
@@ -10350,6 +10328,17 @@
       "kind": "manga",
       "edition": "Edizione italiana",
       "url": "https://www.animeclick.it/edizione/3113038/naruto-color-new-edition",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Omniscient Reader's Viewpoint 9",
+      "series": "Omniscient Reader's Viewpoint",
+      "publisher": "Panini Comics",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113053/omniscient-readers-viewpoint",
       "sourceId": "animeclick-manga"
     },
     {
@@ -10372,6 +10361,17 @@
       "kind": "manga",
       "edition": "Edizione italiana",
       "url": "https://www.animeclick.it/edizione/3113036/sakamoto-days-variant",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Semi di ansia* 5",
+      "series": "Semi di ansia*",
+      "publisher": "Panini Comics",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113045/semi-di-ansia",
       "sourceId": "animeclick-manga"
     },
     {
@@ -10409,6 +10409,17 @@
     },
     {
       "date": "2026-12-17",
+      "title": "The World After the Fall 8",
+      "series": "The World After the Fall",
+      "publisher": "Panini Comics",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113054/the-world-after-the-fall",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-17",
       "title": "Tra i raggi del sole New Edition 1",
       "series": "Tra i Raggi del Sole",
       "publisher": "Panini Comics",
@@ -10416,6 +10427,39 @@
       "kind": "manga",
       "edition": "Edizione italiana",
       "url": "https://www.animeclick.it/edizione/3113022/tra-i-raggi-del-sole-new-edition",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Triage X 31",
+      "series": "Triage X",
+      "publisher": "Panini Comics",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113063/triage-x",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Watanare - Non esiste che ci mettiamo insieme... oppure sì? 9",
+      "series": "Watanare - Non esiste che ci mettiamo insieme... oppure si?",
+      "publisher": "Panini Comics",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113057/watanare-non-esiste-che-ci-mettiamo-insieme...-oppure-s%C3%AC",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat 9",
+      "series": "World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat",
+      "publisher": "Panini Comics",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113050/worlds-finest-assassin-gets-reincarnated-in-another-world-as-an-aristocrat",
       "sourceId": "animeclick-manga"
     },
     {
@@ -10873,6 +10917,28 @@
     },
     {
       "date": "2026-12-24",
+      "title": "Avengers: l'ascesa di Red Ronin",
+      "series": "Avengers: l'ascesa di Red Ronin",
+      "publisher": "Panini Comics",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113029/avengers-lascesa-di-red-ronin",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Avengers: l'ascesa di Red Ronin Variant Edition",
+      "series": "Avengers: l'ascesa di Red Ronin",
+      "publisher": "Panini Comics",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113030/avengers-lascesa-di-red-ronin-variant-edition",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-24",
       "title": "Hana Yori Dango Ultimate Deluxe Edition 9",
       "series": "Hana Yori Dango",
       "publisher": "Panini Comics",
@@ -10895,35 +10961,24 @@
     },
     {
       "date": "2026-12-24",
-      "title": "Ken il guerriero spin-off - La leggenda di Amiba il genio, conquistatore di un altro mondo 3",
-      "series": "Ken il guerriero spin-off - La leggenda di Amiba il genio, conquistatore di un altro mondo",
+      "title": "Nana Deluxe Honey Edition 3",
+      "series": "Nana",
       "publisher": "Panini Comics",
       "language": "IT",
       "kind": "manga",
       "edition": "Edizione italiana",
-      "url": "https://www.animeclick.it/edizione/3113048/ken-il-guerriero-spin-off-la-leggenda-di-amiba-il-genio-conquistatore-di-un-altro-mondo",
+      "url": "https://www.animeclick.it/edizione/3113028/nana-deluxe-honey-edition",
       "sourceId": "animeclick-manga"
     },
     {
       "date": "2026-12-24",
-      "title": "Lycoris Recoil 8",
-      "series": "Lycoris Recoil",
+      "title": "Nana Deluxe Punk Edition 3",
+      "series": "Nana",
       "publisher": "Panini Comics",
       "language": "IT",
       "kind": "manga",
       "edition": "Edizione italiana",
-      "url": "https://www.animeclick.it/edizione/3113049/lycoris-recoil",
-      "sourceId": "animeclick-manga"
-    },
-    {
-      "date": "2026-12-24",
-      "title": "Murciélago 28",
-      "series": "Murciélago",
-      "publisher": "Panini Comics",
-      "language": "IT",
-      "kind": "manga",
-      "edition": "Edizione italiana",
-      "url": "https://www.animeclick.it/edizione/3113067/murci%C3%A9lago",
+      "url": "https://www.animeclick.it/edizione/3113027/nana-deluxe-punk-edition",
       "sourceId": "animeclick-manga"
     },
     {
@@ -10935,83 +10990,6 @@
       "kind": "manga",
       "edition": "Edizione italiana",
       "url": "https://www.animeclick.it/edizione/3113039/naruto-color-new-edition",
-      "sourceId": "animeclick-manga"
-    },
-    {
-      "date": "2026-12-24",
-      "title": "Omniscient Reader's Viewpoint 9",
-      "series": "Omniscient Reader's Viewpoint",
-      "publisher": "Panini Comics",
-      "language": "IT",
-      "kind": "manga",
-      "edition": "Edizione italiana",
-      "url": "https://www.animeclick.it/edizione/3113053/omniscient-readers-viewpoint",
-      "sourceId": "animeclick-manga"
-    },
-    {
-      "date": "2026-12-24",
-      "title": "Semi di ansia* 5",
-      "series": "Semi di ansia*",
-      "publisher": "Panini Comics",
-      "language": "IT",
-      "kind": "manga",
-      "edition": "Edizione italiana",
-      "url": "https://www.animeclick.it/edizione/3113045/semi-di-ansia",
-      "sourceId": "animeclick-manga"
-    },
-    {
-      "date": "2026-12-24",
-      "title": "Si sente il mare 1",
-      "series": "Si sente il mare",
-      "publisher": "Panini Comics",
-      "language": "IT",
-      "kind": "novel",
-      "edition": "Edizione italiana",
-      "url": "https://www.animeclick.it/edizione/3113023/si-sente-il-mare",
-      "sourceId": "animeclick-novel"
-    },
-    {
-      "date": "2026-12-24",
-      "title": "The World After the Fall 8",
-      "series": "The World After the Fall",
-      "publisher": "Panini Comics",
-      "language": "IT",
-      "kind": "manga",
-      "edition": "Edizione italiana",
-      "url": "https://www.animeclick.it/edizione/3113054/the-world-after-the-fall",
-      "sourceId": "animeclick-manga"
-    },
-    {
-      "date": "2026-12-24",
-      "title": "Triage X 31",
-      "series": "Triage X",
-      "publisher": "Panini Comics",
-      "language": "IT",
-      "kind": "manga",
-      "edition": "Edizione italiana",
-      "url": "https://www.animeclick.it/edizione/3113063/triage-x",
-      "sourceId": "animeclick-manga"
-    },
-    {
-      "date": "2026-12-24",
-      "title": "Watanare - Non esiste che ci mettiamo insieme... oppure sì? 9",
-      "series": "Watanare - Non esiste che ci mettiamo insieme... oppure si?",
-      "publisher": "Panini Comics",
-      "language": "IT",
-      "kind": "manga",
-      "edition": "Edizione italiana",
-      "url": "https://www.animeclick.it/edizione/3113057/watanare-non-esiste-che-ci-mettiamo-insieme...-oppure-s%C3%AC",
-      "sourceId": "animeclick-manga"
-    },
-    {
-      "date": "2026-12-24",
-      "title": "World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat 9",
-      "series": "World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat",
-      "publisher": "Panini Comics",
-      "language": "IT",
-      "kind": "manga",
-      "edition": "Edizione italiana",
-      "url": "https://www.animeclick.it/edizione/3113050/worlds-finest-assassin-gets-reincarnated-in-another-world-as-an-aristocrat",
       "sourceId": "animeclick-manga"
     },
     {
