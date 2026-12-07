@@ -1,6 +1,6 @@
 {
   "artist": "CUTIE STREET",
-  "checkedAt": "2026-11-09",
+  "checkedAt": "2026-12-07",
   "groupImage": "https://loved-vacation-8dd163c1e3.media.strapiapp.com/CUTIE_STREET_artistphoto_credit_772d3041da.jpg",
   "members": [
     {
@@ -264,17 +264,119 @@
       "title": "CUTIE LAND",
       "date": "2026-12-02",
       "kind": "album",
-      "note": "ANNUNCIATO: primo album CUTIE STREET, uscita CD prevista il 2 dicembre 2026. Tre confezioni fisiche confermate: prima edizione limitata A (KLC-90012–90013), prima edizione limitata B (KLC-90014–90015), standard (KLC-90016). Tracklist non riportata perché non ancora verificata. Un solo album nel catalogo; le confezioni non sono pubblicazioni distinte.",
-      "source": "https://candytune.asobisystem.com/news/detail/92425",
-      "trackSource": "https://candytune.asobisystem.com/news/detail/92425",
+      "note": "PUBBLICATO il 2 dicembre 2026. Primo album, 16 tracce comuni alle tre edizioni fisiche; disponibile anche in digitale. Le edizioni limitate A e B includono rispettivamente Blu-ray e DVD. Il video di PARTY TIME è uscito il 2 dicembre (comunicato Asobisystem: https://prtimes.jp/main/html/rd/p/000000971.000017258.html).",
+      "source": "https://prtimes.jp/main/html/rd/p/000000971.000017258.html",
+      "trackSource": "https://cutiestreet.asobisystem.com/news/detail/95941",
       "defaultEdition": 0,
       "editions": [
         {
-          "label": "CD · annunciato 02/12/2026 · Limited A / Limited B / Regular",
+          "label": "CD · Limited A / Limited B / Regular · 16 brani comuni",
           "cover": "",
-          "source": "https://candytune.asobisystem.com/news/detail/92425",
-          "sourceLabel": "Annuncio ufficiale KAWAII LAB. (Asobisystem)",
-          "discs": []
+          "source": "https://cutiestreet.asobisystem.com/news/detail/95941",
+          "sourceLabel": "Tracklist ufficiale",
+          "discs": [
+            {
+              "label": "CD",
+              "tracks": [
+                {
+                  "title": "Overture -Welcome to CUTIE LAND-",
+                  "youtube": "https://www.youtube.com/results?search_query=CUTIE%20STREET%20Overture%20-Welcome%20to%20CUTIE%20LAND-%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/CUTIE%20STREET%20Overture%20-Welcome%20to%20CUTIE%20LAND-"
+                },
+                {
+                  "title": "きゅーすとのうた",
+                  "youtube": "https://www.youtube.com/results?search_query=CUTIE%20STREET%20%E3%81%8D%E3%82%85%E3%83%BC%E3%81%99%E3%81%A8%E3%81%AE%E3%81%86%E3%81%9F%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/CUTIE%20STREET%20%E3%81%8D%E3%82%85%E3%83%BC%E3%81%99%E3%81%A8%E3%81%AE%E3%81%86%E3%81%9F"
+                },
+                {
+                  "title": "ひたむきシンデレラ！",
+                  "youtube": "https://www.youtube.com/results?search_query=CUTIE%20STREET%20%E3%81%B2%E3%81%9F%E3%82%80%E3%81%8D%E3%82%B7%E3%83%B3%E3%83%87%E3%83%AC%E3%83%A9%EF%BC%81%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/CUTIE%20STREET%20%E3%81%B2%E3%81%9F%E3%82%80%E3%81%8D%E3%82%B7%E3%83%B3%E3%83%87%E3%83%AC%E3%83%A9%EF%BC%81"
+                },
+                {
+                  "title": "かわいいだけじゃだめですか？",
+                  "youtube": "https://www.youtube.com/results?search_query=CUTIE%20STREET%20%E3%81%8B%E3%82%8F%E3%81%84%E3%81%84%E3%81%A0%E3%81%91%E3%81%98%E3%82%83%E3%81%A0%E3%82%81%E3%81%A7%E3%81%99%E3%81%8B%EF%BC%9F%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/CUTIE%20STREET%20%E3%81%8B%E3%82%8F%E3%81%84%E3%81%84%E3%81%A0%E3%81%91%E3%81%98%E3%82%83%E3%81%A0%E3%82%81%E3%81%A7%E3%81%99%E3%81%8B%EF%BC%9F"
+                },
+                {
+                  "title": "かわいいさがしてくれますか？",
+                  "youtube": "https://www.youtube.com/results?search_query=CUTIE%20STREET%20%E3%81%8B%E3%82%8F%E3%81%84%E3%81%84%E3%81%95%E3%81%8C%E3%81%97%E3%81%A6%E3%81%8F%E3%82%8C%E3%81%BE%E3%81%99%E3%81%8B%EF%BC%9F%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/CUTIE%20STREET%20%E3%81%8B%E3%82%8F%E3%81%84%E3%81%84%E3%81%95%E3%81%8C%E3%81%97%E3%81%A6%E3%81%8F%E3%82%8C%E3%81%BE%E3%81%99%E3%81%8B%EF%BC%9F"
+                },
+                {
+                  "title": "ご褒美しよっ！",
+                  "youtube": "https://www.youtube.com/results?search_query=CUTIE%20STREET%20%E3%81%94%E8%A4%92%E7%BE%8E%E3%81%97%E3%82%88%E3%81%A3%EF%BC%81%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/CUTIE%20STREET%20%E3%81%94%E8%A4%92%E7%BE%8E%E3%81%97%E3%82%88%E3%81%A3%EF%BC%81"
+                },
+                {
+                  "title": "キュートなキューたい",
+                  "youtube": "https://www.youtube.com/results?search_query=CUTIE%20STREET%20%E3%82%AD%E3%83%A5%E3%83%BC%E3%83%88%E3%81%AA%E3%82%AD%E3%83%A5%E3%83%BC%E3%81%9F%E3%81%84%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/CUTIE%20STREET%20%E3%82%AD%E3%83%A5%E3%83%BC%E3%83%88%E3%81%AA%E3%82%AD%E3%83%A5%E3%83%BC%E3%81%9F%E3%81%84"
+                },
+                {
+                  "title": "PARTY TIME",
+                  "youtube": "https://www.youtube.com/results?search_query=CUTIE%20STREET%20PARTY%20TIME%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/CUTIE%20STREET%20PARTY%20TIME"
+                },
+                {
+                  "title": "でぃすこみゅーたんと！",
+                  "youtube": "https://www.youtube.com/results?search_query=CUTIE%20STREET%20%E3%81%A7%E3%81%83%E3%81%99%E3%81%93%E3%81%BF%E3%82%85%E3%83%BC%E3%81%9F%E3%82%93%E3%81%A8%EF%BC%81%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/CUTIE%20STREET%20%E3%81%A7%E3%81%83%E3%81%99%E3%81%93%E3%81%BF%E3%82%85%E3%83%BC%E3%81%9F%E3%82%93%E3%81%A8%EF%BC%81"
+                },
+                {
+                  "title": "ぷりきゅきゅ",
+                  "youtube": "https://www.youtube.com/results?search_query=CUTIE%20STREET%20%E3%81%B7%E3%82%8A%E3%81%8D%E3%82%85%E3%81%8D%E3%82%85%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/CUTIE%20STREET%20%E3%81%B7%E3%82%8A%E3%81%8D%E3%82%85%E3%81%8D%E3%82%85"
+                },
+                {
+                  "title": "おやすみサイレンナイト",
+                  "youtube": "https://www.youtube.com/results?search_query=CUTIE%20STREET%20%E3%81%8A%E3%82%84%E3%81%99%E3%81%BF%E3%82%B5%E3%82%A4%E3%83%AC%E3%83%B3%E3%83%8A%E3%82%A4%E3%83%88%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/CUTIE%20STREET%20%E3%81%8A%E3%82%84%E3%81%99%E3%81%BF%E3%82%B5%E3%82%A4%E3%83%AC%E3%83%B3%E3%83%8A%E3%82%A4%E3%83%88"
+                },
+                {
+                  "title": "どんどんどん！",
+                  "youtube": "https://www.youtube.com/results?search_query=CUTIE%20STREET%20%E3%81%A9%E3%82%93%E3%81%A9%E3%82%93%E3%81%A9%E3%82%93%EF%BC%81%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/CUTIE%20STREET%20%E3%81%A9%E3%82%93%E3%81%A9%E3%82%93%E3%81%A9%E3%82%93%EF%BC%81"
+                },
+                {
+                  "title": "君なんだ",
+                  "youtube": "https://www.youtube.com/results?search_query=CUTIE%20STREET%20%E5%90%9B%E3%81%AA%E3%82%93%E3%81%A0%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/CUTIE%20STREET%20%E5%90%9B%E3%81%AA%E3%82%93%E3%81%A0"
+                },
+                {
+                  "title": "ハロハロミライ",
+                  "youtube": "https://www.youtube.com/results?search_query=CUTIE%20STREET%20%E3%83%8F%E3%83%AD%E3%83%8F%E3%83%AD%E3%83%9F%E3%83%A9%E3%82%A4%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/CUTIE%20STREET%20%E3%83%8F%E3%83%AD%E3%83%8F%E3%83%AD%E3%83%9F%E3%83%A9%E3%82%A4"
+                },
+                {
+                  "title": "TREASURES",
+                  "youtube": "https://www.youtube.com/results?search_query=CUTIE%20STREET%20TREASURES%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/CUTIE%20STREET%20TREASURES"
+                },
+                {
+                  "title": "Shooting Star",
+                  "youtube": "https://www.youtube.com/results?search_query=CUTIE%20STREET%20Shooting%20Star%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/CUTIE%20STREET%20Shooting%20Star"
+                }
+              ]
+            }
+          ]
         }
       ]
     }
