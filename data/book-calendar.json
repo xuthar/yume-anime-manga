@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T18:28:54.382594+01:00",
+  "updatedAt": "2026-12-08T18:05:56.740286+01:00",
   "timezone": "Europe/Rome",
   "sources": [
     {
@@ -7,7 +7,7 @@
       "name": "AnimeClick · manga IT",
       "url": "https://www.animeclick.it/calendario-manga",
       "language": "IT",
-      "checkedAt": "2026-12-07T18:28:54.382594+01:00",
+      "checkedAt": "2026-12-08T18:05:56.740286+01:00",
       "status": "ok"
     },
     {
@@ -15,7 +15,7 @@
       "name": "AnimeClick · novel IT",
       "url": "https://www.animeclick.it/calendario-novel",
       "language": "IT",
-      "checkedAt": "2026-12-07T18:28:54.382594+01:00",
+      "checkedAt": "2026-12-08T18:05:56.740286+01:00",
       "status": "ok"
     },
     {
@@ -23,15 +23,15 @@
       "name": "Seven Seas · EN",
       "url": "https://sevenseasentertainment.com/release-dates/",
       "language": "EN",
-      "checkedAt": "2026-12-05T15:39:51.555616+01:00",
-      "status": "error"
+      "checkedAt": "2026-12-08T18:05:56.740286+01:00",
+      "status": "ok"
     },
     {
       "id": "yen-press",
       "name": "Yen Press · EN",
       "url": "https://yenpress.com/calendar",
       "language": "EN",
-      "checkedAt": "2026-12-07T18:28:54.382594+01:00",
+      "checkedAt": "2026-12-08T18:05:56.740286+01:00",
       "status": "ok"
     },
     {
@@ -39,7 +39,7 @@
       "name": "J-Novel Club · ebook EN",
       "url": "https://j-novel.club/calendar",
       "language": "EN",
-      "checkedAt": "2026-12-07T18:28:54.382594+01:00",
+      "checkedAt": "2026-12-08T18:05:56.740286+01:00",
       "status": "ok"
     }
   ],
