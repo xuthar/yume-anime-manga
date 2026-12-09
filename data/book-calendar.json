@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T18:05:56.740286+01:00",
+  "updatedAt": "2026-12-09T20:21:16.404797+01:00",
   "timezone": "Europe/Rome",
   "sources": [
     {
@@ -7,7 +7,7 @@
       "name": "AnimeClick · manga IT",
       "url": "https://www.animeclick.it/calendario-manga",
       "language": "IT",
-      "checkedAt": "2026-12-08T18:05:56.740286+01:00",
+      "checkedAt": "2026-12-09T20:21:16.404797+01:00",
       "status": "ok"
     },
     {
@@ -15,7 +15,7 @@
       "name": "AnimeClick · novel IT",
       "url": "https://www.animeclick.it/calendario-novel",
       "language": "IT",
-      "checkedAt": "2026-12-08T18:05:56.740286+01:00",
+      "checkedAt": "2026-12-09T20:21:16.404797+01:00",
       "status": "ok"
     },
     {
@@ -23,7 +23,7 @@
       "name": "Seven Seas · EN",
       "url": "https://sevenseasentertainment.com/release-dates/",
       "language": "EN",
-      "checkedAt": "2026-12-08T18:05:56.740286+01:00",
+      "checkedAt": "2026-12-09T20:21:16.404797+01:00",
       "status": "ok"
     },
     {
@@ -31,7 +31,7 @@
       "name": "Yen Press · EN",
       "url": "https://yenpress.com/calendar",
       "language": "EN",
-      "checkedAt": "2026-12-08T18:05:56.740286+01:00",
+      "checkedAt": "2026-12-09T20:21:16.404797+01:00",
       "status": "ok"
     },
     {
@@ -39,7 +39,7 @@
       "name": "J-Novel Club · ebook EN",
       "url": "https://j-novel.club/calendar",
       "language": "EN",
-      "checkedAt": "2026-12-08T18:05:56.740286+01:00",
+      "checkedAt": "2026-12-09T20:21:16.404797+01:00",
       "status": "ok"
     }
   ],
@@ -8880,6 +8880,17 @@
       "sourceId": "j-novel-club"
     },
     {
+      "date": "2026-12-11",
+      "title": "La tigre delle nevi 2",
+      "series": "La tigre delle nevi",
+      "publisher": "Bao Publishing",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113316/la-tigre-delle-nevi",
+      "sourceId": "animeclick-manga"
+    },
+    {
       "date": "2026-12-14",
       "title": "Antengai - Archivi di illusioni",
       "series": "Antengai - Archivi di illusioni",
@@ -10485,6 +10496,17 @@
       "sourceId": "animeclick-manga"
     },
     {
+      "date": "2026-12-18",
+      "title": "Il guardiano del faro e il gabbiano 3",
+      "series": "Il guardiano del faro e il gabbiano",
+      "publisher": "Flashbook Edizioni",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3112597/il-guardiano-del-faro-e-il-gabbiano",
+      "sourceId": "animeclick-manga"
+    },
+    {
       "date": "2026-12-21",
       "title": "Chillin’ in Another World with Level 2 Super Cheat Powers: Volume 21",
       "series": "Chillin’ in Another World with Level 2 Super Cheat Powers",
@@ -10991,6 +11013,39 @@
       "edition": "Edizione italiana",
       "url": "https://www.animeclick.it/edizione/3113039/naruto-color-new-edition",
       "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Looks like a Job for a Maid! The Tales of a Dismissed Supermaid: Volume 5",
+      "series": "Looks like a Job for a Maid! The Tales of a Dismissed Supermaid",
+      "publisher": "J-Novel Club",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Ebook completo · non prepubblicazione",
+      "url": "https://j-novel.club/series/looks-like-a-job-for-a-maid-the-tales-of-a-dismissed-supermaid#volume-5",
+      "sourceId": "j-novel-club"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "The Tiny Witch from the Deep Woods: Volume 6",
+      "series": "The Tiny Witch from the Deep Woods",
+      "publisher": "J-Novel Club",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Ebook completo · non prepubblicazione",
+      "url": "https://j-novel.club/series/the-tiny-witch-from-the-deep-woods#volume-6",
+      "sourceId": "j-novel-club"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "The Villainess Speaks Not: Volume 3",
+      "series": "The Villainess Speaks Not",
+      "publisher": "J-Novel Club",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Ebook completo · non prepubblicazione",
+      "url": "https://j-novel.club/series/the-villainess-speaks-not#volume-3",
+      "sourceId": "j-novel-club"
     },
     {
       "date": "2026-12-29",
@@ -16047,6 +16102,90 @@
     },
     {
       "date": "2027-06-01",
+      "title": "A Love Yet to Bloom Vol. 2",
+      "series": "A Love Yet to Bloom Vol. 2",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-90209-343-5",
+      "url": "https://sevenseasentertainment.com/books/a-love-yet-to-bloom-vol-2/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-01",
+      "title": "Cheeky Devil Cop! Vol. 3",
+      "series": "Cheeky Devil Cop! Vol. 3",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89863-653-1",
+      "url": "https://sevenseasentertainment.com/books/cheeky-devil-cop-vol-3/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-01",
+      "title": "Dinghai Fusheng Records (The Comic / Manhua) Vol. 5",
+      "series": "Dinghai Fusheng Records (The Comic / Manhua) Vol. 5",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89765-540-3",
+      "url": "https://sevenseasentertainment.com/books/dinghai-fusheng-records-the-comic-manhua-vol-5/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-01",
+      "title": "Even the Student Council Has Its Holes! Vol. 4",
+      "series": "Even the Student Council Has Its Holes! Vol. 4",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89863-070-6",
+      "url": "https://sevenseasentertainment.com/books/even-the-student-council-has-its-holes-vol-4/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-01",
+      "title": "Girls Zombie Party Vol. 4",
+      "series": "Girls Zombie Party Vol. 4",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89863-199-4",
+      "url": "https://sevenseasentertainment.com/books/girls-zombie-party-vol-4/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-01",
+      "title": "Hate Me, but Let Me Stay – Mr. Asanaga and Mr. Yanagi Vol. 2",
+      "series": "Hate Me, but Let Me Stay – Mr. Asanaga and Mr. Yanagi Vol. 2",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-90209-193-6",
+      "url": "https://sevenseasentertainment.com/books/hate-me-but-let-me-stay-mr-asanaga-and-mr-yanagi-vol-2/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-01",
+      "title": "Heroine? Saint? No, I’m an All-Works Maid (And Proud of It)! (Light Novel) Vol. 9",
+      "series": "Heroine? Saint? No, I’m an All-Works Maid (And Proud of It)! (Light Novel) Vol. 9",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89863-937-2",
+      "url": "https://sevenseasentertainment.com/books/heroine-saint-no-im-an-all-works-maid-and-proud-of-it-light-novel-vol-9/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-01",
       "title": "I Swear I Won’t Bother You Again! (Manga) Vol. 6",
       "series": "I Swear I Won’t Bother You Again! (Manga) Vol. 6",
       "publisher": "Seven Seas",
@@ -16055,6 +16194,378 @@
       "edition": "Cartaceo · mercato anglofono",
       "isbn": "979-8-89373-328-0",
       "url": "https://sevenseasentertainment.com/books/i-swear-i-wont-bother-you-again-manga-vol-6/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-01",
+      "title": "I’m in Love with the Villainess: Come On and Notice Me Already (Light Novel) Vol. 2",
+      "series": "I’m in Love with the Villainess: Come On and Notice Me Already (Light Novel) Vol. 2",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-90209-532-3",
+      "url": "https://sevenseasentertainment.com/books/im-in-love-with-the-villainess-come-on-and-notice-me-already-light-novel-vol-2/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-01",
+      "title": "KILLING ME / KILLING YOU Vol. 5",
+      "series": "KILLING ME / KILLING YOU Vol. 5",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89765-616-5",
+      "url": "https://sevenseasentertainment.com/books/killing-me-killing-you-vol-5/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-01",
+      "title": "Kitayama and Minamiya: Our First Year of Dating",
+      "series": "Kitayama and Minamiya: Our First Year of Dating",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-90209-854-6",
+      "url": "https://sevenseasentertainment.com/books/kitayama-and-minamiya-our-first-year-of-dating/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-01",
+      "title": "Lout of Count’s Family (Novel) Vol. 12",
+      "series": "Lout of Count’s Family (Novel) Vol. 12",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89765-622-6",
+      "url": "https://sevenseasentertainment.com/books/lout-of-counts-family-novel-vol-12/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-01",
+      "title": "Monster Musume: Deluxe Edition 3 (Vol. 7-9 Hardcover Omnibus)",
+      "series": "Monster Musume: Deluxe Edition 3 (Vol. 7-9 Hardcover Omnibus)",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-90209-682-5",
+      "url": "https://sevenseasentertainment.com/books/monster-musume-deluxe-edition-3-vol-7-9-hardcover-omnibus/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-01",
+      "title": "My Status as an Assassin Obviously Exceeds the Hero’s (Manga) Vol. 7",
+      "series": "My Status as an Assassin Obviously Exceeds the Hero’s (Manga) Vol. 7",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89765-351-5",
+      "url": "https://sevenseasentertainment.com/books/my-status-as-an-assassin-obviously-exceeds-the-heros-manga-vol-7/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-01",
+      "title": "My Sword Saint Master Is Too Cute to Live With! Vol. 1",
+      "series": "My Sword Saint Master Is Too Cute to Live With! Vol. 1",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-90209-855-3",
+      "url": "https://sevenseasentertainment.com/books/my-sword-saint-master-is-too-cute-to-live-with-vol-1/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-01",
+      "title": "Reincarnated as a Dragon Hatchling (Light Novel) Vol. 16",
+      "series": "Reincarnated as a Dragon Hatchling (Light Novel) Vol. 16",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89765-637-0",
+      "url": "https://sevenseasentertainment.com/books/reincarnated-as-a-dragon-hatchling-light-novel-vol-16/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-01",
+      "title": "The Berserker NPC Unknowingly Destroys the World (Manga) Vol. 2",
+      "series": "The Berserker NPC Unknowingly Destroys the World (Manga) Vol. 2",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-90209-196-7",
+      "url": "https://sevenseasentertainment.com/books/the-berserker-npc-unknowingly-destroys-the-world-manga-vol-2/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-01",
+      "title": "The Condemned Villainess Goes Back in Time and Aims to Become the Ultimate Villain (Light Novel) Vol. 10",
+      "series": "The Condemned Villainess Goes Back in Time and Aims to Become the Ultimate Villain (Light Novel) Vol. 10",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-90209-035-9",
+      "url": "https://sevenseasentertainment.com/books/the-condemned-villainess-goes-back-in-time-and-aims-to-become-the-ultimate-villain-light-novel-vol-10/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-01",
+      "title": "The Death Defying Princess Creates a Yuri Harem to Survive Vol. 3",
+      "series": "The Death Defying Princess Creates a Yuri Harem to Survive Vol. 3",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-90209-039-7",
+      "url": "https://sevenseasentertainment.com/books/the-death-defying-princess-creates-a-yuri-harem-to-survive-vol-3/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-01",
+      "title": "Witch and Mercenary (Light Novel) Vol. 8",
+      "series": "Witch and Mercenary (Light Novel) Vol. 8",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-90209-084-7",
+      "url": "https://sevenseasentertainment.com/books/witch-and-mercenary-light-novel-vol-8/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-03",
+      "title": "In Another World with My Cat: A Software Engineer Uses Code to Master Magic and Build a Territory (Light Novel) Vol. 2 [Ebook]",
+      "series": "In Another World with My Cat: A Software Engineer Uses Code to Master Magic and Build a Territory (Light Novel) Vol. 2 [Ebook]",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "",
+      "url": "https://sevenseasentertainment.com/books/in-another-world-with-my-cat-a-software-engineer-uses-code-to-master-magic-and-build-a-territory-light-novel-vol-2-ebook/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-08",
+      "title": "Al the Adventurer: That Magic Shouldn’t Work! (Manga) Vol. 4",
+      "series": "Al the Adventurer: That Magic Shouldn’t Work! (Manga) Vol. 4",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89863-899-3",
+      "url": "https://sevenseasentertainment.com/books/al-the-adventurer-that-magic-shouldnt-work-manga-vol-4/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-08",
+      "title": "CALL TO ADVENTURE! Defeating Dungeons with a Skill Board (Manga) Vol. 13",
+      "series": "CALL TO ADVENTURE! Defeating Dungeons with a Skill Board (Manga) Vol. 13",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89863-906-8",
+      "url": "https://sevenseasentertainment.com/books/call-to-adventure-defeating-dungeons-with-a-skill-board-manga-vol-13/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-08",
+      "title": "Even Dogs Go to Other Worlds: Life in Another World with My Beloved Hound (Manga) Vol. 7",
+      "series": "Even Dogs Go to Other Worlds: Life in Another World with My Beloved Hound (Manga) Vol. 7",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89863-922-8",
+      "url": "https://sevenseasentertainment.com/books/even-dogs-go-to-other-worlds-life-in-another-world-with-my-beloved-hound-manga-vol-7/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-08",
+      "title": "Goetia Shock (Manga) Vol. 1",
+      "series": "Goetia Shock (Manga) Vol. 1",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-90209-870-6",
+      "url": "https://sevenseasentertainment.com/books/goetia-shock-manga-vol-1/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-08",
+      "title": "Grim Night Tales Vol. 5",
+      "series": "Grim Night Tales Vol. 5",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89765-601-1",
+      "url": "https://sevenseasentertainment.com/books/grim-night-tales-vol-5/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-08",
+      "title": "My Lovey-Dovey Wife is a Stone Cold Killer Vol. 9",
+      "series": "My Lovey-Dovey Wife is a Stone Cold Killer Vol. 9",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89863-213-7",
+      "url": "https://sevenseasentertainment.com/books/my-lovey-dovey-wife-is-a-stone-cold-killer-vol-9/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-08",
+      "title": "My Status as an Assassin Obviously Exceeds the Hero’s (Light Novel) Vol. 6",
+      "series": "My Status as an Assassin Obviously Exceeds the Hero’s (Light Novel) Vol. 6",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89863-992-1",
+      "url": "https://sevenseasentertainment.com/books/my-status-as-an-assassin-obviously-exceeds-the-heros-light-novel-vol-6/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-08",
+      "title": "Punch Drunk Love Vol. 7",
+      "series": "Punch Drunk Love Vol. 7",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-90209-008-3",
+      "url": "https://sevenseasentertainment.com/books/punch-drunk-love-vol-7/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-08",
+      "title": "Re:Monster Vol. 14",
+      "series": "Re:Monster Vol. 14",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89863-412-4",
+      "url": "https://sevenseasentertainment.com/books/remonster-vol-14/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-08",
+      "title": "Record of Chrono’s War: Apparently I’m Only the Strongest in Bed Vol. 2",
+      "series": "Record of Chrono’s War: Apparently I’m Only the Strongest in Bed Vol. 2",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-90209-105-9",
+      "url": "https://sevenseasentertainment.com/books/record-of-chronos-war-apparently-im-only-the-strongest-in-bed-vol-2/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-08",
+      "title": "Synchronicity Obsession",
+      "series": "Synchronicity Obsession",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-90209-899-7",
+      "url": "https://sevenseasentertainment.com/books/synchronicity-obsession/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-08",
+      "title": "The Beast King: Master of Medicines Vol. 5",
+      "series": "The Beast King: Master of Medicines Vol. 5",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89765-649-3",
+      "url": "https://sevenseasentertainment.com/books/the-beast-king-master-of-medicines-vol-5/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-08",
+      "title": "The Ghost’s Nocturne Vol. 1",
+      "series": "The Ghost’s Nocturne Vol. 1",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-90209-873-7",
+      "url": "https://sevenseasentertainment.com/books/the-ghosts-nocturne-vol-1/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-08",
+      "title": "The Sword Named No Way Out: Jian Ming Bu Nai He (Novel) Vol. 3",
+      "series": "The Sword Named No Way Out: Jian Ming Bu Nai He (Novel) Vol. 3",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89863-310-3",
+      "url": "https://sevenseasentertainment.com/books/the-sword-named-no-way-out-jian-ming-bu-nai-he-novel-vol-3/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-08",
+      "title": "The Villainous Noble is Way Too Fond of MILF Heroines Vol. 2",
+      "series": "The Villainous Noble is Way Too Fond of MILF Heroines Vol. 2",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89863-883-2",
+      "url": "https://sevenseasentertainment.com/books/the-villainous-noble-is-way-too-fond-of-milf-heroines-vol-2/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-08",
+      "title": "There’s No Freaking Way I’ll Be Your Lover! Unless… Even More Stories to Love! (Light Novel)",
+      "series": "There’s No Freaking Way I’ll Be Your Lover! Unless… Even More Stories to Love! (Light Novel)",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89863-688-3",
+      "url": "https://sevenseasentertainment.com/books/theres-no-freaking-way-ill-be-your-lover-unless-even-more-stories-to-love-light-novel/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-08",
+      "title": "This Is Screwed Up, but I Was Reincarnated as a GIRL in Another World! (Manga) Vol. 22",
+      "series": "This Is Screwed Up, but I Was Reincarnated as a GIRL in Another World! (Manga) Vol. 22",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89765-658-5",
+      "url": "https://sevenseasentertainment.com/books/this-is-screwed-up-but-i-was-reincarnated-as-a-girl-in-another-world-manga-vol-22/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-08",
+      "title": "You Like Me, Not My Daughter?! (Manga) Vol. 10",
+      "series": "You Like Me, Not My Daughter?! (Manga) Vol. 10",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-90209-089-2",
+      "url": "https://sevenseasentertainment.com/books/you-like-me-not-my-daughter-manga-vol-10/",
       "sourceId": "seven-seas"
     }
   ]
