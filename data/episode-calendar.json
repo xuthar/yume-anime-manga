@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T16:30:04.907829+01:00",
+  "updatedAt": "2026-12-09T18:55:12.802595+01:00",
   "timezone": "Europe/Rome",
   "source": "https://www.animeclick.it/calendario-anime",
   "coverageStart": "2026-10-20",
@@ -4352,7 +4352,7 @@
       "title": "Sasaki and Peeps 2",
       "episode": "10",
       "platform": "Crunchyroll",
-      "sourceUrl": "https://www.animeclick.it/episodio/430261",
+      "sourceUrl": "https://www.animeclick.it/episodio/430261/il-benvenuto-e-il-rifiuto.",
       "itemId": "anime-58518"
     },
     {
@@ -4362,7 +4362,7 @@
       "title": "The World's Strongest Witch",
       "episode": "10",
       "platform": "Crunchyroll",
-      "sourceUrl": "https://www.animeclick.it/episodio/428623",
+      "sourceUrl": "https://www.animeclick.it/episodio/428623/ho-provato-a-combattere-un-mostro-sigillato",
       "itemId": null
     },
     {
@@ -4372,7 +4372,7 @@
       "title": "The Detective is Already Dead Season 2",
       "episode": "10",
       "platform": "Crunchyroll",
-      "sourceUrl": "https://www.animeclick.it/episodio/428536",
+      "sourceUrl": "https://www.animeclick.it/episodio/428536/la-seconda-promessa-della-leggendaria-detective",
       "itemId": "anime-52480"
     },
     {
@@ -4382,7 +4382,7 @@
       "title": "Paw & Palaces",
       "episode": "13",
       "platform": "Crunchyroll",
-      "sourceUrl": "https://www.animeclick.it/episodio/430425",
+      "sourceUrl": "https://www.animeclick.it/episodio/430425/diversivo",
       "itemId": null
     },
     {
@@ -4392,7 +4392,7 @@
       "title": "Magic Knight Rayearth (2026)",
       "episode": "10",
       "platform": "Crunchyroll",
-      "sourceUrl": "https://www.animeclick.it/episodio/426486",
+      "sourceUrl": "https://www.animeclick.it/episodio/426486/desiderio-incrollabile",
       "itemId": "anime-59204"
     },
     {
@@ -4412,7 +4412,7 @@
       "title": "The Prince of Tennis II Season 5: U-17 World Cup: Final Member Selection Match",
       "episode": "11",
       "platform": "Crunchyroll",
-      "sourceUrl": "https://www.animeclick.it/episodio/428587",
+      "sourceUrl": "https://www.animeclick.it/episodio/428587/la-strada-verso-la-vittoria",
       "itemId": null
     },
     {
@@ -4432,7 +4432,7 @@
       "title": "Dandivine",
       "episode": "10",
       "platform": "Crunchyroll",
-      "sourceUrl": "https://www.animeclick.it/episodio/428203",
+      "sourceUrl": "https://www.animeclick.it/episodio/428203/il-ricettacolo-di-mother",
       "itemId": null
     },
     {
@@ -4442,7 +4442,7 @@
       "title": "A Returner's Magic Should Be Special",
       "episode": "2x22",
       "platform": "Crunchyroll",
-      "sourceUrl": "https://www.animeclick.it/episodio/430250",
+      "sourceUrl": "https://www.animeclick.it/episodio/430250/dungeon-attack",
       "itemId": "anime-57612"
     },
     {
@@ -4902,7 +4902,7 @@
       "title": "Nia Liston, la spietata nobildonna",
       "episode": "11",
       "platform": "Anime Generation",
-      "sourceUrl": "https://www.animeclick.it/episodio/428402",
+      "sourceUrl": "https://www.animeclick.it/episodio/428402/dungeon-in-costume",
       "itemId": null
     },
     {
@@ -4922,7 +4922,7 @@
       "title": "Suikoden: The Anime",
       "episode": "11",
       "platform": "Anime Generation",
-      "sourceUrl": "https://www.animeclick.it/episodio/429426",
+      "sourceUrl": "https://www.animeclick.it/episodio/429426/riunione",
       "itemId": null
     },
     {
@@ -4940,9 +4940,9 @@
       "time": "16:30",
       "start": "2026-12-15T16:30:00+01:00",
       "title": "Battle Spirits [Re] Zekkai no Ku",
-      "episode": "11",
+      "episode": "10",
       "platform": "dAnime, Crunchyroll",
-      "sourceUrl": "https://www.animeclick.it/episodio/427982",
+      "sourceUrl": "https://www.animeclick.it/episodio/427981/now-voyager",
       "itemId": null
     },
     {
@@ -5540,9 +5540,9 @@
       "time": "16:30",
       "start": "2026-12-22T16:30:00+01:00",
       "title": "Battle Spirits [Re] Zekkai no Ku",
-      "episode": "12",
+      "episode": "11",
       "platform": "dAnime, Crunchyroll",
-      "sourceUrl": "https://www.animeclick.it/episodio/427983",
+      "sourceUrl": "https://www.animeclick.it/episodio/427982",
       "itemId": null
     },
     {
@@ -5876,6 +5876,16 @@
       "itemId": null
     },
     {
+      "date": "2026-12-29",
+      "time": "16:30",
+      "start": "2026-12-29T16:30:00+01:00",
+      "title": "Battle Spirits [Re] Zekkai no Ku",
+      "episode": "12",
+      "platform": "dAnime, Crunchyroll",
+      "sourceUrl": "https://www.animeclick.it/episodio/427983",
+      "itemId": null
+    },
+    {
       "date": "2026-12-30",
       "time": "15:30",
       "start": "2026-12-30T15:30:00+01:00",
@@ -5892,7 +5902,7 @@
       "title": "Magic Knight Rayearth (2026)",
       "episode": "10",
       "platform": "Crunchyroll [DUB ITA]",
-      "sourceUrl": "https://www.animeclick.it/episodio/426486",
+      "sourceUrl": "https://www.animeclick.it/episodio/426486/desiderio-incrollabile",
       "itemId": "anime-59204"
     }
   ]
