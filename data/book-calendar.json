@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T22:16:23.168426+01:00",
+  "updatedAt": "2026-12-11T23:19:49.812145+01:00",
   "timezone": "Europe/Rome",
   "sources": [
     {
@@ -7,7 +7,7 @@
       "name": "AnimeClick · manga IT",
       "url": "https://www.animeclick.it/calendario-manga",
       "language": "IT",
-      "checkedAt": "2026-12-10T22:16:23.168426+01:00",
+      "checkedAt": "2026-12-11T23:19:49.812145+01:00",
       "status": "ok"
     },
     {
@@ -15,7 +15,7 @@
       "name": "AnimeClick · novel IT",
       "url": "https://www.animeclick.it/calendario-novel",
       "language": "IT",
-      "checkedAt": "2026-12-10T22:16:23.168426+01:00",
+      "checkedAt": "2026-12-11T23:19:49.812145+01:00",
       "status": "ok"
     },
     {
@@ -23,7 +23,7 @@
       "name": "Seven Seas · EN",
       "url": "https://sevenseasentertainment.com/release-dates/",
       "language": "EN",
-      "checkedAt": "2026-12-10T22:16:23.168426+01:00",
+      "checkedAt": "2026-12-11T23:19:49.812145+01:00",
       "status": "ok"
     },
     {
@@ -31,7 +31,7 @@
       "name": "Yen Press · EN",
       "url": "https://yenpress.com/calendar",
       "language": "EN",
-      "checkedAt": "2026-12-10T22:16:23.168426+01:00",
+      "checkedAt": "2026-12-11T23:19:49.812145+01:00",
       "status": "ok"
     },
     {
@@ -39,7 +39,7 @@
       "name": "J-Novel Club · ebook EN",
       "url": "https://j-novel.club/calendar",
       "language": "EN",
-      "checkedAt": "2026-12-10T22:16:23.168426+01:00",
+      "checkedAt": "2026-12-11T23:19:49.812145+01:00",
       "status": "ok"
     }
   ],
@@ -10200,6 +10200,17 @@
     },
     {
       "date": "2026-12-17",
+      "title": "Ascendance of a Bookworm – Se non ci sono libri, me li creerò da sola! 3",
+      "series": "Ascendance of a Bookworm – Se non ci sono libri, me li creerò da sola!",
+      "publisher": "Ishi Publishing",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113383/ascendance-of-a-bookworm-se-non-ci-sono-libri-me-li-creer%C3%B2-da-sola",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-17",
       "title": "Asura's Verdict Istant Variant 1",
       "series": "Asura's Verdict",
       "publisher": "Panini Comics",
@@ -11236,6 +11247,50 @@
     },
     {
       "date": "2026-12-30",
+      "title": "Finding Avalon: The Quest of a Chaosbringer Volume 7",
+      "series": "Finding Avalon: The Quest of a Chaosbringer",
+      "publisher": "J-Novel Club",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Ebook completo · non prepubblicazione",
+      "url": "https://j-novel.club/series/finding-avalon-the-quest-of-a-chaosbringer#volume-7",
+      "sourceId": "j-novel-club"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "From Two-Bit Baddie to Total Heartthrob: This Villainess Will Cross-Dress to Impress! Volume 7",
+      "series": "From Two-Bit Baddie to Total Heartthrob: This Villainess Will Cross-Dress to Impress!",
+      "publisher": "J-Novel Club",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Ebook completo · non prepubblicazione",
+      "url": "https://j-novel.club/series/from-two-bit-baddie-to-total-heartthrob-this-villainess-will-cross-dress-to-impress#volume-7",
+      "sourceId": "j-novel-club"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Hell Mode: Volume 13",
+      "series": "Hell Mode",
+      "publisher": "J-Novel Club",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Ebook completo · non prepubblicazione",
+      "url": "https://j-novel.club/series/hell-mode#volume-13",
+      "sourceId": "j-novel-club"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "The Eternal Fool's Words of Wisdom: A Pawsitively Fantastic Adventure (Manga) Volume 11",
+      "series": "The Eternal Fool's Words of Wisdom: A Pawsitively Fantastic Adventure (Manga)",
+      "publisher": "J-Novel Club",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Ebook completo · non prepubblicazione",
+      "url": "https://j-novel.club/series/the-eternal-fool-s-words-of-wisdom-a-pawsitively-fantastic-adventure-manga#volume-11",
+      "sourceId": "j-novel-club"
+    },
+    {
+      "date": "2026-12-30",
       "title": "Blood Bank - Stagione III 4",
       "series": "Blood Bank",
       "publisher": "JPOP",
@@ -11553,18 +11608,6 @@
     },
     {
       "date": "2027-01-12",
-      "title": "Beacon of Light in the Dark Sea (Novel) Vol. 3",
-      "series": "Beacon of Light in the Dark Sea (Novel) Vol. 3",
-      "publisher": "Seven Seas",
-      "language": "EN",
-      "kind": "novel",
-      "edition": "Cartaceo · mercato anglofono",
-      "isbn": "979-8-89561-517-1",
-      "url": "https://sevenseasentertainment.com/books/beacon-of-light-in-the-dark-sea-novel-vol-3/",
-      "sourceId": "seven-seas"
-    },
-    {
-      "date": "2027-01-12",
       "title": "Betrayed by the Hero, I Formed a MILF Party with His Mom! (Manga) Vol. 6",
       "series": "Betrayed by the Hero, I Formed a MILF Party with His Mom! (Manga) Vol. 6",
       "publisher": "Seven Seas",
@@ -11781,18 +11824,6 @@
     },
     {
       "date": "2027-01-12",
-      "title": "Reincarnated as a Sword (Light Novel) Vol. 20",
-      "series": "Reincarnated as a Sword (Light Novel) Vol. 20",
-      "publisher": "Seven Seas",
-      "language": "EN",
-      "kind": "novel",
-      "edition": "Cartaceo · mercato anglofono",
-      "isbn": "979-8-89863-154-3",
-      "url": "https://sevenseasentertainment.com/books/reincarnated-as-a-sword-light-novel-vol-20/",
-      "sourceId": "seven-seas"
-    },
-    {
-      "date": "2027-01-12",
       "title": "Saving a Weapon Shop from Bankruptcy after the Demon King’s Defeat (Light Novel) Vol. 2",
       "series": "Saving a Weapon Shop from Bankruptcy after the Demon King’s Defeat (Light Novel) Vol. 2",
       "publisher": "Seven Seas",
@@ -11853,18 +11884,6 @@
     },
     {
       "date": "2027-01-12",
-      "title": "The Tomorrow I Want to See with Kako: A Time-Loop Romantic Comedy Vol. 1",
-      "series": "The Tomorrow I Want to See with Kako: A Time-Loop Romantic Comedy Vol. 1",
-      "publisher": "Seven Seas",
-      "language": "EN",
-      "kind": "manga",
-      "edition": "Cartaceo · mercato anglofono",
-      "isbn": "979-8-90209-107-3",
-      "url": "https://sevenseasentertainment.com/books/the-tomorrow-i-want-to-see-with-kako-a-time-loop-romantic-comedy-vol-1/",
-      "sourceId": "seven-seas"
-    },
-    {
-      "date": "2027-01-12",
       "title": "The Villainous Noble is Way Too Fond of MILF Heroines Vol. 1",
       "series": "The Villainous Noble is Way Too Fond of MILF Heroines Vol. 1",
       "publisher": "Seven Seas",
@@ -11873,18 +11892,6 @@
       "edition": "Cartaceo · mercato anglofono",
       "isbn": "979-8-89863-882-5",
       "url": "https://sevenseasentertainment.com/books/the-villainous-noble-is-way-too-fond-of-milf-heroines-vol-1/",
-      "sourceId": "seven-seas"
-    },
-    {
-      "date": "2027-01-12",
-      "title": "The Weakest Tamer Began a Journey to Pick Up Trash (Light Novel) Vol. 14",
-      "series": "The Weakest Tamer Began a Journey to Pick Up Trash (Light Novel) Vol. 14",
-      "publisher": "Seven Seas",
-      "language": "EN",
-      "kind": "novel",
-      "edition": "Cartaceo · mercato anglofono",
-      "isbn": "979-8-89863-262-5",
-      "url": "https://sevenseasentertainment.com/books/the-weakest-tamer-began-a-journey-to-pick-up-trash-light-novel-vol-14/",
       "sourceId": "seven-seas"
     },
     {
@@ -11897,6 +11904,18 @@
       "edition": "Cartaceo · mercato anglofono",
       "isbn": "979-8-89863-699-9",
       "url": "https://sevenseasentertainment.com/books/and-they-were-roommates/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-01-19",
+      "title": "Beacon of Light in the Dark Sea (Novel) Vol. 3",
+      "series": "Beacon of Light in the Dark Sea (Novel) Vol. 3",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89561-517-1",
+      "url": "https://sevenseasentertainment.com/books/beacon-of-light-in-the-dark-sea-novel-vol-3/",
       "sourceId": "seven-seas"
     },
     {
@@ -12093,6 +12112,18 @@
     },
     {
       "date": "2027-01-19",
+      "title": "Reincarnated as a Sword (Light Novel) Vol. 20",
+      "series": "Reincarnated as a Sword (Light Novel) Vol. 20",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89863-154-3",
+      "url": "https://sevenseasentertainment.com/books/reincarnated-as-a-sword-light-novel-vol-20/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-01-19",
       "title": "She Professed Herself Pupil of the Wise Man (Light Novel) Vol. 18",
       "series": "She Professed Herself Pupil of the Wise Man (Light Novel) Vol. 18",
       "publisher": "Seven Seas",
@@ -12125,6 +12156,30 @@
       "edition": "Cartaceo · mercato anglofono",
       "isbn": "979-8-89863-245-8",
       "url": "https://sevenseasentertainment.com/books/the-fed-up-office-lady-wants-to-serve-the-villainess-vol-5/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-01-19",
+      "title": "The Tomorrow I Want to See with Kako: A Time-Loop Romantic Comedy Vol. 1",
+      "series": "The Tomorrow I Want to See with Kako: A Time-Loop Romantic Comedy Vol. 1",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-90209-107-3",
+      "url": "https://sevenseasentertainment.com/books/the-tomorrow-i-want-to-see-with-kako-a-time-loop-romantic-comedy-vol-1/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-01-19",
+      "title": "The Weakest Tamer Began a Journey to Pick Up Trash (Light Novel) Vol. 14",
+      "series": "The Weakest Tamer Began a Journey to Pick Up Trash (Light Novel) Vol. 14",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89863-262-5",
+      "url": "https://sevenseasentertainment.com/books/the-weakest-tamer-began-a-journey-to-pick-up-trash-light-novel-vol-14/",
       "sourceId": "seven-seas"
     },
     {
@@ -14552,18 +14607,6 @@
       "sourceId": "seven-seas"
     },
     {
-      "date": "2027-04-06",
-      "title": "What If My Human Didn’t Come Home?",
-      "series": "What If My Human Didn’t Come Home?",
-      "publisher": "Seven Seas",
-      "language": "EN",
-      "kind": "manga",
-      "edition": "Cartaceo · mercato anglofono",
-      "isbn": "979-8-90209-670-2",
-      "url": "https://sevenseasentertainment.com/books/what-if-my-human-didnt-come-home/",
-      "sourceId": "seven-seas"
-    },
-    {
       "date": "2027-04-08",
       "title": "I’m Running for Crown Princess, but All I Want is a Steady Paycheck! (Light Novel) Vol. 2 [Ebook]",
       "series": "I’m Running for Crown Princess, but All I Want is a Steady Paycheck! (Light Novel) Vol. 2 [Ebook]",
@@ -15413,6 +15456,18 @@
       "edition": "Cartaceo · mercato anglofono",
       "isbn": "979-8-89765-030-9",
       "url": "https://sevenseasentertainment.com/books/the-twelve-kingdoms-book-9-the-dream-of-prosperity-novel/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-05-04",
+      "title": "What If My Human Didn’t Come Home?",
+      "series": "What If My Human Didn’t Come Home?",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-90209-670-2",
+      "url": "https://sevenseasentertainment.com/books/what-if-my-human-didnt-come-home/",
       "sourceId": "seven-seas"
     },
     {
@@ -16425,6 +16480,18 @@
     },
     {
       "date": "2027-06-08",
+      "title": "I Became a Necromancer After Beating Up My Angel Guide and Accidentally Triggered the Apocalypse (Light Novel) Vol. 2",
+      "series": "I Became a Necromancer After Beating Up My Angel Guide and Accidentally Triggered the Apocalypse (Light Novel) Vol. 2",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-90209-374-9",
+      "url": "https://sevenseasentertainment.com/books/i-became-a-necromancer-after-beating-up-my-angel-guide-and-accidentally-triggered-the-apocalypse-light-novel-vol-2/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-08",
       "title": "My Lovey-Dovey Wife is a Stone Cold Killer Vol. 9",
       "series": "My Lovey-Dovey Wife is a Stone Cold Killer Vol. 9",
       "publisher": "Seven Seas",
@@ -16509,6 +16576,18 @@
     },
     {
       "date": "2027-06-08",
+      "title": "The Clingy New Hire Keeps Asking Me Out (Manga) Vol. 2",
+      "series": "The Clingy New Hire Keeps Asking Me Out (Manga) Vol. 2",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-90209-346-6",
+      "url": "https://sevenseasentertainment.com/books/the-clingy-new-hire-keeps-asking-me-out-manga-vol-2/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-08",
       "title": "The Ghost’s Nocturne Vol. 1",
       "series": "The Ghost’s Nocturne Vol. 1",
       "publisher": "Seven Seas",
@@ -16529,6 +16608,18 @@
       "edition": "Cartaceo · mercato anglofono",
       "isbn": "979-8-89863-310-3",
       "url": "https://sevenseasentertainment.com/books/the-sword-named-no-way-out-jian-ming-bu-nai-he-novel-vol-3/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-08",
+      "title": "The Tale of a Little Alchemist Blessed by the Spirits (Manga) Vol. 6",
+      "series": "The Tale of a Little Alchemist Blessed by the Spirits (Manga) Vol. 6",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89765-655-4",
+      "url": "https://sevenseasentertainment.com/books/the-tale-of-a-little-alchemist-blessed-by-the-spirits-manga-vol-6/",
       "sourceId": "seven-seas"
     },
     {
@@ -16577,6 +16668,18 @@
       "edition": "Cartaceo · mercato anglofono",
       "isbn": "979-8-90209-089-2",
       "url": "https://sevenseasentertainment.com/books/you-like-me-not-my-daughter-manga-vol-10/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-15",
+      "title": "Legend of Metempsychosis (Novel) Vol. 1",
+      "series": "Legend of Metempsychosis (Novel) Vol. 1",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-90209-680-1",
+      "url": "https://sevenseasentertainment.com/books/legend-of-metempsychosis-novel-vol-1/",
       "sourceId": "seven-seas"
     }
   ]
