@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T20:41:58.213456+01:00",
+  "updatedAt": "2026-12-11T21:52:45.469893+01:00",
   "timezone": "Europe/Rome",
   "source": "https://www.animeclick.it/calendario-anime",
   "coverageStart": "2026-10-20",
@@ -4492,17 +4492,7 @@
       "title": "Il monologo della Speziale",
       "episode": "3x59",
       "platform": "Crunchyroll",
-      "sourceUrl": "https://www.animeclick.it/episodio/430040",
-      "itemId": null
-    },
-    {
-      "date": "2026-12-11",
-      "time": "16:30",
-      "start": "2026-12-11T16:30:00+01:00",
-      "title": "A Certain Dark Item",
-      "episode": "10",
-      "platform": "Crunchyroll",
-      "sourceUrl": "https://www.animeclick.it/episodio/426396",
+      "sourceUrl": "https://www.animeclick.it/episodio/430040/il-banchetto",
       "itemId": null
     },
     {
@@ -4522,7 +4512,7 @@
       "title": "Firefly Wedding",
       "episode": "10",
       "platform": "Crunchyroll",
-      "sourceUrl": "https://www.animeclick.it/episodio/428256",
+      "sourceUrl": "https://www.animeclick.it/episodio/428256/convinzione",
       "itemId": null
     },
     {
@@ -4552,7 +4542,7 @@
       "title": "Please Excuse My Younger Brothers",
       "episode": "23",
       "platform": "Crunchyroll",
-      "sourceUrl": "https://www.animeclick.it/episodio/429499",
+      "sourceUrl": "https://www.animeclick.it/episodio/429499/i-ricordi-sono-il-mio-tesoro",
       "itemId": null
     },
     {
@@ -4562,7 +4552,7 @@
       "title": "Tokyo Revengers",
       "episode": "3x61",
       "platform": "Disney+, Disney+ [DUB ITA]",
-      "sourceUrl": "https://www.animeclick.it/episodio/430051",
+      "sourceUrl": "https://www.animeclick.it/episodio/430051/trovare-alleati",
       "itemId": null
     },
     {
@@ -5042,7 +5032,7 @@
       "title": "Tenken - Reincarnato in una spada II",
       "episode": "12",
       "platform": "Anime Generation",
-      "sourceUrl": "https://www.animeclick.it/episodio/428467",
+      "sourceUrl": "https://www.animeclick.it/episodio/428467/unultima-cena-a-base-di-curry",
       "itemId": null
     },
     {
@@ -5140,9 +5130,9 @@
       "time": "16:30",
       "start": "2026-12-18T16:30:00+01:00",
       "title": "A Certain Dark Item",
-      "episode": "11",
+      "episode": "10",
       "platform": "Crunchyroll",
-      "sourceUrl": "https://www.animeclick.it/episodio/426397",
+      "sourceUrl": "https://www.animeclick.it/episodio/426396",
       "itemId": null
     },
     {
@@ -5690,9 +5680,9 @@
       "time": "16:30",
       "start": "2026-12-25T16:30:00+01:00",
       "title": "A Certain Dark Item",
-      "episode": "12",
+      "episode": "11",
       "platform": "Crunchyroll",
-      "sourceUrl": "https://www.animeclick.it/episodio/426398",
+      "sourceUrl": "https://www.animeclick.it/episodio/426397",
       "itemId": null
     },
     {
