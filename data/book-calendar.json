@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T23:19:49.812145+01:00",
+  "updatedAt": "2026-12-12T21:59:34.985481+01:00",
   "timezone": "Europe/Rome",
   "sources": [
     {
@@ -7,7 +7,7 @@
       "name": "AnimeClick · manga IT",
       "url": "https://www.animeclick.it/calendario-manga",
       "language": "IT",
-      "checkedAt": "2026-12-11T23:19:49.812145+01:00",
+      "checkedAt": "2026-12-12T21:59:34.985481+01:00",
       "status": "ok"
     },
     {
@@ -15,7 +15,7 @@
       "name": "AnimeClick · novel IT",
       "url": "https://www.animeclick.it/calendario-novel",
       "language": "IT",
-      "checkedAt": "2026-12-11T23:19:49.812145+01:00",
+      "checkedAt": "2026-12-12T21:59:34.985481+01:00",
       "status": "ok"
     },
     {
@@ -23,7 +23,7 @@
       "name": "Seven Seas · EN",
       "url": "https://sevenseasentertainment.com/release-dates/",
       "language": "EN",
-      "checkedAt": "2026-12-11T23:19:49.812145+01:00",
+      "checkedAt": "2026-12-12T21:59:34.985481+01:00",
       "status": "ok"
     },
     {
@@ -31,7 +31,7 @@
       "name": "Yen Press · EN",
       "url": "https://yenpress.com/calendar",
       "language": "EN",
-      "checkedAt": "2026-12-11T23:19:49.812145+01:00",
+      "checkedAt": "2026-12-12T21:59:34.985481+01:00",
       "status": "ok"
     },
     {
@@ -39,7 +39,7 @@
       "name": "J-Novel Club · ebook EN",
       "url": "https://j-novel.club/calendar",
       "language": "EN",
-      "checkedAt": "2026-12-11T23:19:49.812145+01:00",
+      "checkedAt": "2026-12-12T21:59:34.985481+01:00",
       "status": "ok"
     }
   ],
@@ -10233,6 +10233,17 @@
     },
     {
       "date": "2026-12-17",
+      "title": "Campfire Cooking 9",
+      "series": "Campfire Cooking",
+      "publisher": "Magic Press",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113333/campfire-cooking",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-17",
       "title": "D.Gray-man 8",
       "series": "D.Gray-man",
       "publisher": "Panini Comics",
@@ -11354,6 +11365,17 @@
       "edition": "Edizione italiana",
       "url": "https://www.animeclick.it/edizione/3113253/under-ninja",
       "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Haibara’s Teenage New Game+ Volume 11",
+      "series": "Haibara’s Teenage New Game+",
+      "publisher": "J-Novel Club",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Ebook completo · non prepubblicazione",
+      "url": "https://j-novel.club/series/haibara-s-teenage-new-game#volume-11",
+      "sourceId": "j-novel-club"
     },
     {
       "date": "2026-12-31",
