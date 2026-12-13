@@ -20,6 +20,7 @@ jobs:
   refresh:
     runs-on: ubuntu-latest
     outputs:
+      artifact_name: ${{ steps.pages_artifact.outputs.name }}
       changed: ${{ steps.refresh_data.outputs.changed }}
     steps:
       - uses: actions/checkout@v4
@@ -60,10 +61,14 @@ jobs:
           mkdir _site
           cp *.html *.css *.js *.json favicon.svg robots.txt sitemap.xml _site/
           cp -r assets data _site/
+      - name: Nome univoco del pacchetto Pages
+        id: pages_artifact
+        run: echo "name=github-pages-${GITHUB_RUN_ATTEMPT}" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-pages-artifact@v3
         if: steps.refresh_data.outputs.changed == 'true'
         with:
           path: _site
+          name: ${{ steps.pages_artifact.outputs.name }}
   deploy:
     needs: refresh
     if: needs.refresh.outputs.changed == 'true'
@@ -75,3 +80,5 @@ jobs:
       - name: Pubblica calendario e sito
         id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: ${{ needs.refresh.outputs.artifact_name }}

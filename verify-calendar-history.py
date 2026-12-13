@@ -9,6 +9,14 @@ def module(name,path):
  spec=importlib.util.spec_from_file_location(name,path);m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m);return m
 def dump(path,data):path.write_text(json.dumps(data))
 b=module('books_history_test','scripts/update-book-calendar.py')
+star_fixture=b.html.fromstring('''<main>
+<div class="fumetto-card"><a href="/fumetto/solo-leveling-romanzo-3"><h4>SOLO LEVELING n. 3</h4></a><p class="card-text"><small>ROMANZO</small><span class="text-secondary">02/02/2027</span></p></div>
+<div class="fumetto-card"><a href="/fumetto/data-sconosciuta"><h4>Undated</h4></a><p class="card-text"><span class="text-secondary">Data da confermare</span></p></div>
+<div class="fumetto-card"><a href="/fumetto/data-errata"><h4>Invalid</h4></a><p class="card-text"><span class="text-secondary">31/02/2027</span></p></div>
+</main>''')
+star_rows=b.parse_star_novel(star_fixture)
+assert len(star_rows)==1 and star_rows[0]['date']=='2027-02-02' and star_rows[0]['kind']=='novel'
+assert star_rows[0]['url']=='https://www.starcomics.com/fumetto/solo-leveling-romanzo-3'
 with tempfile.TemporaryDirectory()as tmp:
  root=Path(tmp);(root/'data').mkdir();b.ROOT=root;b.datetime=Clock
  old=[]
@@ -18,8 +26,8 @@ with tempfile.TemporaryDirectory()as tmp:
  def fetch(key):
   if key=='seven-seas':raise ValueError('fixture outage')
   return [{'sourceId':key,'date':'2026-11-03','title':'Updated','url':'https://example.com/'+key+'/new','language':'EN','kind':'novel','publisher':key}]
- b.fetch=fetch;b.main();d=json.loads((root/'data/book-calendar.json').read_text());assert sum(x['date']=='2020-01-02'for x in d['releases'])==5;assert sum(x['date']=='2026-11-02'for x in d['releases'])==1
- h=json.loads((root/'data/book-calendar-history.json').read_text());assert len(h['observations'])==14;b.main();assert len(json.loads((root/'data/book-calendar-history.json').read_text())['observations'])==14
+ b.fetch=fetch;b.main();d=json.loads((root/'data/book-calendar.json').read_text());assert sum(x['date']=='2020-01-02'for x in d['releases'])==len(b.SOURCES);assert sum(x['date']=='2026-11-02'for x in d['releases'])==1
+ h=json.loads((root/'data/book-calendar-history.json').read_text());assert len(h['observations'])==3*len(b.SOURCES)-1;b.main();assert len(json.loads((root/'data/book-calendar-history.json').read_text())['observations'])==3*len(b.SOURCES)-1
 m=module('episodes_history_test','scripts/update-episode-calendar.py')
 with tempfile.TemporaryDirectory()as tmp:
  root=Path(tmp);(root/'data').mkdir();m.ROOT=root;m.datetime=Clock
