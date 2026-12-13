@@ -12,6 +12,7 @@ ROOT=Path(__file__).resolve().parents[1]
 MONTHS='gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre'.split()
 EN_MONTHS='jan feb mar apr may jun jul aug sep oct nov dec'.split()
 SOURCES={
+ 'starcomics-novel':('Star Comics · novel IT','https://www.starcomics.com/testate-fumetti/novel','IT'),
  'animeclick-manga':('AnimeClick · manga IT','https://www.animeclick.it/calendario-manga','IT'),
  'animeclick-novel':('AnimeClick · novel IT','https://www.animeclick.it/calendario-novel','IT'),
  'seven-seas':('Seven Seas · EN','https://sevenseasentertainment.com/release-dates/','EN'),
@@ -101,10 +102,29 @@ def parse_jnc(doc):
  if not found:raise ValueError('JNC calendar events not found')
  return result
 
+def parse_star_novel(doc):
+ result=[]
+ for card in doc.xpath('//main//*[contains(concat(" ",normalize-space(@class)," ")," fumetto-card ")]'):
+  link=card.xpath('.//a[.//h4]/@href')
+  heading=text(card,'.//h4')
+  subtitle=text(card,'.//p[contains(@class,"card-text")]//small')
+  day=text(card,'.//p[contains(@class,"card-text")]/span[contains(concat(" ",normalize-space(@class)," ")," text-secondary ")]')
+  if not link or not re.fullmatch(r'/fumetto/[a-z0-9-]+',link[0]) or not heading or not re.fullmatch(r'\d{2}/\d{2}/\d{4}',day):continue
+  try:iso=datetime.strptime(day,'%d/%m/%Y').date().isoformat()
+  except ValueError:continue
+  series=' '.join(re.sub(r'\s+n\.\s*\d+$','',heading,flags=re.I).split())
+  title=' — '.join(v for v in (heading,subtitle) if v)
+  result.append({'date':iso,'title':title,'series':series,'publisher':'Star Comics',
+   'language':'IT','kind':'novel','edition':'Edizione italiana · data dell’editore',
+   'url':urljoin('https://www.starcomics.com',link[0])})
+ if not result:raise ValueError('Nessuna uscita Novel Star Comics riconosciuta')
+ return result
+
 def fetch(key):
  label,url,lang=SOURCES[key]
  req=urllib.request.Request(url,headers={'User-Agent':'Mozilla/5.0 (Yume weekly book releases)'})
  with urllib.request.urlopen(req,timeout=45) as r:doc=html.fromstring(r.read())
+ if key=='starcomics-novel':return parse_star_novel(doc)
  events=parse_ac(doc,key) if key.startswith('animeclick') else parse_seven(doc) if key=='seven-seas' else parse_yen(doc) if key=='yen-press' else parse_jnc(doc)
  return events
 
@@ -118,6 +138,7 @@ def main():
    prior=[x for x in old['releases'] if x['sourceId']==key]
    try:
     events=pending[key].result();success+=1
+    if key=='starcomics-novel':events=[x for x in events if x['date']>=today.isoformat()]
     # All current/future listings for this source are replaced, including cancellations.
     for e in events:e['sourceId']=key
     observed.extend(events)

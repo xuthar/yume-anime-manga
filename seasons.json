@@ -11251,8 +11251,12 @@
       "detailsChecked": true,
       "synopsisSource": "https://myanimelist.net/anime/62312/Sekiro__No_Defeat",
       "synopsisNote": "Sintesi editoriale dalla fonte MAL.",
-      "scheduleCheckedAt": "2026-11-03T23:21:11.944519+00:00",
-      "scheduleSource": "https://myanimelist.net/anime/season/2026/summer"
+      "scheduleCheckedAt": "2026-12-13",
+      "scheduleSource": "https://sekiro-anime.jp/tv/",
+      "scheduleNote": "Il 4 settembre 2026 riguarda il film in Giappone. La versione TV di otto episodi è annunciata separatamente per gennaio 2027, anche su Crunchyroll; giorno esatto non confermato.",
+      "officialSources": [
+        "https://sekiro-anime.jp/tv/"
+      ]
     },
     "anime-63819": {
       "id": "anime-63819",
@@ -15157,16 +15161,27 @@
       "image": "https://cdn.myanimelist.net/images/anime/1700/160746.jpg",
       "adult": false,
       "synopsisIt": "Trasportata in un mondo magico, una studentessa senza poteri si adatta alla vita di un’accademia attraversata da rivalità fra dormitori.",
-      "streaming": [],
-      "streamingSource": "",
+      "streaming": [
+        {
+          "name": "Disney+",
+          "url": "https://www.disneyplus.com/it-it/browse/entity-f81ee1cb-3794-4631-a8ff-adcf2c10e1f5",
+          "country": "IT",
+          "access": "Subscription"
+        }
+      ],
+      "streamingSource": "https://www.disneyplus.com/it-it/browse/entity-f81ee1cb-3794-4631-a8ff-adcf2c10e1f5",
       "checkedAt": "2026-10-17T11:53:03.833785+00:00",
       "detailsChecked": true,
       "synopsisSource": "https://myanimelist.net/anime/60348/Disney_Twisted-Wonderland_The_Animation__Episode_of_Savanaclaw",
       "synopsisNote": "Sintesi editoriale dalla fonte MAL.",
-      "scheduleCheckedAt": "2026-12-05T15:11:46.213469+01:00",
-      "scheduleSource": "https://myanimelist.net/anime/season/2026/fall",
+      "scheduleCheckedAt": "2026-12-13",
+      "scheduleSource": "https://www.disneyplus.com/it-it/browse/entity-f81ee1cb-3794-4631-a8ff-adcf2c10e1f5",
       "seasonListingCheckedAt": "2026-12-05T15:11:46.213469+01:00",
-      "seasonListingSource": "https://myanimelist.net/anime/season/2026/fall"
+      "seasonListingSource": "https://myanimelist.net/anime/season/2026/fall",
+      "scheduleNote": "Disney+ Italia indica il 23 dicembre 2026 per l’Episodio di Savanaclaw.",
+      "officialSources": [
+        "https://www.disneyplus.com/it-it/browse/entity-f81ee1cb-3794-4631-a8ff-adcf2c10e1f5"
+      ]
     },
     "anime-64298": {
       "id": "anime-64298",
@@ -23684,7 +23699,7 @@
       "source": "Manga",
       "episodes": null,
       "duration": "0 min",
-      "releaseDate": "2027-01-19",
+      "releaseDate": "2027-01-18",
       "score": "0",
       "image": "https://cdn.myanimelist.net/images/anime/1376/161216.jpg",
       "adult": false,
@@ -23692,17 +23707,18 @@
       "streaming": [],
       "streamingSource": "",
       "checkedAt": "2026-11-03T23:21:11.944519+00:00",
-      "scheduleCheckedAt": "2026-12-05T15:11:46.213469+01:00",
-      "scheduleSource": "https://myanimelist.net/anime/season/2027/winter",
+      "scheduleCheckedAt": "2026-12-13",
+      "scheduleSource": "https://www.netflix.com/tudum/articles/sakamoto-days-season-2-release-date-news",
       "detailsChecked": true,
       "synopsisNote": "Sintesi editoriale della premessa riportata nella scheda MAL; non anticipa contenuti o date non annunciati.",
       "synopsisSource": "https://myanimelist.net/anime/63139/Sakamoto_Days_2nd_Season",
       "releaseStatus": "Annunciato",
       "officialSources": [
-        "https://sakamotodays.jp/"
+        "https://sakamotodays.jp/",
+        "https://www.netflix.com/tudum/articles/sakamoto-days-season-2-release-date-news"
       ],
       "releaseWindow": "Gennaio – Marzo 2027",
-      "scheduleNote": "Presente nel palinsesto MAL Winter 2027, soggetto a variazioni. La collocazione stagionale non conferma un giorno di debutto o uno streaming italiano.",
+      "scheduleNote": "Netflix annuncia la seconda stagione dal 18 gennaio 2027.",
       "seasonListingCheckedAt": "2026-12-05T15:11:46.213469+01:00",
       "seasonListingSource": "https://myanimelist.net/anime/season/2027/winter"
     },
@@ -24198,17 +24214,18 @@
       "streaming": [],
       "streamingSource": "",
       "checkedAt": "2026-11-03T23:21:11.944519+00:00",
-      "scheduleCheckedAt": "2026-12-05T15:11:46.213469+01:00",
-      "scheduleSource": "https://myanimelist.net/anime/season/2027/winter",
+      "scheduleCheckedAt": "2026-12-13",
+      "scheduleSource": "https://www.historie.info/",
       "detailsChecked": true,
       "synopsisNote": "Sintesi editoriale della premessa riportata nella scheda MAL; non anticipa contenuti o date non annunciati.",
       "synopsisSource": "https://myanimelist.net/anime/63215/Historie",
       "releaseStatus": "Annunciato",
       "officialSources": [
-        "https://www.historie.info"
+        "https://www.historie.info",
+        "https://www.historie.info/"
       ],
       "releaseWindow": "Gennaio – Marzo 2027",
-      "scheduleNote": "Presente nel palinsesto MAL Winter 2027, soggetto a variazioni. La collocazione stagionale non conferma un giorno di debutto o uno streaming italiano.",
+      "scheduleNote": "In Giappone è in palinsesto nella tarda serata di venerdì 8 gennaio, alle 01:23 di sabato 9 gennaio (ora giapponese). Prime Video è indicato per il Giappone.",
       "seasonListingCheckedAt": "2026-12-05T15:11:46.213469+01:00",
       "seasonListingSource": "https://myanimelist.net/anime/season/2027/winter"
     },
@@ -24228,7 +24245,7 @@
       "source": "Manga",
       "episodes": null,
       "duration": "0 min",
-      "releaseDate": "2027-01",
+      "releaseDate": "2027-01-09",
       "score": "0",
       "image": "https://cdn.myanimelist.net/images/anime/1371/160291.jpg",
       "adult": false,
@@ -24236,18 +24253,19 @@
       "streaming": [],
       "streamingSource": "",
       "checkedAt": "2026-11-22",
-      "scheduleCheckedAt": "2026-12-05T15:11:46.213469+01:00",
-      "scheduleSource": "https://myanimelist.net/anime/season/2027/winter",
+      "scheduleCheckedAt": "2026-12-13",
+      "scheduleSource": "https://www.viz.com/press-releases/v/1006779",
       "detailsChecked": true,
       "synopsisNote": "Sintesi editoriale della premessa riportata nella scheda MAL; non anticipa contenuti o date non annunciati.",
       "synopsisSource": "https://myanimelist.net/anime/62100/Hirayasumi",
       "releaseStatus": "Annunciato",
       "officialSources": [
         "https://hirayasumi-anime.jp/",
-        "https://www.viz.com/press-releases/v/1006777"
+        "https://www.viz.com/press-releases/v/1006777",
+        "https://www.viz.com/press-releases/v/1006779"
       ],
       "releaseWindow": "Gennaio – Marzo 2027",
-      "scheduleNote": "VIZ ha annunciato l’uscita internazionale su Netflix a gennaio 2027, in contemporanea con il debutto giapponese su NHK. Il giorno esatto è ancora da annunciare.",
+      "scheduleNote": "VIZ ha annunciato il debutto su Netflix il 9 gennaio 2027, in concomitanza con la programmazione giapponese su NHK.",
       "seasonListingCheckedAt": "2026-12-05T15:11:46.213469+01:00",
       "seasonListingSource": "https://myanimelist.net/anime/season/2027/winter"
     },
@@ -24268,7 +24286,7 @@
       "source": "Manga",
       "episodes": null,
       "duration": "0 min",
-      "releaseDate": "2027-01",
+      "releaseDate": "2027-01-07",
       "score": "0",
       "image": "https://cdn.myanimelist.net/images/anime/1985/160227.jpg",
       "adult": false,
@@ -24276,17 +24294,18 @@
       "streaming": [],
       "streamingSource": "",
       "checkedAt": "2026-11-03T23:21:11.944519+00:00",
-      "scheduleCheckedAt": "2026-12-05T15:11:46.213469+01:00",
-      "scheduleSource": "https://myanimelist.net/anime/season/2027/winter",
+      "scheduleCheckedAt": "2026-12-13",
+      "scheduleSource": "https://isshikisan-anime.com/onair/index.html",
       "detailsChecked": true,
       "synopsisNote": "Sintesi editoriale della premessa riportata nella scheda MAL; non anticipa contenuti o date non annunciati.",
       "synopsisSource": "https://myanimelist.net/anime/62808/Isshiki-san_wa_Koi_wo_Shiritai",
       "releaseStatus": "Annunciato",
       "officialSources": [
-        "https://isshikisan-anime.com/"
+        "https://isshikisan-anime.com/",
+        "https://isshikisan-anime.com/onair/index.html"
       ],
       "releaseWindow": "Gennaio – Marzo 2027",
-      "scheduleNote": "Presente nel palinsesto MAL Winter 2027, soggetto a variazioni. La collocazione stagionale non conferma un giorno di debutto o uno streaming italiano.",
+      "scheduleNote": "Il sito ufficiale fissa l’inizio della trasmissione in Giappone al 7 gennaio 2027. Non è confermata una piattaforma italiana.",
       "seasonListingCheckedAt": "2026-12-05T15:11:46.213469+01:00",
       "seasonListingSource": "https://myanimelist.net/anime/season/2027/winter"
     },
@@ -24315,17 +24334,18 @@
       "streaming": [],
       "streamingSource": "",
       "checkedAt": "2026-11-03T23:21:11.944519+00:00",
-      "scheduleCheckedAt": "2026-12-05T15:11:46.213469+01:00",
-      "scheduleSource": "https://myanimelist.net/anime/season/2027/winter",
+      "scheduleCheckedAt": "2026-12-13",
+      "scheduleSource": "https://kekkaishi-ichirinka-anime.com/news/d261122_02.html",
       "detailsChecked": true,
       "synopsisNote": "Sintesi editoriale della premessa riportata nella scheda MAL; non anticipa contenuti o date non annunciati.",
       "synopsisSource": "https://myanimelist.net/anime/62311/Kekkaishi_no_Ichirinka",
       "releaseStatus": "Annunciato",
       "officialSources": [
-        "https://kekkaishi-ichirinka-anime.com/"
+        "https://kekkaishi-ichirinka-anime.com/",
+        "https://kekkaishi-ichirinka-anime.com/news/d261122_02.html"
       ],
       "releaseWindow": "Gennaio – Marzo 2027",
-      "scheduleNote": "Presente nel palinsesto MAL Winter 2027, soggetto a variazioni. La collocazione stagionale non conferma un giorno di debutto o uno streaming italiano.",
+      "scheduleNote": "Debutto giapponese il 6 gennaio 2027, con episodio iniziale di un’ora e simulcast annunciato da Netflix.",
       "seasonListingCheckedAt": "2026-12-05T15:11:46.213469+01:00",
       "seasonListingSource": "https://myanimelist.net/anime/season/2027/winter"
     },
@@ -25679,17 +25699,18 @@
       "streaming": [],
       "streamingSource": "",
       "checkedAt": "2026-11-03T23:21:11.944519+00:00",
-      "scheduleCheckedAt": "2026-12-05T15:11:46.213469+01:00",
-      "scheduleSource": "https://myanimelist.net/anime/season/2027/winter",
+      "scheduleCheckedAt": "2026-12-13",
+      "scheduleSource": "https://www.netflix.com/tudum/articles/the-one-piece-release-date",
       "detailsChecked": true,
       "synopsisNote": "Sintesi editoriale della premessa riportata nella scheda MAL; non anticipa contenuti o date non annunciati.",
       "synopsisSource": "https://myanimelist.net/anime/57557/The_One_Piece",
       "releaseStatus": "Annunciato",
       "officialSources": [
-        "https://one-piece.com/index.html"
+        "https://one-piece.com/index.html",
+        "https://www.netflix.com/tudum/articles/the-one-piece-release-date"
       ],
       "releaseWindow": "Gennaio – Marzo 2027",
-      "scheduleNote": "Presente nel palinsesto MAL Winter 2027, soggetto a variazioni. La collocazione stagionale non conferma un giorno di debutto o uno streaming italiano.",
+      "scheduleNote": "Netflix annuncia dal 4 febbraio 2027 tutti e sette gli episodi della nuova serie.",
       "seasonListingCheckedAt": "2026-12-05T15:11:46.213469+01:00",
       "seasonListingSource": "https://myanimelist.net/anime/season/2027/winter"
     },
@@ -27784,6 +27805,6 @@
       "scheduleNote": "Collocazione MAL soggetta a variazioni; streaming italiano solo se documentato separatamente."
     }
   },
-  "refreshNote": "Palinsesti MAL aggiornati il 2026-12-05. Date ufficiali già documentate conservate; periodi senza giorno e disponibilità italiane restano distinti.",
-  "editorialCheckedAt": "2026-11-25"
+  "refreshNote": "Ultimo aggiornamento dei palinsesti MAL: 5 dicembre 2026. Verifica mirata del 13 dicembre su otto schede, con fonti ufficiali e distinzione tra debutto e streaming in Italia.",
+  "editorialCheckedAt": "2026-12-13"
 }

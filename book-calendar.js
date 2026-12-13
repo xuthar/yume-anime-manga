@@ -6,7 +6,7 @@
  const monday=key=>add(key,-((new Date(key+'T12:00Z').getUTCDay()+6)%7));
  const nice=key=>new Date(key+'T12:00Z').toLocaleDateString('it-IT',{day:'numeric',month:'long',year:'numeric'});
  function select(releases,{week,language,kind,publisher,search}){const end=add(week,6),q=(search||'').trim().toLocaleLowerCase('it');return releases.filter(x=>x.date>=week&&x.date<=end&&(language==='all'||x.language===language)&&(kind==='all'||x.kind===kind)&&(publisher==='all'||x.publisher===publisher)&&(!q||(x.title+' '+x.series).toLocaleLowerCase('it').includes(q)))}
- function safe(s){try{const u=new URL(s);return u.protocol==='https:'&&['www.animeclick.it','sevenseasentertainment.com','yenpress.com','j-novel.club'].includes(u.hostname)?u.href:''}catch{return ''}}
+ function safe(s){try{const u=new URL(s);return u.protocol==='https:'&&['www.animeclick.it','sevenseasentertainment.com','yenpress.com','j-novel.club','www.starcomics.com'].includes(u.hostname)?u.href:''}catch{return ''}}
  let data,week=monday(dayKey()),followCurrent=true;
  function draw(){
   if(!data)return;$('#book-history-date').value=week;
