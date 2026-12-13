@@ -1,40 +1,27 @@
-:root{color-scheme:light;--yc-ink:#261e32;--yc-muted:#55465f;--yc-accent:#6c2786;--yc-border:#e7d8ed;--yc-wash:#f8f1fa}
-.yc-page{margin:0;color:var(--yc-ink);background:#faf7fc;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:16px;line-height:1.55}
-.yc-page *{box-sizing:border-box}
+/* Same dark editorial palette and chrome as Newsletter. Only catalog layout lives here. */
+body.yc-page{color-scheme:dark}
 .yc-page [hidden]{display:none!important}
-.yc-page a{color:var(--yc-accent)}
-.yc-page :focus-visible{outline:3px solid #71328d;outline-offset:3px}
-.yc-skip{position:absolute;z-index:5;left:1rem;top:1rem;background:white;padding:.5rem;transform:translateY(-200%)}
-.yc-skip:focus{transform:none}
-.yc-page .yc-header{position:static;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px max(16px,calc((100vw - 1060px)/2));background:#fff;border-bottom:1px solid var(--yc-border)}
-.yc-header nav{display:flex;gap:12px;flex-wrap:wrap}
-.yc-header a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-weight:650}
-.yc-brand{font-size:1.4rem}
-.yc-page .yc-main{display:block;width:min(1060px,calc(100% - 32px));margin:24px auto 48px;padding:0}
-.yc-hero,.yc-archive{border:1px solid var(--yc-border);border-radius:24px;padding:clamp(16px,4vw,36px);background:#fff}
-.yc-hero{background:linear-gradient(130deg,#f3e7fb,#fff8f1 78%)}
-.yc-page :is(h1,h2,h3,p){margin-block:0 .65rem}
-.yc-page h1{font-size:clamp(2rem,7vw,3.8rem);letter-spacing:-.04em;line-height:1.1}
-.yc-page h2{font-size:clamp(1.45rem,4vw,2rem);line-height:1.2}
-.yc-kicker{color:var(--yc-accent);font-weight:780;letter-spacing:.13em;font-size:.78rem}
-.yc-hero>p:not(.yc-kicker){max-width:64ch}
-.yc-latest{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:18px}
-.yc-archive{margin-top:22px}
-.yc-heading{display:flex;justify-content:space-between;align-items:end;gap:10px;flex-wrap:wrap}
-#yc-updated,#yc-status,.yc-date,.yc-foot{color:var(--yc-muted);font-size:.92rem}
-.yc-controls{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1.35fr) auto;gap:12px;align-items:end;margin:12px 0}
-.yc-controls label{display:grid;gap:3px;font-weight:650;font-size:.92rem;min-width:0}
-.yc-controls :is(input[type=search],select){width:100%;min-width:0;border:1px solid #bba8c7;border-radius:10px;background:white;color:var(--yc-ink);padding:8px;font:inherit;min-height:44px}
-.yc-controls .yc-check{display:flex;align-items:center;white-space:nowrap;min-height:44px}
-.yc-check input{width:18px;height:18px;accent-color:var(--yc-accent)}
-.yc-row{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 18px;padding:12px 15px;border:1px solid var(--yc-border);border-radius:13px;margin:9px 0;background:#fff;min-width:0}
-.yc-latest .yc-row{align-items:flex-start;margin:0}
-.yc-row h3{margin:0;font-size:1.08rem;line-height:1.25}
-.yc-row p{margin:3px 0 0}
-.yc-actions{display:flex;flex-wrap:wrap;gap:6px;min-width:0}
-.yc-actions a,.yc-more{display:inline-flex;align-items:center;justify-content:center;min-height:44px;border:1px solid var(--yc-border);border-radius:9px;padding:6px 10px;font:inherit;font-weight:650;text-decoration:none;background:var(--yc-wash);color:var(--yc-accent)}
-.yc-actions .yc-primary{background:var(--yc-accent);color:#fff;border-color:var(--yc-accent)}
-.yc-more{cursor:pointer;margin-top:8px}
-.yc-foot{padding:10px 4px;margin-top:16px}
-@media(max-width:720px){.yc-controls{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.yc-controls label:first-child{grid-column:span 2}.yc-row{padding:10px 12px}}
-@media(max-width:500px){.yc-latest{grid-template-columns:minmax(0,1fr)}.yc-page .yc-main{width:calc(100% - 20px);margin-top:12px}.yc-header nav{gap:8px;font-size:.92rem}}
+.yc-hero .yc-latest-title{margin:27px 0 7px;text-transform:uppercase;line-height:1.5}
+.yc-latest{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.yc-archive{margin-top:30px}
+.yc-heading{display:flex;justify-content:space-between;align-items:flex-end;gap:8px 18px;flex-wrap:wrap}
+.yc-heading h2{color:var(--ink,#f3edf6);font-size:clamp(25px,4vw,36px);line-height:1.15;margin:5px 0 0}
+#yc-status,#yc-updated,.yc-date{color:var(--soft,#b9b7cb);font-size:.875rem}
+#yc-updated{margin:4px 0}
+#yc-status{margin:0 0 14px}
+.yc-page .yc-controls{grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1.3fr) auto;align-items:end;margin:15px 0 16px}
+.yc-page .yc-controls :is(input[type=search],select){min-height:44px}
+.yc-page .yc-controls .yc-check{display:flex;flex-direction:row;align-items:center;gap:8px;white-space:nowrap;min-height:44px}
+.yc-page .yc-check input{width:18px;height:18px;margin:0;accent-color:var(--mint,#b9ded5)}
+.yc-page .yc-row{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 20px;min-width:0;margin:9px 0;padding:14px 18px}
+.yc-page .yc-latest .yc-row{margin:0;background:linear-gradient(115deg,#2c263bdc,#1c2032eb);border-color:#eab2c544}
+.yc-page .yc-row h3{margin:0;font-size:1.15rem;line-height:1.25}
+.yc-page .yc-row p{margin:4px 0 0}
+.yc-actions{display:flex;align-items:center;flex-wrap:wrap;gap:6px;min-width:0}
+.yc-page .yc-actions a,.yc-page .yc-more{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:7px 12px;border:1px solid #eab2c536;border-radius:8px;background:#eab2c50a;color:var(--coral,#eab2c5);font:650 .83rem/1.35 'DM Sans',system-ui,sans-serif;text-decoration:none}
+.yc-page .yc-actions .yc-primary{border-color:#b9ded56b;background:#b9ded51b;color:#d4eee7}
+.yc-page .yc-actions a:hover,.yc-page .yc-more:hover{border-color:var(--mint,#b9ded5);color:#fff}
+.yc-page .yc-more{margin-top:10px;cursor:pointer}
+.yc-page .yc-sources a{color:var(--mint,#b9ded5);text-decoration:underline;text-underline-offset:.18em}
+@media(max-width:800px){.yc-page .yc-controls{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:550px){.yc-page .yc-latest{grid-template-columns:minmax(0,1fr)}.yc-page .yc-controls>label:first-child{grid-column:1/-1}.yc-page .yc-row{padding:12px}.yc-page .yc-foot{flex-wrap:wrap}}

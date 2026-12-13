@@ -25,7 +25,7 @@ function link(to,name,primary){
  return a;
 }
 function row(e,latest=false){
- const box=make('article','yc-row');
+ const box=make('article','nl-card yc-row');
  if(!latest)box.id=e.series+'-'+e.number;
  const text=make('div'), head=make('h3',null,series[e.series]+' '+e.number);
  const d=displayDate(e.released)||('Segnalato il '+displayDate(e.firstSeen));
