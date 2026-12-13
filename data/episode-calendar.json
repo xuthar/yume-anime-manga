@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T20:39:15.866718+01:00",
+  "updatedAt": "2026-12-13T18:04:04.028083+01:00",
   "timezone": "Europe/Rome",
   "source": "https://www.animeclick.it/calendario-anime",
   "coverageStart": "2026-10-20",
@@ -4712,7 +4712,7 @@
       "title": "Ace of the Diamond act II -Second Season-",
       "episode": "23",
       "platform": "Crunchyroll",
-      "sourceUrl": "https://www.animeclick.it/episodio/430573",
+      "sourceUrl": "https://www.animeclick.it/episodio/430573/un-demone",
       "itemId": null
     },
     {
@@ -4722,7 +4722,7 @@
       "title": "Aoashi Season 2",
       "episode": "11",
       "platform": "Crunchyroll",
-      "sourceUrl": "https://www.animeclick.it/episodio/423014",
+      "sourceUrl": "https://www.animeclick.it/episodio/423014/la-via-dellegoista",
       "itemId": "anime-61603"
     },
     {
@@ -4742,7 +4742,7 @@
       "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
       "episode": "11",
       "platform": "Crunchyroll",
-      "sourceUrl": "https://www.animeclick.it/episodio/430164",
+      "sourceUrl": "https://www.animeclick.it/episodio/430164/attacco-a-sorpresa",
       "itemId": null
     },
     {
@@ -4752,7 +4752,7 @@
       "title": "Uncle's Obsession with Cute Things",
       "episode": "11",
       "platform": "Crunchyroll",
-      "sourceUrl": "https://www.animeclick.it/episodio/428415",
+      "sourceUrl": "https://www.animeclick.it/episodio/428415/il-caporeparto-oji-e-lamico-del-nipote",
       "itemId": null
     },
     {
@@ -4762,7 +4762,7 @@
       "title": "Even Though I'm a Super Timid Noble Girl, I Accepted the Bet From My Cunning Fiancé",
       "episode": "11",
       "platform": "Crunchyroll",
-      "sourceUrl": "https://www.animeclick.it/episodio/428241",
+      "sourceUrl": "https://www.animeclick.it/episodio/428241/trova-la-polvere-magica",
       "itemId": null
     },
     {
@@ -4772,7 +4772,7 @@
       "title": "Full Clearing Another World under a Goddess with Zero Believers",
       "episode": "10",
       "platform": "Crunchyroll",
-      "sourceUrl": "https://www.animeclick.it/episodio/428281",
+      "sourceUrl": "https://www.animeclick.it/episodio/428281/makoto-takatsuki-viene-convocato-alla-capitale",
       "itemId": null
     },
     {
@@ -4782,7 +4782,7 @@
       "title": "Overgeared",
       "episode": "12",
       "platform": "Crunchyroll",
-      "sourceUrl": "https://www.animeclick.it/episodio/428504",
+      "sourceUrl": "https://www.animeclick.it/episodio/428504/satisfy",
       "itemId": null
     },
     {
@@ -4792,7 +4792,7 @@
       "title": "Overgeared",
       "episode": "12",
       "platform": "Crunchyroll [DUB ITA]",
-      "sourceUrl": "https://www.animeclick.it/episodio/428504",
+      "sourceUrl": "https://www.animeclick.it/episodio/428504/satisfy",
       "itemId": null
     },
     {
@@ -4802,7 +4802,7 @@
       "title": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World",
       "episode": "36",
       "platform": "Crunchyroll",
-      "sourceUrl": "https://www.animeclick.it/episodio/429857",
+      "sourceUrl": "https://www.animeclick.it/episodio/429857/ritrovarsi",
       "itemId": "anime-60601"
     },
     {
@@ -4812,7 +4812,7 @@
       "title": "Blue Box",
       "episode": "35",
       "platform": "Netflix",
-      "sourceUrl": "https://www.animeclick.it/episodio/430475",
+      "sourceUrl": "https://www.animeclick.it/episodio/430475/noi-due-da-soli",
       "itemId": null
     },
     {
@@ -4822,7 +4822,7 @@
       "title": "Hotel Inhumans",
       "episode": "2x24",
       "platform": "Crunchyroll",
-      "sourceUrl": "https://www.animeclick.it/episodio/430175",
+      "sourceUrl": "https://www.animeclick.it/episodio/430175/birthday-song-2",
       "itemId": null
     },
     {
@@ -4832,7 +4832,7 @@
       "title": "From Far Away",
       "episode": "11",
       "platform": "Crunchyroll",
-      "sourceUrl": "https://www.animeclick.it/episodio/428269",
+      "sourceUrl": "https://www.animeclick.it/episodio/428269/angoscia",
       "itemId": null
     },
     {
@@ -4842,7 +4842,7 @@
       "title": "Anche il consiglio studentesco cade in fallo!",
       "episode": "10",
       "platform": "Anime Generation",
-      "sourceUrl": "https://www.animeclick.it/episodio/428789/episodio-10",
+      "sourceUrl": "https://www.animeclick.it/episodio/428789/ramen-insieme-a-komaro-il-primo-part-time-di-komaro-i-sentimenti-di-hisako",
       "itemId": null
     },
     {
@@ -4852,7 +4852,7 @@
       "title": "Dragon Ball Super: Beerus",
       "episode": "10",
       "platform": "Crunchyroll, Anime Generation",
-      "sourceUrl": "https://www.animeclick.it/episodio/428228",
+      "sourceUrl": "https://www.animeclick.it/episodio/428228/oro-f",
       "itemId": "anime-63367"
     },
     {
@@ -5764,6 +5764,16 @@
       "platform": "Crunchyroll",
       "sourceUrl": "https://www.animeclick.it/episodio/430575",
       "itemId": null
+    },
+    {
+      "date": "2026-12-27",
+      "time": "10:00",
+      "start": "2026-12-27T10:00:00+01:00",
+      "title": "Aoashi Season 2",
+      "episode": "13",
+      "platform": "Crunchyroll",
+      "sourceUrl": "https://www.animeclick.it/episodio/433944",
+      "itemId": "anime-61603"
     },
     {
       "date": "2026-12-27",
