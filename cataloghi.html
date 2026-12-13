@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Anteprima e Direct | Yume</title>
+<meta name="description" content="L’archivio Yume dei cataloghi Anteprima Panini e Direct J-POP, ordinati per uscita e numero.">
+<link rel="stylesheet" href="style.css?v=20261108-japanese4">
+<link rel="stylesheet" href="yume-cataloghi.css?v=1">
+<script defer src="yume-cataloghi.js?v=1"></script>
+</head>
+<body class="yc-page">
+<a class="yc-skip" href="#archivio">Vai all’archivio</a>
+<header class="yc-header"><a class="yc-brand" href="index.html">Yume</a><nav aria-label="Navigazione"><a href="index.html">Home</a><a href="newsletters.html">Newsletter</a><a href="#archivio" aria-current="page">Cataloghi</a></nav></header>
+<main class="yc-main">
+  <section class="yc-hero" aria-labelledby="yc-title">
+    <p class="yc-kicker">EDICOLA YUME</p>
+    <h1 id="yc-title">Anteprima &amp; Direct</h1>
+    <p>I cataloghi di Panini Comics e J-POP / Edizioni BD, in ordine di uscita. Apri il PDF originale e usa il pulsante di download del lettore per salvarlo sul tuo dispositivo.</p>
+    <div id="yc-latest" class="yc-latest" aria-label="Ultimi numeri"></div>
+  </section>
+  <section id="archivio" class="yc-archive" aria-labelledby="yc-archive-title">
+    <div class="yc-heading"><div><p class="yc-kicker">TUTTI I NUMERI</p><h2 id="yc-archive-title">Archivio cataloghi</h2></div><p id="yc-updated"></p></div>
+    <form class="yc-controls" id="yc-controls" role="search">
+      <label>Cerca<input type="search" id="yc-search" placeholder="Es. Direct 148, 423, novembre 2026"></label>
+      <label>Collana<select id="yc-series"><option value="all">Tutte</option><option value="anteprima">Anteprima</option><option value="direct">Direct</option></select></label>
+      <label>Ordina per<select id="yc-order"><option value="date">Uscita: più recenti</option><option value="number">Numero: decrescente</option><option value="oldest">Uscita: meno recenti</option></select></label>
+      <label class="yc-check"><input id="yc-pdf" type="checkbox"> Solo PDF</label>
+    </form>
+    <p id="yc-status" aria-live="polite">Caricamento dei cataloghi…</p>
+    <div id="yc-list"></div>
+    <button id="yc-more" class="yc-more" type="button" hidden>Mostra altri numeri</button>
+    <noscript><p>Attiva JavaScript per usare l’archivio e i filtri, oppure consulta direttamente le fonti qui sotto.</p></noscript>
+  </section>
+  <footer class="yc-foot"><strong>Fonti:</strong> <a href="https://catalogodirect.com/" target="_blank" rel="noopener noreferrer">CatalogoDirect · Edizioni BD</a>, <a href="https://www.papersera.net/wp/anteprima-panini/" target="_blank" rel="noopener noreferrer">Archivio Anteprima · Papersera</a> e <a href="https://www.mangacomicsmarket.it/page/cataloghi" target="_blank" rel="noopener noreferrer">MangaComicsMarket</a>. L’indice si aggiorna automaticamente; i documenti restano sui siti delle fonti.</footer>
+</main>
+</body>
+</html>

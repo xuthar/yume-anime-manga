@@ -1,0 +1,45 @@
+name: Yume · aggiorna Anteprima e Direct
+on:
+  schedule:
+    - cron: '35 6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: yume-cataloghi
+  cancel-in-progress: false
+jobs:
+  sync:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Controlla le fonti pubbliche e aggiorna l’indice
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          published=false
+          for attempt in 1 2; do
+            git fetch --depth 1 origin main
+            git reset --hard FETCH_HEAD
+            python3 scripts/sync-yume-cataloghi.py
+            if git diff --quiet -- data/yume-cataloghi.json; then
+              echo "Nessun aggiornamento da pubblicare."
+              exit 0
+            fi
+            git add data/yume-cataloghi.json
+            git commit -m "Update public Anteprima and Direct catalog index"
+            if git push origin HEAD:main; then
+              published=true
+              break
+            fi
+          done
+          test "$published" = true
+          gh workflow run yume-pages-manual-deploy.yml --ref main
