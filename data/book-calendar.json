@@ -1,13 +1,21 @@
 {
-  "updatedAt": "2026-12-12T21:59:34.985481+01:00",
+  "updatedAt": "2026-12-13T18:07:45.880224+01:00",
   "timezone": "Europe/Rome",
   "sources": [
+    {
+      "id": "starcomics-novel",
+      "name": "Star Comics · novel IT",
+      "url": "https://www.starcomics.com/testate-fumetti/novel",
+      "language": "IT",
+      "checkedAt": "2026-12-13T18:07:45.880224+01:00",
+      "status": "ok"
+    },
     {
       "id": "animeclick-manga",
       "name": "AnimeClick · manga IT",
       "url": "https://www.animeclick.it/calendario-manga",
       "language": "IT",
-      "checkedAt": "2026-12-12T21:59:34.985481+01:00",
+      "checkedAt": "2026-12-13T18:07:45.880224+01:00",
       "status": "ok"
     },
     {
@@ -15,7 +23,7 @@
       "name": "AnimeClick · novel IT",
       "url": "https://www.animeclick.it/calendario-novel",
       "language": "IT",
-      "checkedAt": "2026-12-12T21:59:34.985481+01:00",
+      "checkedAt": "2026-12-13T18:07:45.880224+01:00",
       "status": "ok"
     },
     {
@@ -24,14 +32,14 @@
       "url": "https://sevenseasentertainment.com/release-dates/",
       "language": "EN",
       "checkedAt": "2026-12-12T21:59:34.985481+01:00",
-      "status": "ok"
+      "status": "error"
     },
     {
       "id": "yen-press",
       "name": "Yen Press · EN",
       "url": "https://yenpress.com/calendar",
       "language": "EN",
-      "checkedAt": "2026-12-12T21:59:34.985481+01:00",
+      "checkedAt": "2026-12-13T18:07:45.880224+01:00",
       "status": "ok"
     },
     {
@@ -39,7 +47,7 @@
       "name": "J-Novel Club · ebook EN",
       "url": "https://j-novel.club/calendar",
       "language": "EN",
-      "checkedAt": "2026-12-12T21:59:34.985481+01:00",
+      "checkedAt": "2026-12-13T18:07:45.880224+01:00",
       "status": "ok"
     }
   ],
@@ -12743,6 +12751,17 @@
       "isbn": "979-8-89765-660-8",
       "url": "https://sevenseasentertainment.com/books/virgin-knight-i-became-the-frontier-lord-in-a-world-ruled-by-women-light-novel-vol-5/",
       "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-02-02",
+      "title": "SOLO LEVELING n. 3 — ROMANZO",
+      "series": "SOLO LEVELING",
+      "publisher": "Star Comics",
+      "language": "IT",
+      "kind": "novel",
+      "edition": "Edizione italiana · data dell’editore",
+      "url": "https://www.starcomics.com/fumetto/solo-leveling-romanzo-3",
+      "sourceId": "starcomics-novel"
     },
     {
       "date": "2027-02-04",
