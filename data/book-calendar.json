@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T21:16:40.909749+01:00",
+  "updatedAt": "2026-12-15T00:16:04.017331+01:00",
   "timezone": "Europe/Rome",
   "sources": [
     {
@@ -7,7 +7,7 @@
       "name": "Star Comics · novel IT",
       "url": "https://www.starcomics.com/testate-fumetti/novel",
       "language": "IT",
-      "checkedAt": "2026-12-13T21:16:40.909749+01:00",
+      "checkedAt": "2026-12-15T00:16:04.017331+01:00",
       "status": "ok"
     },
     {
@@ -15,7 +15,7 @@
       "name": "AnimeClick · manga IT",
       "url": "https://www.animeclick.it/calendario-manga",
       "language": "IT",
-      "checkedAt": "2026-12-13T21:16:40.909749+01:00",
+      "checkedAt": "2026-12-15T00:16:04.017331+01:00",
       "status": "ok"
     },
     {
@@ -23,7 +23,7 @@
       "name": "AnimeClick · novel IT",
       "url": "https://www.animeclick.it/calendario-novel",
       "language": "IT",
-      "checkedAt": "2026-12-13T21:16:40.909749+01:00",
+      "checkedAt": "2026-12-15T00:16:04.017331+01:00",
       "status": "ok"
     },
     {
@@ -31,15 +31,15 @@
       "name": "Seven Seas · EN",
       "url": "https://sevenseasentertainment.com/release-dates/",
       "language": "EN",
-      "checkedAt": "2026-12-12T21:59:34.985481+01:00",
-      "status": "error"
+      "checkedAt": "2026-12-15T00:16:04.017331+01:00",
+      "status": "ok"
     },
     {
       "id": "yen-press",
       "name": "Yen Press · EN",
       "url": "https://yenpress.com/calendar",
       "language": "EN",
-      "checkedAt": "2026-12-13T21:16:40.909749+01:00",
+      "checkedAt": "2026-12-15T00:16:04.017331+01:00",
       "status": "ok"
     },
     {
@@ -47,7 +47,7 @@
       "name": "J-Novel Club · ebook EN",
       "url": "https://j-novel.club/calendar",
       "language": "EN",
-      "checkedAt": "2026-12-13T21:16:40.909749+01:00",
+      "checkedAt": "2026-12-15T00:16:04.017331+01:00",
       "status": "ok"
     }
   ],
@@ -7938,7 +7938,7 @@
       "series": "From Villainess to Healer: Volume 1 (Light Novel)",
       "publisher": "Yen Press / distribuzione Yen Press",
       "language": "EN",
-      "kind": "novel",
+      "kind": "manga",
       "edition": "Edizione EN · formato nella scheda editore",
       "url": "https://yenpress.com/titles/9781718329164-from-villainess-to-healer-volume-1-light-novel",
       "sourceId": "yen-press"
@@ -8230,7 +8230,7 @@
       "series": "Re:ZERO -Starting Life in Another World-, Vol. 30 (light novel)",
       "publisher": "Yen Press / distribuzione Yen Press",
       "language": "EN",
-      "kind": "novel",
+      "kind": "manga",
       "edition": "Edizione EN · formato nella scheda editore",
       "url": "https://yenpress.com/titles/9781975378561-re-starting-life-in-another-world-vol-30-light-novel",
       "sourceId": "yen-press"
@@ -10263,17 +10263,6 @@
     },
     {
       "date": "2026-12-17",
-      "title": "D.Gray-man 8",
-      "series": "D.Gray-man",
-      "publisher": "Panini Comics",
-      "language": "IT",
-      "kind": "manga",
-      "edition": "Edizione italiana",
-      "url": "https://www.animeclick.it/edizione/3113061/d.gray-man",
-      "sourceId": "animeclick-manga"
-    },
-    {
-      "date": "2026-12-17",
       "title": "Dreaming of the Dokkaebi 2",
       "series": "Dreaming of the Dokkaebi",
       "publisher": "Magic Press",
@@ -10406,6 +10395,17 @@
     },
     {
       "date": "2026-12-17",
+      "title": "Saint Seiya - I cavalieri dello zodiaco: Rerise of Poseidon 4",
+      "series": "Saint Seiya - I cavalieri dello zodiaco: Rerise of Poseidon",
+      "publisher": "Panini Comics",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113033/saint-seiya-i-cavalieri-dello-zodiaco-rerise-of-poseidon",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-17",
       "title": "Sakamoto Days Variant 27",
       "series": "Sakamoto Days",
       "publisher": "Panini Comics",
@@ -10490,6 +10490,17 @@
       "kind": "manga",
       "edition": "Edizione italiana",
       "url": "https://www.animeclick.it/edizione/3113063/triage-x",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Twisted-Wonderland - Il manga: Book of Scarabia 2",
+      "series": "Twisted-Wonderland - Il manga: Book of Scarabia",
+      "publisher": "Panini Comics",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113043/twisted-wonderland-il-manga-book-of-scarabia",
       "sourceId": "animeclick-manga"
     },
     {
