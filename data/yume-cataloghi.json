@@ -1,7 +1,16 @@
 {
   "version": 1,
-  "updatedOn": "2026-12-13",
+  "updatedOn": "2026-12-15",
   "entries": [
+    {
+      "series": "anteprima",
+      "number": 424,
+      "released": "2026-12-15",
+      "source": "https://www.mangacomicsmarket.it/catalogo/anteprima/anteprima-424",
+      "format": "online",
+      "provider": "MangaComicsMarket",
+      "view": "https://www.mangacomicsmarket.it/catalogo/anteprima/anteprima-424"
+    },
     {
       "series": "direct",
       "number": 148,
