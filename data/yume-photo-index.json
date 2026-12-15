@@ -1,13 +1,13 @@
 {
   "version": 2,
-  "updated": "2026-12-14T21:03:18.351Z",
+  "updated": "2026-12-15",
   "coverage": {
     "sport": {
-      "photos": 134,
+      "photos": 135,
       "total": 299
     },
     "asia": {
-      "photos": 200,
+      "photos": 211,
       "total": 602
     },
     "japan": {
@@ -3292,6 +3292,29 @@
         "portraitClaimMatches": false,
         "checkedAt": "2026-12-14T21:03:14.383Z"
       }
+    },
+    "濱野まいか": {
+      "name": "濱野 まいか",
+      "file": "20250510-Maika Hamano (cropped - portrait).jpg",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/20250510-Maika_Hamano_(cropped_-_portrait).jpg?width=500",
+      "alternates": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/20250510-Maika_Hamano_(cropped_-_portrait).jpg?width=250",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/20250510-Maika_Hamano_(cropped_-_portrait).jpg"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:20250510-Maika_Hamano_(cropped_-_portrait).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Katie Chan",
+      "credit": "Katie Chan · Wikimedia Commons (file 20250510-Maika Hamano (cropped - portrait).jpg)",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "verified": true,
+      "rightsCheckedAt": "2026-12-15",
+      "identityCheck": {
+        "method": "Manual match of Commons file description and catalog name/group",
+        "context": "Football",
+        "nameMatch": true,
+        "checkedAt": "2026-12-15"
+      },
+      "photoReview": "Commons file page and declared license reviewed; remote image availability not independently tested"
     }
   },
   "asia": {
@@ -7825,6 +7848,259 @@
       },
       "localPhoto": "assets/idols/portraits/835151c1dd454a5b8bbd.webp",
       "localPhotoCheckedAt": "2026-12-05T14:11:47.413579+00:00"
+    },
+    "kr:wendy": {
+      "name": "Wendy",
+      "file": "Red Velvet Wendy 2025-03-20.png",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Red_Velvet_Wendy_2025-03-20.png?width=500",
+      "alternates": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Red_Velvet_Wendy_2025-03-20.png?width=250",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Red_Velvet_Wendy_2025-03-20.png"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Red_Velvet_Wendy_2025-03-20.png",
+      "license": "CC BY 3.0",
+      "author": "K-POPIT 케이팝잇",
+      "credit": "K-POPIT 케이팝잇 · Wikimedia Commons (file Red Velvet Wendy 2025-03-20.png)",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "verified": true,
+      "rightsCheckedAt": "2026-12-15",
+      "identityCheck": {
+        "method": "Manual match of Commons file description and catalog name/group",
+        "context": "Red Velvet",
+        "nameMatch": true,
+        "checkedAt": "2026-12-15"
+      },
+      "photoReview": "Commons file page and declared license reviewed; remote image availability not independently tested"
+    },
+    "kr:irene": {
+      "name": "Irene",
+      "file": "250320 레드벨벳 Irene UGG Photo Call.jpg",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/250320_%EB%A0%88%EB%93%9C%EB%B2%A8%EB%B2%B3_Irene_UGG_Photo_Call.jpg?width=500",
+      "alternates": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/250320_%EB%A0%88%EB%93%9C%EB%B2%A8%EB%B2%B3_Irene_UGG_Photo_Call.jpg?width=250",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/250320_%EB%A0%88%EB%93%9C%EB%B2%A8%EB%B2%B3_Irene_UGG_Photo_Call.jpg"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:250320_%EB%A0%88%EB%93%9C%EB%B2%A8%EB%B2%B3_Irene_UGG_Photo_Call.jpg",
+      "license": "CC BY 3.0",
+      "author": "K-POPIT 케이팝잇",
+      "credit": "K-POPIT 케이팝잇 · Wikimedia Commons (file 250320 레드벨벳 Irene UGG Photo Call.jpg)",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "verified": true,
+      "rightsCheckedAt": "2026-12-15",
+      "identityCheck": {
+        "method": "Manual match of Commons file description and catalog name/group",
+        "context": "Red Velvet",
+        "nameMatch": true,
+        "checkedAt": "2026-12-15"
+      },
+      "photoReview": "Commons file page and declared license reviewed; remote image availability not independently tested"
+    },
+    "kr:joy": {
+      "name": "Joy",
+      "file": "240719 Red Velvet Joy.jpg",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/240719_Red_Velvet_Joy.jpg?width=500",
+      "alternates": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/240719_Red_Velvet_Joy.jpg?width=250",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/240719_Red_Velvet_Joy.jpg"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:240719_Red_Velvet_Joy.jpg",
+      "license": "CC BY 3.0",
+      "author": "K-POPIT 케이팝잇",
+      "credit": "K-POPIT 케이팝잇 · Wikimedia Commons (file 240719 Red Velvet Joy.jpg)",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "verified": true,
+      "rightsCheckedAt": "2026-12-15",
+      "identityCheck": {
+        "method": "Manual match of Commons file description and catalog name/group",
+        "context": "Red Velvet",
+        "nameMatch": true,
+        "checkedAt": "2026-12-15"
+      },
+      "photoReview": "Commons file page and declared license reviewed; remote image availability not independently tested"
+    },
+    "kr:yeri": {
+      "name": "Yeri",
+      "file": "240511 Red Velvet Yeri.jpg",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/240511_Red_Velvet_Yeri.jpg?width=500",
+      "alternates": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/240511_Red_Velvet_Yeri.jpg?width=250",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/240511_Red_Velvet_Yeri.jpg"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:240511_Red_Velvet_Yeri.jpg",
+      "license": "CC BY 3.0",
+      "author": "K-POPIT 케이팝잇",
+      "credit": "K-POPIT 케이팝잇 · Wikimedia Commons (file 240511 Red Velvet Yeri.jpg)",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "verified": true,
+      "rightsCheckedAt": "2026-12-15",
+      "identityCheck": {
+        "method": "Manual match of Commons file description and catalog name/group",
+        "context": "Red Velvet",
+        "nameMatch": true,
+        "checkedAt": "2026-12-15"
+      },
+      "photoReview": "Commons file page and declared license reviewed; remote image availability not independently tested"
+    },
+    "kr:lisa": {
+      "name": "Lisa",
+      "file": "20240314 Lisa Manoban 01.jpg",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/20240314_Lisa_Manoban_01.jpg?width=500",
+      "alternates": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/20240314_Lisa_Manoban_01.jpg?width=250",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/20240314_Lisa_Manoban_01.jpg"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:20240314_Lisa_Manoban_01.jpg",
+      "license": "CC BY 3.0",
+      "author": "K-POPIT 케이팝잇",
+      "credit": "K-POPIT 케이팝잇 · Wikimedia Commons (file 20240314 Lisa Manoban 01.jpg)",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "verified": true,
+      "rightsCheckedAt": "2026-12-15",
+      "identityCheck": {
+        "method": "Manual match of Commons file description and catalog name/group",
+        "context": "BLACKPINK",
+        "nameMatch": true,
+        "checkedAt": "2026-12-15"
+      },
+      "photoReview": "Commons file page and declared license reviewed; remote image availability not independently tested"
+    },
+    "kr:sakura": {
+      "name": "Sakura",
+      "file": "20260110 Le Sserafim's Sakura Miyawaki 01.png",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/20260110_Le_Sserafim's_Sakura_Miyawaki_01.png?width=500",
+      "alternates": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/20260110_Le_Sserafim's_Sakura_Miyawaki_01.png?width=250",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/20260110_Le_Sserafim's_Sakura_Miyawaki_01.png"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:20260110_Le_Sserafim's_Sakura_Miyawaki_01.png",
+      "license": "CC BY 4.0",
+      "author": "K-POPIT 케이팝잇",
+      "credit": "K-POPIT 케이팝잇 · Wikimedia Commons (file 20260110 Le Sserafim's Sakura Miyawaki 01.png)",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "verified": true,
+      "rightsCheckedAt": "2026-12-15",
+      "identityCheck": {
+        "method": "Manual match of Commons file description and catalog name/group",
+        "context": "LE SSERAFIM",
+        "nameMatch": true,
+        "checkedAt": "2026-12-15"
+      },
+      "photoReview": "Commons file page and declared license reviewed; remote image availability not independently tested"
+    },
+    "kr:yunjin": {
+      "name": "Yunjin",
+      "file": "260110 Le Sserafim's Huh Yunjin at GDA 2026 01.jpg",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/260110_Le_Sserafim's_Huh_Yunjin_at_GDA_2026_01.jpg?width=500",
+      "alternates": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/260110_Le_Sserafim's_Huh_Yunjin_at_GDA_2026_01.jpg?width=250",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/260110_Le_Sserafim's_Huh_Yunjin_at_GDA_2026_01.jpg"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:260110_Le_Sserafim's_Huh_Yunjin_at_GDA_2026_01.jpg",
+      "license": "CC BY 4.0",
+      "author": "티비텐",
+      "credit": "티비텐 · Wikimedia Commons (file 260110 Le Sserafim's Huh Yunjin at GDA 2026 01.jpg)",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "verified": true,
+      "rightsCheckedAt": "2026-12-15",
+      "identityCheck": {
+        "method": "Manual match of Commons file description and catalog name/group",
+        "context": "LE SSERAFIM",
+        "nameMatch": true,
+        "checkedAt": "2026-12-15"
+      },
+      "photoReview": "Commons file page and declared license reviewed; remote image availability not independently tested"
+    },
+    "kr:kazuha": {
+      "name": "Kazuha",
+      "file": "26052026 LE SSERAFIM Kazuha - Photocall @ CHANEL Métiers d'art 2.jpg",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/26052026_LE_SSERAFIM_Kazuha_-_Photocall_%40_CHANEL_M%C3%A9tiers_d'art_2.jpg?width=500",
+      "alternates": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/26052026_LE_SSERAFIM_Kazuha_-_Photocall_%40_CHANEL_M%C3%A9tiers_d'art_2.jpg?width=250",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/26052026_LE_SSERAFIM_Kazuha_-_Photocall_%40_CHANEL_M%C3%A9tiers_d'art_2.jpg"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:26052026_LE_SSERAFIM_Kazuha_-_Photocall_%40_CHANEL_M%C3%A9tiers_d'art_2.jpg",
+      "license": "CC BY 4.0",
+      "author": "K-POPIT 케이팝잇",
+      "credit": "K-POPIT 케이팝잇 · Wikimedia Commons (file 26052026 LE SSERAFIM Kazuha - Photocall @ CHANEL Métiers d'art 2.jpg)",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "verified": true,
+      "rightsCheckedAt": "2026-12-15",
+      "identityCheck": {
+        "method": "Manual match of Commons file description and catalog name/group",
+        "context": "LE SSERAFIM",
+        "nameMatch": true,
+        "checkedAt": "2026-12-15"
+      },
+      "photoReview": "Commons file page and declared license reviewed; remote image availability not independently tested"
+    },
+    "in:jonitagandhi": {
+      "name": "Jonita Gandhi",
+      "file": "Jonita44.jpg",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Jonita44.jpg?width=500",
+      "alternates": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Jonita44.jpg?width=250",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Jonita44.jpg"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Jonita44.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Ceremonials",
+      "credit": "Ceremonials · Wikimedia Commons (file Jonita44.jpg)",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "verified": true,
+      "rightsCheckedAt": "2026-12-15",
+      "identityCheck": {
+        "method": "Manual match of Commons file description and catalog name/group",
+        "context": "India Pop",
+        "nameMatch": true,
+        "checkedAt": "2026-12-15"
+      },
+      "photoReview": "Commons file page and declared license reviewed; remote image availability not independently tested"
+    },
+    "my:pennytai": {
+      "name": "Penny Tai",
+      "file": "佛跳牆主唱 戴佩妮 20121202.jpg",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/%E4%BD%9B%E8%B7%B3%E7%89%86%E4%B8%BB%E5%94%B1_%E6%88%B4%E4%BD%A9%E5%A6%AE_20121202.jpg?width=500",
+      "alternates": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/%E4%BD%9B%E8%B7%B3%E7%89%86%E4%B8%BB%E5%94%B1_%E6%88%B4%E4%BD%A9%E5%A6%AE_20121202.jpg?width=250",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/%E4%BD%9B%E8%B7%B3%E7%89%86%E4%B8%BB%E5%94%B1_%E6%88%B4%E4%BD%A9%E5%A6%AE_20121202.jpg"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:%E4%BD%9B%E8%B7%B3%E7%89%86%E4%B8%BB%E5%94%B1_%E6%88%B4%E4%BD%A9%E5%A6%AE_20121202.jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Elsie Lin",
+      "credit": "Elsie Lin · Wikimedia Commons (file 佛跳牆主唱 戴佩妮 20121202.jpg)",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "verified": true,
+      "rightsCheckedAt": "2026-12-15",
+      "identityCheck": {
+        "method": "Manual match of Commons file description and catalog name/group",
+        "context": "Malaysia Pop",
+        "nameMatch": true,
+        "checkedAt": "2026-12-15"
+      },
+      "photoReview": "Commons file page and declared license reviewed; remote image availability not independently tested"
+    },
+    "my:datosrisitinurhaliza": {
+      "name": "Dato Sri Siti Nurhaliza",
+      "file": "Siti Nurhaliza - Konsert Gema Bumantara (Cindai).jpg",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Siti_Nurhaliza_-_Konsert_Gema_Bumantara_(Cindai).jpg?width=500",
+      "alternates": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Siti_Nurhaliza_-_Konsert_Gema_Bumantara_(Cindai).jpg?width=250",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Siti_Nurhaliza_-_Konsert_Gema_Bumantara_(Cindai).jpg"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Siti_Nurhaliza_-_Konsert_Gema_Bumantara_(Cindai).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Syfuel",
+      "credit": "Syfuel · Wikimedia Commons (file Siti Nurhaliza - Konsert Gema Bumantara (Cindai).jpg)",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "verified": true,
+      "rightsCheckedAt": "2026-12-15",
+      "identityCheck": {
+        "method": "Manual match of Commons file description and catalog name/group",
+        "context": "Malaysia Pop",
+        "nameMatch": true,
+        "checkedAt": "2026-12-15"
+      },
+      "photoReview": "Commons file page and declared license reviewed; remote image availability not independently tested"
     }
   },
   "japan": {
@@ -11029,5 +11305,5 @@
       "localPhotoCheckedAt": "2026-12-05T14:11:47.413579+00:00"
     }
   },
-  "notes": "Solo foto con corrispondenza biografica Wikidata e licenza compatibile da Commons/Wikipedia; nessuna foto di repertorio copiata. · 2026-11-08: 29 ritratti esatti Wikimedia Commons per le nuove artiste di 8 paesi; attribuzioni nei link individuali. · 2026-11-08: verifica Young Stars 91 schede e 21 nuove corrispondenze Commons individuali con fonte e licenza. · 2026-11-08: 13 attrici adulte con ritratti individuali Commons e alias giapponesi. · 2026-11-08: 5 fotografie verificate di creator filippine, separate dai profili senza licenza fotografica. · Creator Filippine: immagini individuali di Anne Yatco (CC BY-SA 4.0, John Manard) e Dexie Diaz (verifica licenza tramite Commons). · 2026-11-13: aggiunti 7 ritratti singoli licenziati CC BY-SA 4.0 per CANDY TUNE (Rino Fukuyama, Mizuki Kirihara, Natsu Minami, Nanako Ogawa, Kotomi Tachibana, Shizuka Miyano, Bibian Murakawa), con attribuzione e corrispondenza Wikidata."
+  "notes": "Solo foto con corrispondenza biografica Wikidata e licenza compatibile da Commons/Wikipedia; nessuna foto di repertorio copiata. · 2026-11-08: 29 ritratti esatti Wikimedia Commons per le nuove artiste di 8 paesi; attribuzioni nei link individuali. · 2026-11-08: verifica Young Stars 91 schede e 21 nuove corrispondenze Commons individuali con fonte e licenza. · 2026-11-08: 13 attrici adulte con ritratti individuali Commons e alias giapponesi. · 2026-11-08: 5 fotografie verificate di creator filippine, separate dai profili senza licenza fotografica. · Creator Filippine: immagini individuali di Anne Yatco (CC BY-SA 4.0, John Manard) e Dexie Diaz (verifica licenza tramite Commons). · 2026-11-13: aggiunti 7 ritratti singoli licenziati CC BY-SA 4.0 per CANDY TUNE (Rino Fukuyama, Mizuki Kirihara, Natsu Minami, Nanako Ogawa, Kotomi Tachibana, Shizuka Miyano, Bibian Murakawa), con attribuzione e corrispondenza Wikidata. · 2026-12-15: aggiunti 12 ritratti con verifica manuale della descrizione e della licenza dichiarata su Wikimedia Commons (Red Velvet, BLACKPINK, LE SSERAFIM, India, Malesia, calcio giapponese); nessuna corrispondenza Wikidata automatica dichiarata per questi record."
 }
