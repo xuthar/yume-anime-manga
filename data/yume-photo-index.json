@@ -7,7 +7,7 @@
       "total": 299
     },
     "asia": {
-      "photos": 211,
+      "photos": 218,
       "total": 602
     },
     "japan": {
@@ -8101,6 +8101,165 @@
         "checkedAt": "2026-12-15"
       },
       "photoReview": "Commons file page and declared license reviewed; remote image availability not independently tested"
+    },
+    "kr:asa": {
+      "name": "Asa",
+      "qid": "Q123554438",
+      "file": "Adidas Orchard Ignition Event X Babymonster - Asa 30082026.jpg",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Adidas_Orchard_Ignition_Event_X_Babymonster_-_Asa_30082026.jpg?width=500",
+      "alternates": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Adidas_Orchard_Ignition_Event_X_Babymonster_-_Asa_30082026.jpg?width=250"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Adidas_Orchard_Ignition_Event_X_Babymonster_-_Asa_30082026.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "author": "Asalover2004",
+      "credit": "Own work, 2026-08-30",
+      "verified": true,
+      "rightsCheckedAt": "2026-12-15",
+      "identityCheck": {
+        "method": "Manual match of individual Commons file description and catalog name",
+        "context": "BABYMONSTER",
+        "nameMatch": true,
+        "checkedAt": "2026-12-15"
+      },
+      "photoReview": "Commons file description, author and declared license inspected; no unresolved license review warning seen on selected file page; image loading on Yume not tested"
+    },
+    "vn:phuongly": {
+      "name": "Phương Ly",
+      "qid": "Q66810514",
+      "file": "PHƯƠNG LY - 2020.11.11 - P1 (cropped).png",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/PH%C6%AF%C6%A0NG_LY_-_2020.11.11_-_P1_(cropped).png?width=500",
+      "alternates": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/PH%C6%AF%C6%A0NG_LY_-_2020.11.11_-_P1_(cropped).png?width=250"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:PH%C6%AF%C6%A0NG_LY_-_2020.11.11_-_P1_(cropped).png",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "author": "Van Lang University",
+      "credit": "Existing cropped still, 2020",
+      "verified": true,
+      "rightsCheckedAt": "2026-12-15",
+      "identityCheck": {
+        "method": "Manual match of individual Commons file description and catalog name",
+        "context": "V-Pop",
+        "nameMatch": true,
+        "checkedAt": "2026-12-15"
+      },
+      "photoReview": "Commons file description, author and declared license inspected; no unresolved license review warning seen on selected file page; image loading on Yume not tested"
+    },
+    "vn:miule": {
+      "name": "Miu Lê",
+      "qid": "Q10794232",
+      "file": "MIU LÊ 1.jpg",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/MIU_L%C3%8A_1.jpg?width=500",
+      "alternates": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/MIU_L%C3%8A_1.jpg?width=250"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:MIU_L%C3%8A_1.jpg",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "author": "Galaxy Studio",
+      "credit": "Existing cropped still, 2016; Commons license review 2024-10-10",
+      "verified": true,
+      "rightsCheckedAt": "2026-12-15",
+      "identityCheck": {
+        "method": "Manual match of individual Commons file description and catalog name",
+        "context": "V-Pop",
+        "nameMatch": true,
+        "checkedAt": "2026-12-15"
+      },
+      "photoReview": "Commons file description, author and declared license inspected; no unresolved license review warning seen on selected file page; image loading on Yume not tested"
+    },
+    "vn:baoanh": {
+      "name": "Bảo Anh",
+      "qid": "Q26921028",
+      "file": "Bảo Anh.png",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/B%E1%BA%A3o_Anh.png?width=500",
+      "alternates": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/B%E1%BA%A3o_Anh.png?width=250"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:B%E1%BA%A3o_Anh.png",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "author": "MEOW ENTERTAINMENT",
+      "credit": "Video still, 2023; Commons license review 2026-08-20",
+      "verified": true,
+      "rightsCheckedAt": "2026-12-15",
+      "identityCheck": {
+        "method": "Manual match of individual Commons file description and catalog name",
+        "context": "V-Pop",
+        "nameMatch": true,
+        "checkedAt": "2026-12-15"
+      },
+      "photoReview": "Commons file description, author and declared license inspected; no unresolved license review warning seen on selected file page; image loading on Yume not tested"
+    },
+    "sg:kitchan": {
+      "name": "Kit Chan",
+      "qid": "Q701106",
+      "file": "Kit Chan.jpg",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Kit_Chan.jpg?width=500",
+      "alternates": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Kit_Chan.jpg?width=250"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Kit_Chan.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "author": "Tooteroo",
+      "credit": "Own work, 2022",
+      "verified": true,
+      "rightsCheckedAt": "2026-12-15",
+      "identityCheck": {
+        "method": "Manual match of individual Commons file description and catalog name",
+        "context": "Singapore Pop",
+        "nameMatch": true,
+        "checkedAt": "2026-12-15"
+      },
+      "photoReview": "Commons file description, author and declared license inspected; no unresolved license review warning seen on selected file page; image loading on Yume not tested"
+    },
+    "my:yuna": {
+      "name": "Yuna",
+      "file": "Yuna at Akustik Raya Yuna 20250419 02.jpg",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Yuna_at_Akustik_Raya_Yuna_20250419_02.jpg?width=500",
+      "alternates": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Yuna_at_Akustik_Raya_Yuna_20250419_02.jpg?width=250"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Yuna_at_Akustik_Raya_Yuna_20250419_02.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "Rulwarih",
+      "credit": "Own work, 2025-04-19",
+      "verified": true,
+      "rightsCheckedAt": "2026-12-15",
+      "identityCheck": {
+        "method": "Manual match of individual Commons file description and catalog name",
+        "context": "Malaysia Pop",
+        "nameMatch": true,
+        "checkedAt": "2026-12-15"
+      },
+      "photoReview": "Commons file description, author and declared license inspected; no unresolved license review warning seen on selected file page; image loading on Yume not tested"
+    },
+    "my:zeeavi": {
+      "name": "Zee Avi",
+      "file": "Zee Avi 2009.jpg",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Zee_Avi_2009.jpg?width=500",
+      "alternates": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Zee_Avi_2009.jpg?width=250"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Zee_Avi_2009.jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "author": "PopTech",
+      "credit": "Flickr photograph, 2009; Commons license review 2019-12-03",
+      "verified": true,
+      "rightsCheckedAt": "2026-12-15",
+      "identityCheck": {
+        "method": "Manual match of individual Commons file description and catalog name",
+        "context": "Malaysia Pop",
+        "nameMatch": true,
+        "checkedAt": "2026-12-15"
+      },
+      "photoReview": "Commons file description, author and declared license inspected; no unresolved license review warning seen on selected file page; image loading on Yume not tested"
     }
   },
   "japan": {
@@ -11415,5 +11574,5 @@
       "localPhotoCheckedAt": "2026-12-05T14:11:47.413579+00:00"
     }
   },
-  "notes": "Solo foto con corrispondenza biografica Wikidata e licenza compatibile da Commons/Wikipedia; nessuna foto di repertorio copiata. · 2026-11-08: 29 ritratti esatti Wikimedia Commons per le nuove artiste di 8 paesi; attribuzioni nei link individuali. · 2026-11-08: verifica Young Stars 91 schede e 21 nuove corrispondenze Commons individuali con fonte e licenza. · 2026-11-08: 13 attrici adulte con ritratti individuali Commons e alias giapponesi. · 2026-11-08: 5 fotografie verificate di creator filippine, separate dai profili senza licenza fotografica. · Creator Filippine: immagini individuali di Anne Yatco (CC BY-SA 4.0, John Manard) e Dexie Diaz (verifica licenza tramite Commons). · 2026-11-13: aggiunti 7 ritratti singoli licenziati CC BY-SA 4.0 per CANDY TUNE (Rino Fukuyama, Mizuki Kirihara, Natsu Minami, Nanako Ogawa, Kotomi Tachibana, Shizuka Miyano, Bibian Murakawa), con attribuzione e corrispondenza Wikidata. · 2026-12-15: aggiunti 12 ritratti con verifica manuale della descrizione e della licenza dichiarata su Wikimedia Commons (Red Velvet, BLACKPINK, LE SSERAFIM, India, Malesia, calcio giapponese); nessuna corrispondenza Wikidata automatica dichiarata per questi record. · 2026-12-15: 5 ulteriori foto attribuite per Fashion, attrici e Cosplay, verificate manualmente sulle pagine Commons."
+  "notes": "Solo foto con corrispondenza biografica Wikidata e licenza compatibile da Commons/Wikipedia; nessuna foto di repertorio copiata. · 2026-11-08: 29 ritratti esatti Wikimedia Commons per le nuove artiste di 8 paesi; attribuzioni nei link individuali. · 2026-11-08: verifica Young Stars 91 schede e 21 nuove corrispondenze Commons individuali con fonte e licenza. · 2026-11-08: 13 attrici adulte con ritratti individuali Commons e alias giapponesi. · 2026-11-08: 5 fotografie verificate di creator filippine, separate dai profili senza licenza fotografica. · Creator Filippine: immagini individuali di Anne Yatco (CC BY-SA 4.0, John Manard) e Dexie Diaz (verifica licenza tramite Commons). · 2026-11-13: aggiunti 7 ritratti singoli licenziati CC BY-SA 4.0 per CANDY TUNE (Rino Fukuyama, Mizuki Kirihara, Natsu Minami, Nanako Ogawa, Kotomi Tachibana, Shizuka Miyano, Bibian Murakawa), con attribuzione e corrispondenza Wikidata. · 2026-12-15: aggiunti 12 ritratti con verifica manuale della descrizione e della licenza dichiarata su Wikimedia Commons (Red Velvet, BLACKPINK, LE SSERAFIM, India, Malesia, calcio giapponese); nessuna corrispondenza Wikidata automatica dichiarata per questi record. · 2026-12-15: 5 ulteriori foto attribuite per Fashion, attrici e Cosplay, verificate manualmente sulle pagine Commons. · 2026-12-15: aggiunti 7 ritratti Asia (BABYMONSTER, Vietnam, Singapore e Malesia) dopo controllo delle singole pagine File Commons; escluse immagini con avviso di revisione licenza in sospeso. Nessuna foto esistente sostituita."
 }
