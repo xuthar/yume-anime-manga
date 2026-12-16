@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T02:29:15.893215+01:00",
+  "updatedAt": "2026-12-16T17:16:34.153144+01:00",
   "timezone": "Europe/Rome",
   "sources": [
     {
@@ -7,7 +7,7 @@
       "name": "Star Comics · novel IT",
       "url": "https://www.starcomics.com/testate-fumetti/novel",
       "language": "IT",
-      "checkedAt": "2026-12-16T02:29:15.893215+01:00",
+      "checkedAt": "2026-12-16T17:16:34.153144+01:00",
       "status": "ok"
     },
     {
@@ -15,7 +15,7 @@
       "name": "AnimeClick · manga IT",
       "url": "https://www.animeclick.it/calendario-manga",
       "language": "IT",
-      "checkedAt": "2026-12-16T02:29:15.893215+01:00",
+      "checkedAt": "2026-12-16T17:16:34.153144+01:00",
       "status": "ok"
     },
     {
@@ -23,7 +23,7 @@
       "name": "AnimeClick · novel IT",
       "url": "https://www.animeclick.it/calendario-novel",
       "language": "IT",
-      "checkedAt": "2026-12-16T02:29:15.893215+01:00",
+      "checkedAt": "2026-12-16T17:16:34.153144+01:00",
       "status": "ok"
     },
     {
@@ -31,15 +31,15 @@
       "name": "Seven Seas · EN",
       "url": "https://sevenseasentertainment.com/release-dates/",
       "language": "EN",
-      "checkedAt": "2026-12-15T00:16:04.017331+01:00",
-      "status": "error"
+      "checkedAt": "2026-12-16T17:16:34.153144+01:00",
+      "status": "ok"
     },
     {
       "id": "yen-press",
       "name": "Yen Press · EN",
       "url": "https://yenpress.com/calendar",
       "language": "EN",
-      "checkedAt": "2026-12-16T02:29:15.893215+01:00",
+      "checkedAt": "2026-12-16T17:16:34.153144+01:00",
       "status": "ok"
     },
     {
@@ -47,7 +47,7 @@
       "name": "J-Novel Club · ebook EN",
       "url": "https://j-novel.club/calendar",
       "language": "EN",
-      "checkedAt": "2026-12-16T02:29:15.893215+01:00",
+      "checkedAt": "2026-12-16T17:16:34.153144+01:00",
       "status": "ok"
     }
   ],
@@ -10076,6 +10076,17 @@
     },
     {
       "date": "2026-12-16",
+      "title": "Ginmokusei - Sartoria d'alta moda Box Variant Limited Edition",
+      "series": "Ginmokusei - Sartoria d'alta moda",
+      "publisher": "Mangasenpai",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113418/ginmokusei-sartoria-dalta-moda-box-variant-limited-edition",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-16",
       "title": "Grand Blue 4",
       "series": "Grand Blue",
       "publisher": "JPOP",
@@ -10087,6 +10098,17 @@
     },
     {
       "date": "2026-12-16",
+      "title": "Il ricettario di Maomao",
+      "series": "Il monologo della speziale",
+      "publisher": "Dokusho Edizioni",
+      "language": "IT",
+      "kind": "novel",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113413/il-ricettario-di-maomao",
+      "sourceId": "animeclick-novel"
+    },
+    {
+      "date": "2026-12-16",
       "title": "Inazuma Eleven Go - Nuova edizione 6",
       "series": "Inazuma Eleven GO",
       "publisher": "JPOP",
@@ -10094,6 +10116,28 @@
       "kind": "manga",
       "edition": "Edizione italiana",
       "url": "https://www.animeclick.it/edizione/3112700/inazuma-eleven-go-nuova-edizione",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Le preziose parole tra me e te 6",
+      "series": "Le preziose parole tra me e te",
+      "publisher": "Mangasenpai",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3112685/le-preziose-parole-tra-me-e-te",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Le preziose parole tra me e te 7",
+      "series": "Le preziose parole tra me e te",
+      "publisher": "Mangasenpai",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3112686/le-preziose-parole-tra-me-e-te",
       "sourceId": "animeclick-manga"
     },
     {
@@ -10116,28 +10160,6 @@
       "kind": "manga",
       "edition": "Edizione italiana",
       "url": "https://www.animeclick.it/edizione/3112910/love-in-the-palm-of-his-hand-deluxe",
-      "sourceId": "animeclick-manga"
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Passion 4",
-      "series": "PASSION",
-      "publisher": "Jundo",
-      "language": "IT",
-      "kind": "manga",
-      "edition": "Edizione italiana",
-      "url": "https://www.animeclick.it/edizione/3112664/passion",
-      "sourceId": "animeclick-manga"
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Pigpen 5",
-      "series": "PIGPEN",
-      "publisher": "Jundo",
-      "language": "IT",
-      "kind": "manga",
-      "edition": "Edizione italiana",
-      "url": "https://www.animeclick.it/edizione/3111304/pigpen",
       "sourceId": "animeclick-manga"
     },
     {
@@ -10252,17 +10274,6 @@
     },
     {
       "date": "2026-12-17",
-      "title": "Campfire Cooking 9",
-      "series": "Campfire Cooking",
-      "publisher": "Magic Press",
-      "language": "IT",
-      "kind": "manga",
-      "edition": "Edizione italiana",
-      "url": "https://www.animeclick.it/edizione/3113333/campfire-cooking",
-      "sourceId": "animeclick-manga"
-    },
-    {
-      "date": "2026-12-17",
       "title": "Dreaming of the Dokkaebi 2",
       "series": "Dreaming of the Dokkaebi",
       "publisher": "Magic Press",
@@ -10329,6 +10340,17 @@
     },
     {
       "date": "2026-12-17",
+      "title": "L'Uomo Senza Talento - Nuova Edizione",
+      "series": "L'uomo senza talento",
+      "publisher": "Canicola Edizioni",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3110873/luomo-senza-talento-nuova-edizione",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-17",
       "title": "Lavanderia Minato - Wash my Heart! 7",
       "series": "Lavanderia Minato - Wash my Heart!",
       "publisher": "Panini Comics",
@@ -10347,6 +10369,17 @@
       "kind": "manga",
       "edition": "Edizione italiana",
       "url": "https://www.animeclick.it/edizione/3113025/love-hina-new-edition",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Lycoris of Kemomimi - Solo gli sciocchi vogliono possedere ragazze gatto 1",
+      "series": "Lycoris of Kemomimi - Solo gli sciocchi vogliono possedere ragazze gatto",
+      "publisher": "Magic Press",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113343/lycoris-of-kemomimi-solo-gli-sciocchi-vogliono-possedere-ragazze-gatto",
       "sourceId": "animeclick-manga"
     },
     {
@@ -10446,17 +10479,6 @@
       "kind": "manga",
       "edition": "Edizione italiana",
       "url": "https://www.animeclick.it/edizione/3113330/silent-m%C3%B6bius-complete-edition-tales",
-      "sourceId": "animeclick-manga"
-    },
-    {
-      "date": "2026-12-17",
-      "title": "Solo gli sciocchi vogliono possedere ragazze gatto 1",
-      "series": "Solo gli sciocchi vogliono possedere ragazze gatto",
-      "publisher": "Magic Press",
-      "language": "IT",
-      "kind": "manga",
-      "edition": "Edizione italiana",
-      "url": "https://www.animeclick.it/edizione/3113343/solo-gli-sciocchi-vogliono-possedere-ragazze-gatto",
       "sourceId": "animeclick-manga"
     },
     {
@@ -10579,6 +10601,17 @@
       "edition": "Ebook completo · non prepubblicazione",
       "url": "https://j-novel.club/series/the-diary-of-a-middle-aged-sage-s-carefree-life-in-another-world#volume-12",
       "sourceId": "j-novel-club"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Jyoshikohei - Mecha guerriere d'assalto 3",
+      "series": "Jyoshikohei - Mecha guerriere d'assalto",
+      "publisher": "Xpublishing",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3111909/jyoshikohei-mecha-guerriere-dassalto",
+      "sourceId": "animeclick-manga"
     },
     {
       "date": "2026-12-22",
@@ -10745,6 +10778,149 @@
       "isbn": "979-8-89863-275-5",
       "url": "https://sevenseasentertainment.com/books/young-ladies-dont-play-fighting-games-vol-10/",
       "sourceId": "seven-seas"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "A Star Brighter Than the Sun 6",
+      "series": "A Star Brighter Than the Sun",
+      "publisher": "Dynit",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113311/a-star-brighter-than-the-sun",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "And Then, She Became Mina 2",
+      "series": "And Then, She Became Mina",
+      "publisher": "Dynit",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3112472/and-then-she-became-mina",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "Animal Crossing: New Horizons - Il diario dell'isola deserta 11",
+      "series": "Animal Crossing: New Horizons - Il diario dell'isola deserta",
+      "publisher": "Dynit",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113326/animal-crossing-new-horizons-il-diario-dellisola-deserta",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "Honey Lemon Soda - Sparkling Love Story 9",
+      "series": "Honey Lemon Soda - Sparkling Love Story",
+      "publisher": "Dynit",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113303/honey-lemon-soda-sparkling-love-story",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "Hotel Inhumans 8",
+      "series": "Hotel Inhumans",
+      "publisher": "Dynit",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3112461/hotel-inhumans",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "Nippon Sangoku - I tre regni del Giappone 7",
+      "series": "Nippon Sangoku - I tre regni del Giappone",
+      "publisher": "Dynit",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113325/nippon-sangoku-i-tre-regni-del-giappone",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "Shrink - Dr. Yowai medico psichiatra 14",
+      "series": "Shrink - Dr. Yowai medico psichiatra",
+      "publisher": "Dynit",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113327/shrink-dr.-yowai-medico-psichiatra",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "Soul Reviver South 2",
+      "series": "Soul Reviver South",
+      "publisher": "Dynit",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3112480/soul-reviver-south",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "Stella Next To Me 1",
+      "series": "Stella Next to Me",
+      "publisher": "Dynit",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113322/stella-next-to-me",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "Stella Next To Me Variant 1",
+      "series": "Stella Next to Me",
+      "publisher": "Dynit",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113323/stella-next-to-me-variant",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "The Isekai Editor Box",
+      "series": "The Isekai Editor",
+      "publisher": "Dynit",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113300/the-isekai-editor-box",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "You and I are Polar Opposites Box 1",
+      "series": "You and I are Polar Opposites",
+      "publisher": "Dynit",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113301/you-and-i-are-polar-opposites-box",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "You and I are Polar Opposites Box 2",
+      "series": "You and I are Polar Opposites",
+      "publisher": "Dynit",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113302/you-and-i-are-polar-opposites-box",
+      "sourceId": "animeclick-manga"
     },
     {
       "date": "2026-12-23",
@@ -11009,6 +11185,17 @@
       "kind": "manga",
       "edition": "Edizione italiana",
       "url": "https://www.animeclick.it/edizione/3113030/avengers-lascesa-di-red-ronin-variant-edition",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Campfire Cooking 9",
+      "series": "Campfire Cooking",
+      "publisher": "Magic Press",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113333/campfire-cooking",
       "sourceId": "animeclick-manga"
     },
     {
@@ -11948,18 +12135,6 @@
     },
     {
       "date": "2027-01-19",
-      "title": "And They Were Roommates…!",
-      "series": "And They Were Roommates…!",
-      "publisher": "Seven Seas",
-      "language": "EN",
-      "kind": "manga",
-      "edition": "Cartaceo · mercato anglofono",
-      "isbn": "979-8-89863-699-9",
-      "url": "https://sevenseasentertainment.com/books/and-they-were-roommates/",
-      "sourceId": "seven-seas"
-    },
-    {
-      "date": "2027-01-19",
       "title": "Beacon of Light in the Dark Sea (Novel) Vol. 3",
       "series": "Beacon of Light in the Dark Sea (Novel) Vol. 3",
       "publisher": "Seven Seas",
@@ -12212,18 +12387,6 @@
     },
     {
       "date": "2027-01-19",
-      "title": "The Tomorrow I Want to See with Kako: A Time-Loop Romantic Comedy Vol. 1",
-      "series": "The Tomorrow I Want to See with Kako: A Time-Loop Romantic Comedy Vol. 1",
-      "publisher": "Seven Seas",
-      "language": "EN",
-      "kind": "manga",
-      "edition": "Cartaceo · mercato anglofono",
-      "isbn": "979-8-90209-107-3",
-      "url": "https://sevenseasentertainment.com/books/the-tomorrow-i-want-to-see-with-kako-a-time-loop-romantic-comedy-vol-1/",
-      "sourceId": "seven-seas"
-    },
-    {
-      "date": "2027-01-19",
       "title": "The Weakest Tamer Began a Journey to Pick Up Trash (Light Novel) Vol. 14",
       "series": "The Weakest Tamer Began a Journey to Pick Up Trash (Light Novel) Vol. 14",
       "publisher": "Seven Seas",
@@ -12304,6 +12467,18 @@
       "edition": "Cartaceo · mercato anglofono",
       "isbn": "979-8-89561-348-1",
       "url": "https://sevenseasentertainment.com/books/a-suitable-fetish-vol-8/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-01-26",
+      "title": "And They Were Roommates…!",
+      "series": "And They Were Roommates…!",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89863-699-9",
+      "url": "https://sevenseasentertainment.com/books/and-they-were-roommates/",
       "sourceId": "seven-seas"
     },
     {
@@ -12544,6 +12719,18 @@
       "edition": "Cartaceo · mercato anglofono",
       "isbn": "979-8-89863-547-3",
       "url": "https://sevenseasentertainment.com/books/the-one-eyed-one-armed-one-legged-sorcerer-manga-vol-1/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-01-26",
+      "title": "The Tomorrow I Want to See with Kako: A Time-Loop Romantic Comedy Vol. 1",
+      "series": "The Tomorrow I Want to See with Kako: A Time-Loop Romantic Comedy Vol. 1",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-90209-107-3",
+      "url": "https://sevenseasentertainment.com/books/the-tomorrow-i-want-to-see-with-kako-a-time-loop-romantic-comedy-vol-1/",
       "sourceId": "seven-seas"
     },
     {
@@ -16735,6 +16922,42 @@
     },
     {
       "date": "2027-06-15",
+      "title": "Aharen-san is Indecipherable (Omnibus) Vol. 9-10",
+      "series": "Aharen-san is Indecipherable (Omnibus) Vol. 9-10",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89765-587-8",
+      "url": "https://sevenseasentertainment.com/books/aharen-san-is-indecipherable-omnibus-vol-9-10/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-15",
+      "title": "Arifureta: From Commonplace to World’s Strongest (Manga) Vol. 17",
+      "series": "Arifureta: From Commonplace to World’s Strongest (Manga) Vol. 17",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89863-901-3",
+      "url": "https://sevenseasentertainment.com/books/arifureta-from-commonplace-to-worlds-strongest-manga-vol-17/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-15",
+      "title": "Betrayed by the Hero, I Formed a MILF Party with His Mom! (Manga) Vol. 7",
+      "series": "Betrayed by the Hero, I Formed a MILF Party with His Mom! (Manga) Vol. 7",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89863-466-7",
+      "url": "https://sevenseasentertainment.com/books/betrayed-by-the-hero-i-formed-a-milf-party-with-his-mom-manga-vol-7/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-15",
       "title": "Legend of Metempsychosis (Novel) Vol. 1",
       "series": "Legend of Metempsychosis (Novel) Vol. 1",
       "publisher": "Seven Seas",
@@ -16743,6 +16966,222 @@
       "edition": "Cartaceo · mercato anglofono",
       "isbn": "979-8-90209-680-1",
       "url": "https://sevenseasentertainment.com/books/legend-of-metempsychosis-novel-vol-1/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-15",
+      "title": "Let’s Run an Inn on Dungeon Island! (In a World Ruled by Women) (Omnibus) Vol. 7-8",
+      "series": "Let’s Run an Inn on Dungeon Island! (In a World Ruled by Women) (Omnibus) Vol. 7-8",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89863-078-2",
+      "url": "https://sevenseasentertainment.com/books/lets-run-an-inn-on-dungeon-island-in-a-world-ruled-by-women-omnibus-vol-7-8/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-15",
+      "title": "Lilia’s Pregnancy Spells the World’s End Vol. 5",
+      "series": "Lilia’s Pregnancy Spells the World’s End Vol. 5",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89765-619-6",
+      "url": "https://sevenseasentertainment.com/books/lilias-pregnancy-spells-the-worlds-end-vol-5/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-15",
+      "title": "Look Up at Me: Deng Ni Yang Wang (Novel) Vol. 2",
+      "series": "Look Up at Me: Deng Ni Yang Wang (Novel) Vol. 2",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-90209-112-7",
+      "url": "https://sevenseasentertainment.com/books/look-up-at-me-deng-ni-yang-wang-novel-vol-2/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-15",
+      "title": "My Dear Detective: Mitsuko’s Case Files Vol. 9",
+      "series": "My Dear Detective: Mitsuko’s Case Files Vol. 9",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89863-595-4",
+      "url": "https://sevenseasentertainment.com/books/my-dear-detective-mitsukos-case-files-vol-9/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-15",
+      "title": "Reluctant Space Commander: From Death Wish to Galactic Hero! (Manga) Vol. 3",
+      "series": "Reluctant Space Commander: From Death Wish to Galactic Hero! (Manga) Vol. 3",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-90209-018-2",
+      "url": "https://sevenseasentertainment.com/books/reluctant-space-commander-from-death-wish-to-galactic-hero-manga-vol-3/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-15",
+      "title": "Tease Me Harder: A Sweet and Kinky Romance Vol. 6",
+      "series": "Tease Me Harder: A Sweet and Kinky Romance Vol. 6",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89765-644-8",
+      "url": "https://sevenseasentertainment.com/books/tease-me-harder-a-sweet-and-kinky-romance-vol-6/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-15",
+      "title": "The Lord-Magear’s Apprentice Vol. 4",
+      "series": "The Lord-Magear’s Apprentice Vol. 4",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89863-307-3",
+      "url": "https://sevenseasentertainment.com/books/the-lord-magears-apprentice-vol-4/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-15",
+      "title": "The Prince’s Body Pillow Vol. 3",
+      "series": "The Prince’s Body Pillow Vol. 3",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89863-410-0",
+      "url": "https://sevenseasentertainment.com/books/the-princes-body-pillow-vol-3/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-15",
+      "title": "Uesugi-kun Wants to Quit Being a Girl Vol. 4",
+      "series": "Uesugi-kun Wants to Quit Being a Girl Vol. 4",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-90209-077-9",
+      "url": "https://sevenseasentertainment.com/books/uesugi-kun-wants-to-quit-being-a-girl-vol-4/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-15",
+      "title": "When a Clueless First-Person Shooter Player Falls into Another World (Manga) Vol. 5",
+      "series": "When a Clueless First-Person Shooter Player Falls into Another World (Manga) Vol. 5",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89765-662-2",
+      "url": "https://sevenseasentertainment.com/books/when-a-clueless-first-person-shooter-player-falls-into-another-world-manga-vol-5/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-15",
+      "title": "Witch and Mercenary (Manga) Vol. 2",
+      "series": "Witch and Mercenary (Manga) Vol. 2",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-90568-237-7",
+      "url": "https://sevenseasentertainment.com/books/witch-and-mercenary-manga-vol-2/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-17",
+      "title": "My House Cat Became the World’s Strongest?! (Light Novel) Vol. 1 [Ebook]",
+      "series": "My House Cat Became the World’s Strongest?! (Light Novel) Vol. 1 [Ebook]",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "N/A",
+      "url": "https://sevenseasentertainment.com/books/my-house-cat-became-the-worlds-strongest-light-novel-vol-1-ebook/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-17",
+      "title": "The Greatest Wolf of My Life Vol. 4 [Ebook]",
+      "series": "The Greatest Wolf of My Life Vol. 4 [Ebook]",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "",
+      "url": "https://sevenseasentertainment.com/books/the-greatest-wolf-of-my-life-vol-4-ebook/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-22",
+      "title": "Dear Sister, I’ve Become a Blessed Maiden Vol. 4",
+      "series": "Dear Sister, I’ve Become a Blessed Maiden Vol. 4",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89863-915-0",
+      "url": "https://sevenseasentertainment.com/books/dear-sister-ive-become-a-blessed-maiden-vol-4/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-22",
+      "title": "Get Married So I Can Curse Your Firstborn and Finally Be Free! Vol. 4",
+      "series": "Get Married So I Can Curse Your Firstborn and Finally Be Free! Vol. 4",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89863-927-3",
+      "url": "https://sevenseasentertainment.com/books/get-married-so-i-can-curse-your-firstborn-and-finally-be-free-vol-4/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-22",
+      "title": "Machimaho: I Messed Up and Made the Wrong Person Into a Magical Girl! Vol. 14",
+      "series": "Machimaho: I Messed Up and Made the Wrong Person Into a Magical Girl! Vol. 14",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89863-201-4",
+      "url": "https://sevenseasentertainment.com/books/machimaho-i-messed-up-and-made-the-wrong-person-into-a-magical-girl-vol-14/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-22",
+      "title": "Too Many Losing Heroines! (Manga) Vol. 6",
+      "series": "Too Many Losing Heroines! (Manga) Vol. 6",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89863-265-6",
+      "url": "https://sevenseasentertainment.com/books/too-many-losing-heroines-manga-vol-6/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-22",
+      "title": "We, Pitiful Yet Beloved",
+      "series": "We, Pitiful Yet Beloved",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-90209-529-3",
+      "url": "https://sevenseasentertainment.com/books/we-pitiful-yet-beloved/",
       "sourceId": "seven-seas"
     }
   ]
