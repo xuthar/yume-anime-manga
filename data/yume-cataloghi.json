@@ -1,15 +1,16 @@
 {
   "version": 1,
-  "updatedOn": "2026-12-15",
+  "updatedOn": "2026-12-16",
   "entries": [
     {
       "series": "anteprima",
       "number": 424,
       "released": "2026-12-15",
       "source": "https://www.mangacomicsmarket.it/catalogo/anteprima/anteprima-424",
-      "format": "online",
+      "format": "pdf",
       "provider": "MangaComicsMarket",
-      "view": "https://www.mangacomicsmarket.it/catalogo/anteprima/anteprima-424"
+      "view": "https://www.mangacomicsmarket.it/catalogo/anteprima/anteprima-424",
+      "pdf": "https://engine.mangacomicsmarket.it/media/uploads/wysiwyg/ANTEPRIMA-424-PANINI_con_link.pdf"
     },
     {
       "series": "direct",
@@ -66,8 +67,7 @@
       "pdf": "https://www.papersera.net/wp/wp-content/uploads/2026/09/SETTEMBRE-421.pdf",
       "source": "https://www.papersera.net/wp/anteprima-panini/",
       "format": "pdf",
-      "provider": "Papersera",
-      "view": "https://www.mangacomicsmarket.it/catalogo/anteprima/anteprima-421"
+      "provider": "Papersera"
     },
     {
       "series": "direct",
