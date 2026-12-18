@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T12:52:47.747053+01:00",
+  "updatedAt": "2026-12-18T12:34:18.278333+01:00",
   "timezone": "Europe/Rome",
   "sources": [
     {
@@ -7,7 +7,7 @@
       "name": "Star Comics · novel IT",
       "url": "https://www.starcomics.com/testate-fumetti/novel",
       "language": "IT",
-      "checkedAt": "2026-12-17T12:52:47.747053+01:00",
+      "checkedAt": "2026-12-18T12:34:18.278333+01:00",
       "status": "ok"
     },
     {
@@ -15,7 +15,7 @@
       "name": "AnimeClick · manga IT",
       "url": "https://www.animeclick.it/calendario-manga",
       "language": "IT",
-      "checkedAt": "2026-12-17T12:52:47.747053+01:00",
+      "checkedAt": "2026-12-18T12:34:18.278333+01:00",
       "status": "ok"
     },
     {
@@ -23,7 +23,7 @@
       "name": "AnimeClick · novel IT",
       "url": "https://www.animeclick.it/calendario-novel",
       "language": "IT",
-      "checkedAt": "2026-12-17T12:52:47.747053+01:00",
+      "checkedAt": "2026-12-18T12:34:18.278333+01:00",
       "status": "ok"
     },
     {
@@ -31,7 +31,7 @@
       "name": "Seven Seas · EN",
       "url": "https://sevenseasentertainment.com/release-dates/",
       "language": "EN",
-      "checkedAt": "2026-12-17T12:52:47.747053+01:00",
+      "checkedAt": "2026-12-18T12:34:18.278333+01:00",
       "status": "ok"
     },
     {
@@ -39,7 +39,7 @@
       "name": "Yen Press · EN",
       "url": "https://yenpress.com/calendar",
       "language": "EN",
-      "checkedAt": "2026-12-17T12:52:47.747053+01:00",
+      "checkedAt": "2026-12-18T12:34:18.278333+01:00",
       "status": "ok"
     },
     {
@@ -47,7 +47,7 @@
       "name": "J-Novel Club · ebook EN",
       "url": "https://j-novel.club/calendar",
       "language": "EN",
-      "checkedAt": "2026-12-17T12:52:47.747053+01:00",
+      "checkedAt": "2026-12-18T12:34:18.278333+01:00",
       "status": "ok"
     }
   ],
@@ -11629,6 +11629,28 @@
       "sourceId": "j-novel-club"
     },
     {
+      "date": "2027-01-04",
+      "title": "Black Summoner: Volume 23",
+      "series": "Black Summoner",
+      "publisher": "J-Novel Club",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Ebook completo · non prepubblicazione",
+      "url": "https://j-novel.club/series/black-summoner#volume-23",
+      "sourceId": "j-novel-club"
+    },
+    {
+      "date": "2027-01-04",
+      "title": "Flung into a New World? Time to Lift the 200-Year Curse! Volume 6",
+      "series": "Flung into a New World? Time to Lift the 200-Year Curse!",
+      "publisher": "J-Novel Club",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Ebook completo · non prepubblicazione",
+      "url": "https://j-novel.club/series/flung-into-a-new-world-time-to-lift-the-200-year-curse#volume-6",
+      "sourceId": "j-novel-club"
+    },
+    {
       "date": "2027-01-05",
       "title": "A Quirky Girl Is Inviting Me to Bed Vol. 1",
       "series": "A Quirky Girl Is Inviting Me to Bed Vol. 1",
@@ -11831,6 +11853,17 @@
       "isbn": "979-8-89863-098-0",
       "url": "https://sevenseasentertainment.com/books/the-obsessed-mage-and-his-beloved-statue-bride-she-cannot-resist-his-seductive-voice-manga-vol-2/",
       "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-01-05",
+      "title": "You Were Experienced, I Was Not: Our Dating Story 10th Date",
+      "series": "You Were Experienced, I Was Not: Our Dating Story",
+      "publisher": "J-Novel Club",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Ebook completo · non prepubblicazione",
+      "url": "https://j-novel.club/series/you-were-experienced-i-was-not-our-dating-story#volume-10",
+      "sourceId": "j-novel-club"
     },
     {
       "date": "2027-01-07",
@@ -17169,6 +17202,54 @@
       "edition": "Cartaceo · mercato anglofono",
       "isbn": "979-8-89863-201-4",
       "url": "https://sevenseasentertainment.com/books/machimaho-i-messed-up-and-made-the-wrong-person-into-a-magical-girl-vol-14/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-22",
+      "title": "Makina-san’s a Love Bot?! Vol. 6",
+      "series": "Makina-san’s a Love Bot?! Vol. 6",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89863-977-8",
+      "url": "https://sevenseasentertainment.com/books/makina-sans-a-love-bot-vol-6/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-22",
+      "title": "Secret Rites with the Holy Maidens Vol. 3",
+      "series": "Secret Rites with the Holy Maidens Vol. 3",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89863-403-2",
+      "url": "https://sevenseasentertainment.com/books/secret-rites-with-the-holy-maidens-vol-3/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-22",
+      "title": "The 100 Girlfriends Who Really, Really, Really, Really, Really Love You Vol. 22",
+      "series": "The 100 Girlfriends Who Really, Really, Really, Really, Really Love You Vol. 22",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89765-646-2",
+      "url": "https://sevenseasentertainment.com/books/the-100-girlfriends-who-really-really-really-really-really-love-you-vol-22/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-22",
+      "title": "The Invisible Man and His Soon-to-Be Wife Vol. 9",
+      "series": "The Invisible Man and His Soon-to-Be Wife Vol. 9",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-90209-048-9",
+      "url": "https://sevenseasentertainment.com/books/the-invisible-man-and-his-soon-to-be-wife-vol-9/",
       "sourceId": "seven-seas"
     },
     {
