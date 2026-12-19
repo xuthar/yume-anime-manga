@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T12:34:18.278333+01:00",
+  "updatedAt": "2026-12-19T11:57:55.760165+01:00",
   "timezone": "Europe/Rome",
   "sources": [
     {
@@ -7,7 +7,7 @@
       "name": "Star Comics · novel IT",
       "url": "https://www.starcomics.com/testate-fumetti/novel",
       "language": "IT",
-      "checkedAt": "2026-12-18T12:34:18.278333+01:00",
+      "checkedAt": "2026-12-19T11:57:55.760165+01:00",
       "status": "ok"
     },
     {
@@ -15,7 +15,7 @@
       "name": "AnimeClick · manga IT",
       "url": "https://www.animeclick.it/calendario-manga",
       "language": "IT",
-      "checkedAt": "2026-12-18T12:34:18.278333+01:00",
+      "checkedAt": "2026-12-19T11:57:55.760165+01:00",
       "status": "ok"
     },
     {
@@ -23,7 +23,7 @@
       "name": "AnimeClick · novel IT",
       "url": "https://www.animeclick.it/calendario-novel",
       "language": "IT",
-      "checkedAt": "2026-12-18T12:34:18.278333+01:00",
+      "checkedAt": "2026-12-19T11:57:55.760165+01:00",
       "status": "ok"
     },
     {
@@ -31,7 +31,7 @@
       "name": "Seven Seas · EN",
       "url": "https://sevenseasentertainment.com/release-dates/",
       "language": "EN",
-      "checkedAt": "2026-12-18T12:34:18.278333+01:00",
+      "checkedAt": "2026-12-19T11:57:55.760165+01:00",
       "status": "ok"
     },
     {
@@ -39,7 +39,7 @@
       "name": "Yen Press · EN",
       "url": "https://yenpress.com/calendar",
       "language": "EN",
-      "checkedAt": "2026-12-18T12:34:18.278333+01:00",
+      "checkedAt": "2026-12-19T11:57:55.760165+01:00",
       "status": "ok"
     },
     {
@@ -47,7 +47,7 @@
       "name": "J-Novel Club · ebook EN",
       "url": "https://j-novel.club/calendar",
       "language": "EN",
-      "checkedAt": "2026-12-18T12:34:18.278333+01:00",
+      "checkedAt": "2026-12-19T11:57:55.760165+01:00",
       "status": "ok"
     }
   ],
@@ -10560,6 +10560,39 @@
     },
     {
       "date": "2026-12-18",
+      "title": "The Ryuo's Work Is Never Done! Volume 16",
+      "series": "The Ryuo’s Work Is Never Done!",
+      "publisher": "J-Novel Club",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Ebook completo · non prepubblicazione",
+      "url": "https://j-novel.club/series/the-ryuo-s-work-is-never-done#volume-16",
+      "sourceId": "j-novel-club"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "The Ryuo's Work Is Never Done! Volume 17",
+      "series": "The Ryuo’s Work Is Never Done!",
+      "publisher": "J-Novel Club",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Ebook completo · non prepubblicazione",
+      "url": "https://j-novel.club/series/the-ryuo-s-work-is-never-done#volume-17",
+      "sourceId": "j-novel-club"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "The Ryuo's Work Is Never Done! Volume 18",
+      "series": "The Ryuo’s Work Is Never Done!",
+      "publisher": "J-Novel Club",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Ebook completo · non prepubblicazione",
+      "url": "https://j-novel.club/series/the-ryuo-s-work-is-never-done#volume-18",
+      "sourceId": "j-novel-club"
+    },
+    {
+      "date": "2026-12-18",
       "title": "I diari della speziale - Primo compendio Box",
       "series": "I diari della speziale",
       "publisher": "JPOP",
@@ -10836,6 +10869,17 @@
     },
     {
       "date": "2026-12-22",
+      "title": "Il diario della strega 3",
+      "series": "Il diario della strega",
+      "publisher": "Toshokan",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3111266/il-diario-della-strega",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-22",
       "title": "Nippon Sangoku - I tre regni del Giappone 7",
       "series": "Nippon Sangoku - I tre regni del Giappone",
       "publisher": "Dynit",
@@ -10898,6 +10942,17 @@
       "kind": "manga",
       "edition": "Edizione italiana",
       "url": "https://www.animeclick.it/edizione/3113300/the-isekai-editor-box",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "Un incontro casuale 4",
+      "series": "Un incontro casuale",
+      "publisher": "Toshokan",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3111268/un-incontro-casuale",
       "sourceId": "animeclick-manga"
     },
     {
@@ -11254,6 +11309,28 @@
       "sourceId": "animeclick-manga"
     },
     {
+      "date": "2026-12-24",
+      "title": "Naruto Color New Edition 27",
+      "series": "Naruto",
+      "publisher": "Panini Comics",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113040/naruto-color-new-edition",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Trinity Seven - L'accademia delle sette streghe 34",
+      "series": "Trinity Seven - L'accademia delle sette streghe",
+      "publisher": "Panini Comics",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113065/trinity-seven-laccademia-delle-sette-streghe",
+      "sourceId": "animeclick-manga"
+    },
+    {
       "date": "2026-12-28",
       "title": "Looks like a Job for a Maid! The Tales of a Dismissed Supermaid: Volume 5",
       "series": "Looks like a Job for a Maid! The Tales of a Dismissed Supermaid",
@@ -11452,28 +11529,6 @@
       "sourceId": "yen-press"
     },
     {
-      "date": "2026-12-29",
-      "title": "Il diario della strega 3",
-      "series": "Il diario della strega",
-      "publisher": "Toshokan",
-      "language": "IT",
-      "kind": "manga",
-      "edition": "Edizione italiana",
-      "url": "https://www.animeclick.it/edizione/3111266/il-diario-della-strega",
-      "sourceId": "animeclick-manga"
-    },
-    {
-      "date": "2026-12-29",
-      "title": "Un incontro casuale 4",
-      "series": "Un incontro casuale",
-      "publisher": "Toshokan",
-      "language": "IT",
-      "kind": "manga",
-      "edition": "Edizione italiana",
-      "url": "https://www.animeclick.it/edizione/3111268/un-incontro-casuale",
-      "sourceId": "animeclick-manga"
-    },
-    {
       "date": "2026-12-30",
       "title": "Finding Avalon: The Quest of a Chaosbringer Volume 7",
       "series": "Finding Avalon: The Quest of a Chaosbringer",
@@ -11605,17 +11660,6 @@
       "isbn": "",
       "url": "https://sevenseasentertainment.com/books/the-berserker-npc-unknowingly-destroys-the-world-light-novel-vol-1-ebook/",
       "sourceId": "seven-seas"
-    },
-    {
-      "date": "2026-12-31",
-      "title": "Naruto Color New Edition 27",
-      "series": "Naruto",
-      "publisher": "Panini Comics",
-      "language": "IT",
-      "kind": "manga",
-      "edition": "Edizione italiana",
-      "url": "https://www.animeclick.it/edizione/3113040/naruto-color-new-edition",
-      "sourceId": "animeclick-manga"
     },
     {
       "date": "2027-01-01",
@@ -11863,6 +11907,17 @@
       "kind": "novel",
       "edition": "Ebook completo · non prepubblicazione",
       "url": "https://j-novel.club/series/you-were-experienced-i-was-not-our-dating-story#volume-10",
+      "sourceId": "j-novel-club"
+    },
+    {
+      "date": "2027-01-06",
+      "title": "This Alluring Dark Elf Has the Heart of a Middle-Aged Man! (Manga) Volume 4",
+      "series": "This Alluring Dark Elf Has the Heart of a Middle-Aged Man! (Manga)",
+      "publisher": "J-Novel Club",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Ebook completo · non prepubblicazione",
+      "url": "https://j-novel.club/series/this-alluring-dark-elf-has-the-heart-of-a-middle-aged-man-manga#volume-4",
       "sourceId": "j-novel-club"
     },
     {
