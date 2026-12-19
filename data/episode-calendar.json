@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T11:33:03.953327+01:00",
+  "updatedAt": "2026-12-19T11:02:32.331101+01:00",
   "timezone": "Europe/Rome",
   "source": "https://www.animeclick.it/calendario-anime",
   "coverageStart": "2026-10-20",
@@ -5212,7 +5212,7 @@
       "title": "Keroro☆",
       "episode": "12",
       "platform": "Crunchyroll",
-      "sourceUrl": "https://www.animeclick.it/episodio/428455",
+      "sourceUrl": "https://www.animeclick.it/episodio/428455/ah-lamore-ma-che-cosa-significa-gli-abitanti-delle-stelle",
       "itemId": null
     },
     {
@@ -5273,6 +5273,16 @@
       "episode": "12",
       "platform": "Crunchyroll",
       "sourceUrl": "https://www.animeclick.it/episodio/428802",
+      "itemId": null
+    },
+    {
+      "date": "2026-12-19",
+      "time": "17:30",
+      "start": "2026-12-19T17:30:00+01:00",
+      "title": "Magical Explorer",
+      "episode": "13",
+      "platform": "Crunchyroll",
+      "sourceUrl": "https://www.animeclick.it/episodio/430555",
       "itemId": null
     },
     {
