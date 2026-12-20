@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T11:57:55.760165+01:00",
+  "updatedAt": "2026-12-20T12:05:16.828982+01:00",
   "timezone": "Europe/Rome",
   "sources": [
     {
@@ -7,7 +7,7 @@
       "name": "Star Comics · novel IT",
       "url": "https://www.starcomics.com/testate-fumetti/novel",
       "language": "IT",
-      "checkedAt": "2026-12-19T11:57:55.760165+01:00",
+      "checkedAt": "2026-12-20T12:05:16.828982+01:00",
       "status": "ok"
     },
     {
@@ -15,7 +15,7 @@
       "name": "AnimeClick · manga IT",
       "url": "https://www.animeclick.it/calendario-manga",
       "language": "IT",
-      "checkedAt": "2026-12-19T11:57:55.760165+01:00",
+      "checkedAt": "2026-12-20T12:05:16.828982+01:00",
       "status": "ok"
     },
     {
@@ -23,7 +23,7 @@
       "name": "AnimeClick · novel IT",
       "url": "https://www.animeclick.it/calendario-novel",
       "language": "IT",
-      "checkedAt": "2026-12-19T11:57:55.760165+01:00",
+      "checkedAt": "2026-12-20T12:05:16.828982+01:00",
       "status": "ok"
     },
     {
@@ -32,14 +32,14 @@
       "url": "https://sevenseasentertainment.com/release-dates/",
       "language": "EN",
       "checkedAt": "2026-12-19T11:57:55.760165+01:00",
-      "status": "ok"
+      "status": "error"
     },
     {
       "id": "yen-press",
       "name": "Yen Press · EN",
       "url": "https://yenpress.com/calendar",
       "language": "EN",
-      "checkedAt": "2026-12-19T11:57:55.760165+01:00",
+      "checkedAt": "2026-12-20T12:05:16.828982+01:00",
       "status": "ok"
     },
     {
@@ -47,7 +47,7 @@
       "name": "J-Novel Club · ebook EN",
       "url": "https://j-novel.club/calendar",
       "language": "EN",
-      "checkedAt": "2026-12-19T11:57:55.760165+01:00",
+      "checkedAt": "2026-12-20T12:05:16.828982+01:00",
       "status": "ok"
     }
   ],
@@ -11321,6 +11321,17 @@
     },
     {
       "date": "2026-12-24",
+      "title": "Silent Möbius Complete Edition – Tales 14",
+      "series": "Silent Möbius Tales",
+      "publisher": "Magic Press",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113330/silent-m%C3%B6bius-complete-edition-tales",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-24",
       "title": "Trinity Seven - L'accademia delle sette streghe 34",
       "series": "Trinity Seven - L'accademia delle sette streghe",
       "publisher": "Panini Comics",
@@ -11943,6 +11954,17 @@
       "isbn": "",
       "url": "https://sevenseasentertainment.com/books/villager-a-wants-to-save-the-villainess-no-matter-what-light-novel-vol-1-ebook/",
       "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-01-08",
+      "title": "Making Magic: The Sweet Life of a Witch Who Knows an Infinite MP Loophole Volume 10",
+      "series": "Making Magic: The Sweet Life of a Witch Who Knows an Infinite MP Loophole",
+      "publisher": "J-Novel Club",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Ebook completo · non prepubblicazione",
+      "url": "https://j-novel.club/series/making-magic#volume-10",
+      "sourceId": "j-novel-club"
     },
     {
       "date": "2027-01-12",
