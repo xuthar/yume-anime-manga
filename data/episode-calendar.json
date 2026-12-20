@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T11:02:32.331101+01:00",
+  "updatedAt": "2026-12-20T11:08:41.186502+01:00",
   "timezone": "Europe/Rome",
   "source": "https://www.animeclick.it/calendario-anime",
   "coverageStart": "2026-10-20",
@@ -5342,7 +5342,7 @@
       "title": "Ace of the Diamond act II -Second Season-",
       "episode": "24",
       "platform": "Crunchyroll",
-      "sourceUrl": "https://www.animeclick.it/episodio/430574",
+      "sourceUrl": "https://www.animeclick.it/episodio/430574/la-tua-canzone-da-battaglia",
       "itemId": null
     },
     {
@@ -5352,7 +5352,7 @@
       "title": "Aoashi Season 2",
       "episode": "12",
       "platform": "Crunchyroll",
-      "sourceUrl": "https://www.animeclick.it/episodio/423015",
+      "sourceUrl": "https://www.animeclick.it/episodio/423015/presentimento-di-completezza",
       "itemId": "anime-61603"
     },
     {
@@ -5412,7 +5412,7 @@
       "title": "Blue Box",
       "episode": "36",
       "platform": "Netflix",
-      "sourceUrl": "https://www.animeclick.it/episodio/430476",
+      "sourceUrl": "https://www.animeclick.it/episodio/430476/con-il-passare-del-tempo",
       "itemId": null
     },
     {
@@ -5442,7 +5442,7 @@
       "title": "Anche il consiglio studentesco cade in fallo!",
       "episode": "11",
       "platform": "Anime Generation",
-      "sourceUrl": "https://www.animeclick.it/episodio/428790",
+      "sourceUrl": "https://www.animeclick.it/episodio/428790/vacanza-estiva-al-mare",
       "itemId": null
     },
     {
@@ -5607,16 +5607,6 @@
     },
     {
       "date": "2026-12-23",
-      "time": "16:15",
-      "start": "2026-12-23T16:15:00+01:00",
-      "title": "Magic Knight Rayearth (2026)",
-      "episode": "12",
-      "platform": "Crunchyroll",
-      "sourceUrl": "https://www.animeclick.it/episodio/426488",
-      "itemId": "anime-59204"
-    },
-    {
-      "date": "2026-12-23",
       "time": "17:00",
       "start": "2026-12-23T17:00:00+01:00",
       "title": "The Prince of Tennis II Season 5: U-17 World Cup: Final Member Selection Match",
@@ -5667,6 +5657,16 @@
     },
     {
       "date": "2026-12-24",
+      "time": "17:30",
+      "start": "2026-12-24T17:30:00+01:00",
+      "title": "The Ramparts of Ice",
+      "episode": "27",
+      "platform": "Netflix",
+      "sourceUrl": "https://www.animeclick.it/episodio/434184",
+      "itemId": null
+    },
+    {
+      "date": "2026-12-24",
       "time": "18:00",
       "start": "2026-12-24T18:00:00+01:00",
       "title": "The Iceblade Sorcerer Shall Rule the World 2",
@@ -5713,6 +5713,16 @@
       "episode": "09",
       "platform": "Crunchyroll [DUB ITA]",
       "sourceUrl": "https://www.animeclick.it/episodio/428255/come-uccidere-un-ostacolo",
+      "itemId": null
+    },
+    {
+      "date": "2026-12-25",
+      "time": "19:00",
+      "start": "2026-12-25T19:00:00+01:00",
+      "title": "Tokyo Revengers",
+      "episode": "3x63",
+      "platform": "Disney+, Disney+ [DUB ITA]",
+      "sourceUrl": "https://www.animeclick.it/episodio/434252",
       "itemId": null
     },
     {
@@ -5874,6 +5884,16 @@
       "platform": "dAnime, Crunchyroll",
       "sourceUrl": "https://www.animeclick.it/episodio/427983",
       "itemId": null
+    },
+    {
+      "date": "2026-12-30",
+      "time": "14:30",
+      "start": "2026-12-30T14:30:00+01:00",
+      "title": "The Detective is Already Dead Season 2",
+      "episode": "13",
+      "platform": "Crunchyroll",
+      "sourceUrl": "https://www.animeclick.it/episodio/434250",
+      "itemId": "anime-52480"
     },
     {
       "date": "2026-12-30",
