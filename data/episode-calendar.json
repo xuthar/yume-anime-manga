@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T11:08:41.186502+01:00",
+  "updatedAt": "2026-12-21T12:49:18.333837+01:00",
   "timezone": "Europe/Rome",
   "source": "https://www.animeclick.it/calendario-anime",
   "coverageStart": "2026-10-20",
@@ -5747,6 +5747,16 @@
     },
     {
       "date": "2026-12-26",
+      "time": "16:00",
+      "start": "2026-12-26T16:00:00+01:00",
+      "title": "Black Clover",
+      "episode": "2x183",
+      "platform": "Crunchyroll",
+      "sourceUrl": "https://www.animeclick.it/episodio/434257",
+      "itemId": "anime-61967"
+    },
+    {
+      "date": "2026-12-26",
       "time": "17:00",
       "start": "2026-12-26T17:00:00+01:00",
       "title": "Black Clover",
@@ -5784,16 +5794,6 @@
       "platform": "Crunchyroll",
       "sourceUrl": "https://www.animeclick.it/episodio/430575",
       "itemId": null
-    },
-    {
-      "date": "2026-12-27",
-      "time": "10:00",
-      "start": "2026-12-27T10:00:00+01:00",
-      "title": "Aoashi Season 2",
-      "episode": "13",
-      "platform": "Crunchyroll",
-      "sourceUrl": "https://www.animeclick.it/episodio/433944",
-      "itemId": "anime-61603"
     },
     {
       "date": "2026-12-27",
