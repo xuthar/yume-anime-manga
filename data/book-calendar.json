@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T12:05:16.828982+01:00",
+  "updatedAt": "2026-12-21T14:28:34.697614+01:00",
   "timezone": "Europe/Rome",
   "sources": [
     {
@@ -7,7 +7,7 @@
       "name": "Star Comics · novel IT",
       "url": "https://www.starcomics.com/testate-fumetti/novel",
       "language": "IT",
-      "checkedAt": "2026-12-20T12:05:16.828982+01:00",
+      "checkedAt": "2026-12-21T14:28:34.697614+01:00",
       "status": "ok"
     },
     {
@@ -15,7 +15,7 @@
       "name": "AnimeClick · manga IT",
       "url": "https://www.animeclick.it/calendario-manga",
       "language": "IT",
-      "checkedAt": "2026-12-20T12:05:16.828982+01:00",
+      "checkedAt": "2026-12-21T14:28:34.697614+01:00",
       "status": "ok"
     },
     {
@@ -23,7 +23,7 @@
       "name": "AnimeClick · novel IT",
       "url": "https://www.animeclick.it/calendario-novel",
       "language": "IT",
-      "checkedAt": "2026-12-20T12:05:16.828982+01:00",
+      "checkedAt": "2026-12-21T14:28:34.697614+01:00",
       "status": "ok"
     },
     {
@@ -39,7 +39,7 @@
       "name": "Yen Press · EN",
       "url": "https://yenpress.com/calendar",
       "language": "EN",
-      "checkedAt": "2026-12-20T12:05:16.828982+01:00",
+      "checkedAt": "2026-12-21T14:28:34.697614+01:00",
       "status": "ok"
     },
     {
@@ -47,7 +47,7 @@
       "name": "J-Novel Club · ebook EN",
       "url": "https://j-novel.club/calendar",
       "language": "EN",
-      "checkedAt": "2026-12-20T12:05:16.828982+01:00",
+      "checkedAt": "2026-12-21T14:28:34.697614+01:00",
       "status": "ok"
     }
   ],
@@ -11122,17 +11122,6 @@
     },
     {
       "date": "2026-12-23",
-      "title": "Initial D Variant MangaYo! 24",
-      "series": "Initial D",
-      "publisher": "JPOP",
-      "language": "IT",
-      "kind": "manga",
-      "edition": "Edizione italiana",
-      "url": "https://www.animeclick.it/edizione/3113290/initial-d-variant-mangayo",
-      "sourceId": "animeclick-manga"
-    },
-    {
-      "date": "2026-12-23",
       "title": "Magilumiere 17",
       "series": "MagiLumiere - Magical Girls Inc.",
       "publisher": "JPOP",
@@ -11144,28 +11133,6 @@
     },
     {
       "date": "2026-12-23",
-      "title": "My dress-up darling - Bisque Doll Kiss",
-      "series": "My dress-up darling - Bisque Doll Kiss",
-      "publisher": "JPOP",
-      "language": "IT",
-      "kind": "manga",
-      "edition": "Edizione italiana",
-      "url": "https://www.animeclick.it/edizione/3112749/my-dress-up-darling-bisque-doll-kiss",
-      "sourceId": "animeclick-manga"
-    },
-    {
-      "date": "2026-12-23",
-      "title": "Pokémon: Mewtwo colpisce ancora – L'evoluzione",
-      "series": "Pokémon: Mewtwo colpisce ancora – L'evoluzione",
-      "publisher": "JPOP",
-      "language": "IT",
-      "kind": "manga",
-      "edition": "Edizione italiana",
-      "url": "https://www.animeclick.it/edizione/3112750/pok%C3%A9mon-mewtwo-colpisce-ancora-levoluzione",
-      "sourceId": "animeclick-manga"
-    },
-    {
-      "date": "2026-12-23",
       "title": "Tales of Reincarnation in Maydare 11",
       "series": "Tales of Reincarnation in Maydare",
       "publisher": "JPOP",
@@ -11173,39 +11140,6 @@
       "kind": "manga",
       "edition": "Edizione italiana",
       "url": "https://www.animeclick.it/edizione/3113251/tales-of-reincarnation-in-maydare",
-      "sourceId": "animeclick-manga"
-    },
-    {
-      "date": "2026-12-23",
-      "title": "Tokyo Ghoul:re Deluxe Box 2",
-      "series": "Tokyo Ghoul:re",
-      "publisher": "JPOP",
-      "language": "IT",
-      "kind": "manga",
-      "edition": "Edizione italiana",
-      "url": "https://www.animeclick.it/edizione/3113252/tokyo-ghoul-re-deluxe-box",
-      "sourceId": "animeclick-manga"
-    },
-    {
-      "date": "2026-12-23",
-      "title": "Una meteora tra i fiori 4",
-      "series": "Una meteora tra i fiori",
-      "publisher": "JPOP",
-      "language": "IT",
-      "kind": "manga",
-      "edition": "Edizione italiana",
-      "url": "https://www.animeclick.it/edizione/3112435/una-meteora-tra-i-fiori",
-      "sourceId": "animeclick-manga"
-    },
-    {
-      "date": "2026-12-23",
-      "title": "Zombie 100 21",
-      "series": "Zombie 100 - Cento cose da fare prima di non-morire",
-      "publisher": "JPOP",
-      "language": "IT",
-      "kind": "manga",
-      "edition": "Edizione italiana",
-      "url": "https://www.animeclick.it/edizione/3113254/zombie-100",
       "sourceId": "animeclick-manga"
     },
     {
@@ -11222,7 +11156,7 @@
     },
     {
       "date": "2026-12-24",
-      "title": "Avengers: l'ascesa di Red Ronin",
+      "title": "Avengers: l'ascesa di Red Ronin 1",
       "series": "Avengers: l'ascesa di Red Ronin",
       "publisher": "Panini Comics",
       "language": "IT",
@@ -11233,7 +11167,7 @@
     },
     {
       "date": "2026-12-24",
-      "title": "Avengers: l'ascesa di Red Ronin Variant Edition",
+      "title": "Avengers: l'ascesa di Red Ronin Variant Edition 1",
       "series": "Avengers: l'ascesa di Red Ronin",
       "publisher": "Panini Comics",
       "language": "IT",
@@ -11607,6 +11541,28 @@
     },
     {
       "date": "2026-12-30",
+      "title": "My dress-up darling - Bisque Doll Kiss",
+      "series": "My dress-up darling - Bisque Doll Kiss",
+      "publisher": "JPOP",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3112749/my-dress-up-darling-bisque-doll-kiss",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Pokémon: Mewtwo colpisce ancora – L'evoluzione",
+      "series": "Pokémon: Mewtwo colpisce ancora – L'evoluzione",
+      "publisher": "JPOP",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3112750/pok%C3%A9mon-mewtwo-colpisce-ancora-levoluzione",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-30",
       "title": "Shimazaki nella terra della pace 12",
       "series": "Shimazaki nella terra della pace",
       "publisher": "JPOP",
@@ -11640,6 +11596,28 @@
     },
     {
       "date": "2026-12-30",
+      "title": "Tokyo Ghoul:re Deluxe Box 2",
+      "series": "Tokyo Ghoul:re",
+      "publisher": "JPOP",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113252/tokyo-ghoul-re-deluxe-box",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Una meteora tra i fiori 4",
+      "series": "Una meteora tra i fiori",
+      "publisher": "JPOP",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3112435/una-meteora-tra-i-fiori",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-30",
       "title": "Under Ninja 17",
       "series": "Under Ninja",
       "publisher": "JPOP",
@@ -11647,6 +11625,17 @@
       "kind": "manga",
       "edition": "Edizione italiana",
       "url": "https://www.animeclick.it/edizione/3113253/under-ninja",
+      "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Zombie 100 21",
+      "series": "Zombie 100 - Cento cose da fare prima di non-morire",
+      "publisher": "JPOP",
+      "language": "IT",
+      "kind": "manga",
+      "edition": "Edizione italiana",
+      "url": "https://www.animeclick.it/edizione/3113254/zombie-100",
       "sourceId": "animeclick-manga"
     },
     {
