@@ -1,7 +1,16 @@
 {
   "version": 1,
-  "updatedOn": "2026-12-19",
+  "updatedOn": "2026-12-21",
   "entries": [
+    {
+      "series": "direct",
+      "number": 149,
+      "released": "2026-12-18",
+      "pdf": "https://catalogodirect.com/wp-content/uploads/2026/12/DIRECT-149.pdf",
+      "source": "https://catalogodirect.com/",
+      "format": "pdf",
+      "provider": "Edizioni BD"
+    },
     {
       "series": "anteprima",
       "number": 424,
@@ -11,15 +20,6 @@
       "provider": "MangaComicsMarket",
       "view": "https://www.mangacomicsmarket.it/catalogo/anteprima/anteprima-424",
       "pdf": "https://engine.mangacomicsmarket.it/media/uploads/wysiwyg/ANTEPRIMA-424-PANINI_con_link.pdf"
-    },
-    {
-      "series": "direct",
-      "number": 149,
-      "released": "2026-12",
-      "pdf": "https://catalogodirect.com/wp-content/uploads/2026/12/DIRECT-149.pdf",
-      "source": "https://catalogodirect.com/",
-      "format": "pdf",
-      "provider": "Edizioni BD"
     },
     {
       "series": "direct",
