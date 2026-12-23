@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T13:55:53.947523+01:00",
+  "updatedAt": "2026-12-23T13:37:37.638774+01:00",
   "timezone": "Europe/Rome",
   "sources": [
     {
@@ -7,7 +7,7 @@
       "name": "Star Comics · novel IT",
       "url": "https://www.starcomics.com/testate-fumetti/novel",
       "language": "IT",
-      "checkedAt": "2026-12-22T13:55:53.947523+01:00",
+      "checkedAt": "2026-12-23T13:37:37.638774+01:00",
       "status": "ok"
     },
     {
@@ -15,7 +15,7 @@
       "name": "AnimeClick · manga IT",
       "url": "https://www.animeclick.it/calendario-manga",
       "language": "IT",
-      "checkedAt": "2026-12-22T13:55:53.947523+01:00",
+      "checkedAt": "2026-12-23T13:37:37.638774+01:00",
       "status": "ok"
     },
     {
@@ -23,7 +23,7 @@
       "name": "AnimeClick · novel IT",
       "url": "https://www.animeclick.it/calendario-novel",
       "language": "IT",
-      "checkedAt": "2026-12-22T13:55:53.947523+01:00",
+      "checkedAt": "2026-12-23T13:37:37.638774+01:00",
       "status": "ok"
     },
     {
@@ -31,7 +31,7 @@
       "name": "Seven Seas · EN",
       "url": "https://sevenseasentertainment.com/release-dates/",
       "language": "EN",
-      "checkedAt": "2026-12-22T13:55:53.947523+01:00",
+      "checkedAt": "2026-12-23T13:37:37.638774+01:00",
       "status": "ok"
     },
     {
@@ -39,7 +39,7 @@
       "name": "Yen Press · EN",
       "url": "https://yenpress.com/calendar",
       "language": "EN",
-      "checkedAt": "2026-12-22T13:55:53.947523+01:00",
+      "checkedAt": "2026-12-23T13:37:37.638774+01:00",
       "status": "ok"
     },
     {
@@ -47,7 +47,7 @@
       "name": "J-Novel Club · ebook EN",
       "url": "https://j-novel.club/calendar",
       "language": "EN",
-      "checkedAt": "2026-12-22T13:55:53.947523+01:00",
+      "checkedAt": "2026-12-23T13:37:37.638774+01:00",
       "status": "ok"
     }
   ],
@@ -11663,6 +11663,17 @@
     },
     {
       "date": "2027-01-01",
+      "title": "An Introvert’s Hookup Hiccups: This Gyaru Is Head Over Heels for Me! Volume 14",
+      "series": "An Introvert's Hookup Hiccups: This Gyaru Is Head Over Heels for Me!",
+      "publisher": "J-Novel Club",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Ebook completo · non prepubblicazione",
+      "url": "https://j-novel.club/series/an-introvert-s-hookup-hiccups#volume-14",
+      "sourceId": "j-novel-club"
+    },
+    {
+      "date": "2027-01-01",
       "title": "I'm a Noble on the Brink of Ruin, So I Might as Well Try Mastering Magic (Manga): Volume 10",
       "series": "I'm a Noble on the Brink of Ruin, So I Might as Well Try Mastering Magic (Manga)",
       "publisher": "J-Novel Club",
@@ -11953,6 +11964,17 @@
       "kind": "novel",
       "edition": "Ebook completo · non prepubblicazione",
       "url": "https://j-novel.club/series/making-magic#volume-10",
+      "sourceId": "j-novel-club"
+    },
+    {
+      "date": "2027-01-11",
+      "title": "Ascendance of a Bookworm: Hannelore’s Fifth Year at the Royal Academy Volume 3",
+      "series": "Ascendance of a Bookworm: Hannelore’s Fifth Year at the Royal Academy",
+      "publisher": "J-Novel Club",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Ebook completo · non prepubblicazione",
+      "url": "https://j-novel.club/series/ascendance-of-a-bookworm-hannelore-s-fifth-year-at-the-royal-academy#volume-3",
       "sourceId": "j-novel-club"
     },
     {
@@ -17236,6 +17258,30 @@
     },
     {
       "date": "2027-06-22",
+      "title": "A Certain Scientific Railgun Vol. 21",
+      "series": "A Certain Scientific Railgun Vol. 21",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89863-889-4",
+      "url": "https://sevenseasentertainment.com/books/a-certain-scientific-railgun-vol-21/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-22",
+      "title": "Amamiya-san is the Cutest…and I’m a Close Second! (Manga) Vol. 2",
+      "series": "Amamiya-san is the Cutest…and I’m a Close Second! (Manga) Vol. 2",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-90209-347-3",
+      "url": "https://sevenseasentertainment.com/books/amamiya-san-is-the-cutest-and-im-a-close-second-manga-vol-2/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-22",
       "title": "Dear Sister, I’ve Become a Blessed Maiden Vol. 4",
       "series": "Dear Sister, I’ve Become a Blessed Maiden Vol. 4",
       "publisher": "Seven Seas",
@@ -17260,6 +17306,30 @@
     },
     {
       "date": "2027-06-22",
+      "title": "I Became a Necromancer After Beating Up My Angel Guide and Accidentally Triggered the Apocalypse (Manga) Vol. 2",
+      "series": "I Became a Necromancer After Beating Up My Angel Guide and Accidentally Triggered the Apocalypse (Manga) Vol. 2",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-90209-443-2",
+      "url": "https://sevenseasentertainment.com/books/i-became-a-necromancer-after-beating-up-my-angel-guide-and-accidentally-triggered-the-apocalypse-manga-vol-2/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-22",
+      "title": "It Takes More Than a Pretty Face to Fall in Love Vol. 10",
+      "series": "It Takes More Than a Pretty Face to Fall in Love Vol. 10",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89765-613-4",
+      "url": "https://sevenseasentertainment.com/books/it-takes-more-than-a-pretty-face-to-fall-in-love-vol-10/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-22",
       "title": "Machimaho: I Messed Up and Made the Wrong Person Into a Magical Girl! Vol. 14",
       "series": "Machimaho: I Messed Up and Made the Wrong Person Into a Magical Girl! Vol. 14",
       "publisher": "Seven Seas",
@@ -17280,6 +17350,30 @@
       "edition": "Cartaceo · mercato anglofono",
       "isbn": "979-8-89863-977-8",
       "url": "https://sevenseasentertainment.com/books/makina-sans-a-love-bot-vol-6/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-22",
+      "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship! (Light Novel) Vol. 18",
+      "series": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship! (Light Novel) Vol. 18",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-90209-534-7",
+      "url": "https://sevenseasentertainment.com/books/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship-light-novel-vol-18/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-22",
+      "title": "Revenged Love: Ni Xi (Novel) Vol. 2",
+      "series": "Revenged Love: Ni Xi (Novel) Vol. 2",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-90209-199-8",
+      "url": "https://sevenseasentertainment.com/books/revenged-love-ni-xi-novel-vol-2/",
       "sourceId": "seven-seas"
     },
     {
@@ -17320,6 +17414,30 @@
     },
     {
       "date": "2027-06-22",
+      "title": "The Trapped Former Villainess Wants to Escape from the Sadistic Prince Vol. 7",
+      "series": "The Trapped Former Villainess Wants to Escape from the Sadistic Prince Vol. 7",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-90209-063-2",
+      "url": "https://sevenseasentertainment.com/books/the-trapped-former-villainess-wants-to-escape-from-the-sadistic-prince-vol-7/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-22",
+      "title": "Tonight, I Have a Date with a Serial Killer Vol. 4",
+      "series": "Tonight, I Have a Date with a Serial Killer Vol. 4",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-90209-072-4",
+      "url": "https://sevenseasentertainment.com/books/tonight-i-have-a-date-with-a-serial-killer-vol-4/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-22",
       "title": "Too Many Losing Heroines! (Manga) Vol. 6",
       "series": "Too Many Losing Heroines! (Manga) Vol. 6",
       "publisher": "Seven Seas",
@@ -17340,6 +17458,54 @@
       "edition": "Cartaceo · mercato anglofono",
       "isbn": "979-8-90209-529-3",
       "url": "https://sevenseasentertainment.com/books/we-pitiful-yet-beloved/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-22",
+      "title": "Young Ladies Don’t Play Fighting Games Vol. 11",
+      "series": "Young Ladies Don’t Play Fighting Games Vol. 11",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-90209-090-8",
+      "url": "https://sevenseasentertainment.com/books/young-ladies-dont-play-fighting-games-vol-11/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-24",
+      "title": "Goetia Shock Vol. 2 – Cyberdetective Alicia Arkwright and the Ink-Painted Nightmare: Part 2 (Light Novel) [Ebook]",
+      "series": "Goetia Shock Vol. 2 – Cyberdetective Alicia Arkwright and the Ink-Painted Nightmare: Part 2 (Light Novel) [Ebook]",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "",
+      "url": "https://sevenseasentertainment.com/books/goetia-shock-vol-2-cyberdetective-alicia-arkwright-and-the-ink-painted-nightmare-part-2-light-novel-ebook/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-24",
+      "title": "Reborn as an Aristocratic Scoundrel, I Broke the Game and Mastered Magic Beyond Limits! (Light Novel) Vol. 3 [Ebook]",
+      "series": "Reborn as an Aristocratic Scoundrel, I Broke the Game and Mastered Magic Beyond Limits! (Light Novel) Vol. 3 [Ebook]",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "",
+      "url": "https://sevenseasentertainment.com/books/reborn-as-an-aristocratic-scoundrel-i-broke-the-game-and-mastered-magic-beyond-limits-light-novel-vol-3-ebook/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-29",
+      "title": "Magical Buffs: The Support Caster is Stronger Than He Realized! (Light Novel) Vol. 4",
+      "series": "Magical Buffs: The Support Caster is Stronger Than He Realized! (Light Novel) Vol. 4",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89863-976-1",
+      "url": "https://sevenseasentertainment.com/books/magical-buffs-the-support-caster-is-stronger-than-he-realized-light-novel-vol-4/",
       "sourceId": "seven-seas"
     }
   ]
