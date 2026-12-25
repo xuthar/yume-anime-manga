@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T13:44:52.133604+01:00",
+  "updatedAt": "2026-12-25T13:33:20.075507+01:00",
   "timezone": "Europe/Rome",
   "sources": [
     {
@@ -7,7 +7,7 @@
       "name": "Star Comics · novel IT",
       "url": "https://www.starcomics.com/testate-fumetti/novel",
       "language": "IT",
-      "checkedAt": "2026-12-24T13:44:52.133604+01:00",
+      "checkedAt": "2026-12-25T13:33:20.075507+01:00",
       "status": "ok"
     },
     {
@@ -15,7 +15,7 @@
       "name": "AnimeClick · manga IT",
       "url": "https://www.animeclick.it/calendario-manga",
       "language": "IT",
-      "checkedAt": "2026-12-24T13:44:52.133604+01:00",
+      "checkedAt": "2026-12-25T13:33:20.075507+01:00",
       "status": "ok"
     },
     {
@@ -23,7 +23,7 @@
       "name": "AnimeClick · novel IT",
       "url": "https://www.animeclick.it/calendario-novel",
       "language": "IT",
-      "checkedAt": "2026-12-24T13:44:52.133604+01:00",
+      "checkedAt": "2026-12-25T13:33:20.075507+01:00",
       "status": "ok"
     },
     {
@@ -31,7 +31,7 @@
       "name": "Seven Seas · EN",
       "url": "https://sevenseasentertainment.com/release-dates/",
       "language": "EN",
-      "checkedAt": "2026-12-24T13:44:52.133604+01:00",
+      "checkedAt": "2026-12-25T13:33:20.075507+01:00",
       "status": "ok"
     },
     {
@@ -39,7 +39,7 @@
       "name": "Yen Press · EN",
       "url": "https://yenpress.com/calendar",
       "language": "EN",
-      "checkedAt": "2026-12-24T13:44:52.133604+01:00",
+      "checkedAt": "2026-12-25T13:33:20.075507+01:00",
       "status": "ok"
     },
     {
@@ -47,7 +47,7 @@
       "name": "J-Novel Club · ebook EN",
       "url": "https://j-novel.club/calendar",
       "language": "EN",
-      "checkedAt": "2026-12-24T13:44:52.133604+01:00",
+      "checkedAt": "2026-12-25T13:33:20.075507+01:00",
       "status": "ok"
     }
   ],
@@ -12266,6 +12266,61 @@
       "sourceId": "seven-seas"
     },
     {
+      "date": "2027-01-13",
+      "title": "A Livid Lady's Guide to Getting Even: How I Crushed My Homeland with My Mighty Grimoires (Manga) Volume 10",
+      "series": "A Livid Lady's Guide to Getting Even: How I Crushed My Homeland with My Mighty Grimoires (Manga)",
+      "publisher": "J-Novel Club",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Ebook completo · non prepubblicazione",
+      "url": "https://j-novel.club/series/a-livid-lady-s-guide-to-getting-even-how-i-crushed-my-homeland-with-my-mighty-grimoires-manga#volume-10",
+      "sourceId": "j-novel-club"
+    },
+    {
+      "date": "2027-01-13",
+      "title": "Cooking With Wild Game (Manga) Volume 14",
+      "series": "Cooking With Wild Game (Manga)",
+      "publisher": "J-Novel Club",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Ebook completo · non prepubblicazione",
+      "url": "https://j-novel.club/series/cooking-with-wild-game-manga#volume-14",
+      "sourceId": "j-novel-club"
+    },
+    {
+      "date": "2027-01-13",
+      "title": "Old Knight, New Post: From Retiree to Her Majesty’s Blade (Manga) Volume 4",
+      "series": "Old Knight, New Post: From Retiree to Her Majesty’s Blade (Manga)",
+      "publisher": "J-Novel Club",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Ebook completo · non prepubblicazione",
+      "url": "https://j-novel.club/series/old-knight-new-post-from-retiree-to-her-majesty-s-blade-manga#volume-4",
+      "sourceId": "j-novel-club"
+    },
+    {
+      "date": "2027-01-13",
+      "title": "Reboot Volume 1",
+      "series": "Reset / Reboot",
+      "publisher": "J-Novel Club",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Ebook completo · non prepubblicazione",
+      "url": "https://j-novel.club/series/resetreboot#volume-2",
+      "sourceId": "j-novel-club"
+    },
+    {
+      "date": "2027-01-13",
+      "title": "Repeated Vice: I Refuse to Be Important Enough to Die Volume 6",
+      "series": "Repeated Vice: I Refuse to Be Important Enough to Die",
+      "publisher": "J-Novel Club",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Ebook completo · non prepubblicazione",
+      "url": "https://j-novel.club/series/repeated-vice-i-refuse-to-be-important-enough-to-die#volume-6",
+      "sourceId": "j-novel-club"
+    },
+    {
       "date": "2027-01-19",
       "title": "Beacon of Light in the Dark Sea (Novel) Vol. 3",
       "series": "Beacon of Light in the Dark Sea (Novel) Vol. 3",
@@ -17498,6 +17553,18 @@
     },
     {
       "date": "2027-06-29",
+      "title": "Killer Shark in Another World Vol. 9",
+      "series": "Killer Shark in Another World Vol. 9",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89765-615-8",
+      "url": "https://sevenseasentertainment.com/books/killer-shark-in-another-world-vol-9/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-29",
       "title": "Magical Buffs: The Support Caster is Stronger Than He Realized! (Light Novel) Vol. 4",
       "series": "Magical Buffs: The Support Caster is Stronger Than He Realized! (Light Novel) Vol. 4",
       "publisher": "Seven Seas",
@@ -17506,6 +17573,54 @@
       "edition": "Cartaceo · mercato anglofono",
       "isbn": "979-8-89863-976-1",
       "url": "https://sevenseasentertainment.com/books/magical-buffs-the-support-caster-is-stronger-than-he-realized-light-novel-vol-4/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-29",
+      "title": "Modern Villainess: It’s Not Easy Building a Corporate Empire Before the Crash (Light Novel) Vol. 8",
+      "series": "Modern Villainess: It’s Not Easy Building a Corporate Empire Before the Crash (Light Novel) Vol. 8",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89863-984-6",
+      "url": "https://sevenseasentertainment.com/books/modern-villainess-its-not-easy-building-a-corporate-empire-before-the-crash-light-novel-vol-8/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-29",
+      "title": "My Lips are Being Targeted Vol. 1",
+      "series": "My Lips are Being Targeted Vol. 1",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-90209-871-3",
+      "url": "https://sevenseasentertainment.com/books/my-lips-are-being-targeted-vol-1/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-29",
+      "title": "Pandora in the Crimson Shell: Ghost Urn Vol. 24",
+      "series": "Pandora in the Crimson Shell: Ghost Urn Vol. 24",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-89765-635-6",
+      "url": "https://sevenseasentertainment.com/books/pandora-in-the-crimson-shell-ghost-urn-vol-24/",
+      "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-06-29",
+      "title": "Ripples in the River Vol. 6",
+      "series": "Ripples in the River Vol. 6",
+      "publisher": "Seven Seas",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Cartaceo · mercato anglofono",
+      "isbn": "979-8-90209-019-9",
+      "url": "https://sevenseasentertainment.com/books/ripples-in-the-river-vol-6/",
       "sourceId": "seven-seas"
     }
   ]
