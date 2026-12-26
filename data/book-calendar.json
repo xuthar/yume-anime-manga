@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T13:33:20.075507+01:00",
+  "updatedAt": "2026-12-26T12:53:52.233795+01:00",
   "timezone": "Europe/Rome",
   "sources": [
     {
@@ -7,7 +7,7 @@
       "name": "Star Comics · novel IT",
       "url": "https://www.starcomics.com/testate-fumetti/novel",
       "language": "IT",
-      "checkedAt": "2026-12-25T13:33:20.075507+01:00",
+      "checkedAt": "2026-12-26T12:53:52.233795+01:00",
       "status": "ok"
     },
     {
@@ -15,7 +15,7 @@
       "name": "AnimeClick · manga IT",
       "url": "https://www.animeclick.it/calendario-manga",
       "language": "IT",
-      "checkedAt": "2026-12-25T13:33:20.075507+01:00",
+      "checkedAt": "2026-12-26T12:53:52.233795+01:00",
       "status": "ok"
     },
     {
@@ -23,7 +23,7 @@
       "name": "AnimeClick · novel IT",
       "url": "https://www.animeclick.it/calendario-novel",
       "language": "IT",
-      "checkedAt": "2026-12-25T13:33:20.075507+01:00",
+      "checkedAt": "2026-12-26T12:53:52.233795+01:00",
       "status": "ok"
     },
     {
@@ -32,14 +32,14 @@
       "url": "https://sevenseasentertainment.com/release-dates/",
       "language": "EN",
       "checkedAt": "2026-12-25T13:33:20.075507+01:00",
-      "status": "ok"
+      "status": "error"
     },
     {
       "id": "yen-press",
       "name": "Yen Press · EN",
       "url": "https://yenpress.com/calendar",
       "language": "EN",
-      "checkedAt": "2026-12-25T13:33:20.075507+01:00",
+      "checkedAt": "2026-12-26T12:53:52.233795+01:00",
       "status": "ok"
     },
     {
@@ -47,7 +47,7 @@
       "name": "J-Novel Club · ebook EN",
       "url": "https://j-novel.club/calendar",
       "language": "EN",
-      "checkedAt": "2026-12-25T13:33:20.075507+01:00",
+      "checkedAt": "2026-12-26T12:53:52.233795+01:00",
       "status": "ok"
     }
   ],
@@ -12289,6 +12289,17 @@
     },
     {
       "date": "2027-01-13",
+      "title": "Lacey Longs for Freedom: The Dawn Witch's Low-Key Life after Defeating the Demon King (Manga): Volume 1",
+      "series": "Lacey Longs for Freedom: The Dawn Witch's Low-Key Life after Defeating the Demon King (Manga)",
+      "publisher": "J-Novel Club",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Ebook completo · non prepubblicazione",
+      "url": "https://j-novel.club/series/lacey-longs-for-freedom-the-dawn-witch-s-low-key-life-after-defeating-the-demon-king-manga#volume-1",
+      "sourceId": "j-novel-club"
+    },
+    {
+      "date": "2027-01-13",
       "title": "Old Knight, New Post: From Retiree to Her Majesty’s Blade (Manga) Volume 4",
       "series": "Old Knight, New Post: From Retiree to Her Majesty’s Blade (Manga)",
       "publisher": "J-Novel Club",
@@ -12318,6 +12329,28 @@
       "kind": "novel",
       "edition": "Ebook completo · non prepubblicazione",
       "url": "https://j-novel.club/series/repeated-vice-i-refuse-to-be-important-enough-to-die#volume-6",
+      "sourceId": "j-novel-club"
+    },
+    {
+      "date": "2027-01-15",
+      "title": "Fraudulent Fiancés Return the Favor",
+      "series": "Fraudulent Fiancés",
+      "publisher": "J-Novel Club",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Ebook completo · non prepubblicazione",
+      "url": "https://j-novel.club/series/fraudulent-fianc-s#volume-2",
+      "sourceId": "j-novel-club"
+    },
+    {
+      "date": "2027-01-15",
+      "title": "The Fearsome Witch Teaches in Another World: Volume 6",
+      "series": "The Fearsome Witch Teaches in Another World",
+      "publisher": "J-Novel Club",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Ebook completo · non prepubblicazione",
+      "url": "https://j-novel.club/series/the-fearsome-witch-teaches-in-another-world#volume-6",
       "sourceId": "j-novel-club"
     },
     {
