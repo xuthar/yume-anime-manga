@@ -1,7 +1,167 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-13T14:55:02.787Z",
+  "updatedAt": "2026-12-27T19:34:46.607Z",
   "entries": [
+    {
+      "id": "dcdac046affb4eed58d705b5",
+      "publisher": "Seven Seas Entertainment",
+      "language": "EN",
+      "tags": [
+        "Manga",
+        "Light novel",
+        "Danmei",
+        "Annunci",
+        "Uscite",
+        "Audiolibri"
+      ],
+      "subject": "Our Holiday Licenses Continue & A Danmei Cover Reveal!",
+      "receivedAt": "2026-12-18T23:14:25.000Z",
+      "summary": "Nuove licenze di dicembre, rivelazione della copertina del volume finale di Silent Reading: Mo Du e nuove pubblicazioni in inglese.",
+      "highlights": [
+        "Silent Reading: Mo Du, vol. 6 finale previsto per aprile 2027, copertina e illustrazioni di Rylee.",
+        "Dieci nuove licenze di romanzi e manga; tra esse The Last Magic di Daken."
+      ],
+      "sourceUrl": "https://sevenseasentertainment.com/news/",
+      "sourceType": "publisher-site",
+      "sections": [
+        {
+          "title": "Licenze",
+          "items": [
+            "Forced to Wed the Jinxed General: Bei Po Jia Gei Sha Xing Jiang Jun Hou (Novel) — Gu San Yue",
+            "I Like Your Pheromones (Novel) — Yin Lu Xing",
+            "The Cannon Fodder’s Counterattack: Pao Hui Ni Xi Zhi Lu (Novel) — Mao Shao",
+            "When Two Alphas Meet, One’s an Omega (Novel) — Li Dong Ren",
+            "Hanshan’s Sword Unsheathed (Novel) — Hao Da Yi Juan Wei Sheng Zhi",
+            "Going All Out to Make a Proud Girl with a Nice Face Submit: A Yuri Story — Teren Mikami, Moroko Kurasaki e Miman",
+            "The Last Magic (Light Novel) — Daken",
+            "Love Development Live — Nojiro Guri",
+            "Demons Waiting for Rain — ENO FURUSAWA",
+            "Dying to Live with You — AKAISHIRAFU"
+          ]
+        },
+        {
+          "title": "Nuovi audiolibri",
+          "items": [
+            "I am Blue, in Pain, and Fragile — Julian Cihi",
+            "Venus Mission: I Was an Assassin-for-Hire Who Died, Now I’m Hunting Heroes in Another World vol. 1 — Nicholas Corda",
+            "Predator Witches vol. 1 — Juniper West",
+            "Beacon of Light in the Dark Sea vol. 1 — James Aaron Oh"
+          ]
+        },
+        {
+          "title": "Nuovi libri",
+          "items": [
+            "My Sketchy Roommate",
+            "My Girlfriend Cheated on Me, and Now My Flirty Underclassman Won’t Leave Me Alone (Manga) vol. 1",
+            "An Ordinary Guy’s Crazy Modern Dungeon Survival! (Manga) vol. 1",
+            "There’s No Freaking Way I’ll Be Your Lover! Unless… More Stories to Love! (Light Novel)",
+            "I Like Cat Butts vol. 2 (finale)"
+          ]
+        },
+        {
+          "title": "Digitale anticipato e prenotazioni",
+          "items": [
+            "Gear × Magic: Reincarnated as an Engineer, I’ll Save the Villainous Princess vol. 1",
+            "Betrothed to My Sister’s Ex vol. 4",
+            "She Professed Herself Pupil of the Wise Man vol. 18",
+            "My Sketchy Roommate in digitale",
+            "A Quirky Girl Is Inviting Me to Bed vol. 1 in preordine"
+          ]
+        }
+      ],
+      "detailNote": "Annunci e disponibilità editoriali alla data di ricezione; non equivalgono a date di uscita italiane."
+    },
+    {
+      "id": "ad49524c7ecd6d12babde8a4",
+      "publisher": "J-Novel Club",
+      "language": "EN",
+      "tags": [
+        "Light novel",
+        "Uscite",
+        "Pre-Pub",
+        "Digitale"
+      ],
+      "subject": "November Gave Us Plenty of Light Novels to Read—and to Be Thankful For!",
+      "receivedAt": "2026-12-17T23:01:44.000Z",
+      "summary": "Riepilogo delle light novel di novembre, dei volumi cartacei e digitali e dei nuovi Pre-Pub; segnalato anche l’aggiornamento della biblioteca di dicembre.",
+      "highlights": [
+        "Edizioni cartacee pubblicate o annunciate per l’8 dicembre.",
+        "18 ebook e 22 segnalazioni Pre-Pub di novembre; la prima parte dei volumi Pre-Pub è disponibile gratuitamente."
+      ],
+      "sourceUrl": "https://j-novel.club/blog/library-update-new-titles-added-for-december-2026",
+      "sourceType": "publisher-site",
+      "sections": [
+        {
+          "title": "Cartaceo",
+          "items": [
+            "An Archdemon’s Dilemma: How to Love Your Elf Bride Volume 20 — Fuminori Teshima, ill. COMTA · già disponibile",
+            "Isekai Tensei: Recruited to Another World Omnibus 6 — Kenichi, ill. Nem · già disponibile",
+            "Making Magic: The Sweet Life of a Witch Who Knows an Infinite MP Loophole Volume 8 — Aloha Zachou, ill. Tetubuta · già disponibile",
+            "The Brilliant Healer's New Life in the Shadows Volume 8 — Sakaku Hishikawa, ill. Daburyu · già disponibile",
+            "Min-Maxing my TRPG Build in Another World Volume 1 — Schuld, ill. Lansane · già disponibile",
+            "The Water Magician Arc 1 Volume 3 — Tadashi Kubou, ill. Hana Amano · già disponibile",
+            "It's Tough Being a Necromancer Volume 1 — Jan Olexa, ill. Souichi Itou · già disponibile",
+            "A Livid Lady's Guide to Getting Even: How I Crushed My Homeland with My Mighty Grimoires Volume 1 — Hagure Metabo, ill. masami · già disponibile",
+            "My Quiet Blacksmith Life in Another World Volume 11 — Tamamaru, ill. Kinta · 8 dicembre",
+            "From Villainess to Healer Volume 1 — Punichan, ill. Yoh Hihara · 8 dicembre",
+            "The Despicable Duke Settles His Affairs — Miori Kayamoto, ill. Karatsuyu · 8 dicembre",
+            "The Water Magician Arc 1, Volume 4 — Tadashi Kubou, ill. Nokito · 8 dicembre",
+            "Haibara’s Teenage New Game+ Volume 1 — Kazuki Amamiya, ill. Gin · 8 dicembre"
+          ]
+        },
+        {
+          "title": "Ebook di novembre",
+          "items": [
+            "The Misfit of Demon King Academy Volume 13, Act 1",
+            "Scooped Up by an S-Rank Adventurer! Volume 5",
+            "Fleet-Footed Dungeon Delver: Tune in for Magical Girls and Motion Blur! Volume 1 - NEW SERIES!",
+            "Royal Spirits Are a Royal Pain! Volume 5 - A J-Novel Heart title!",
+            "Worthless at Home, Whiz to the World Volume 7",
+            "Grinding My Way to a Happy Ending Volume 1 - NEW SERIES!",
+            "Being Famous Is NEET! Going Sister-Rank on Livestream Volume 1 - NEW SERIES!",
+            "I Parry Everything: What Do You Mean I’m the Strongest? I’m Not Even an Adventurer Yet! Volume 11",
+            "Keep Me Close: Finding My Home in You Volume 1  - A NEW J-NOVEL HEART SERIES!",
+            "Tearmoon Empire Volume 18  - A J-Novel Heart title!",
+            "Invaders of the Rokujouma!? Volume 49",
+            "Formerly, the Fallen Daughter of the Duke Volume 7 - A J-Novel Heart title!",
+            "Middle-Aged and Mid No More: Rising in Ranks over Drinks with an Elite Priest Volume 1 - NEW SERIES!",
+            "Elegance in Exile: From Alchemy to Luxury with My Ardent Knight Volume 1 - A NEW J-NOVEL HEART SERIES!",
+            "Return of the Corpse King: Reining in My Cringe Secret Society Volume 3",
+            "Isekai Walking Volume 8",
+            "Cooking with Wild Game Volume 36",
+            "Private Tutor to the Duke’s Daughter Volume 21"
+          ]
+        },
+        {
+          "title": "Pre-Pub avviati a novembre",
+          "items": [
+            "Royal Spirits Are a Royal Pain! Volume 6 - A J-Novel Heart title!",
+            "Long Story Short, I’m Living in the Mountains Volume 7",
+            "Keep Me Close: Finding My Home in You Volume 2 - A J-Novel Heart title!",
+            "Being Famous Is NEET! Going Sister-Rank on Livestream Volume 2",
+            "Grinding My Way to a Happy Ending Volume 2",
+            "Worthless at Home, Whiz to the World Volume 8",
+            "Tearmoon Empire Short Story Collection 2  - A J-Novel Heart title!",
+            "Nowhere Isekai: Peace over Power for This Nothin’ Bumpkin Volume 1 - NEW SERIES!",
+            "Soldier Maids: Otherworld Cleanup Crew Volume 1 - NEW SERIES!",
+            "It’s a Grown Man’s Job to be a Magical Girl Volume 1 - NEW SERIES!",
+            "Little Miss Slime Master Volume 1 - NEW SERIES!",
+            "Putting a Price on World Peace Volume 1 - NEW SERIES!",
+            "My Leisure Logbook: A Taste of Isekai with the Goddess Volume 1 - NEW SERIES!",
+            "Specter / Spectator: From Supernatural Slump to Viral VTuber! Volume 1 - NEW SERIES!",
+            "I Parry Everything: What Do You Mean I’m the Strongest? I’m Not Even an Adventurer Yet! Volume 12",
+            "Private Tutor to the Duke’s Daughter Volume 22",
+            "Cooking with Wild Game Volume 37",
+            "Heir to a Monstermancer Volume 3",
+            "After-School Dungeon Diver: Level Grinding in Another World Volume 7",
+            "Imperial Reincarnation: I Came, I Saw, I Survived Volume 9",
+            "Backstabbed in a Backwater Dungeon: My Trusted Companions Tried to Kill Me, But Thanks to the Gift of an Unlimited Gacha I Got LVL 9999 Friends and Am Out For Revenge on My Former Party Members and the World Volume 15",
+            "The Poison King: Now that I've Gained Ultimate Power, the Bewitching Beauties in My Harem Can't Get Enough of Me Volume 9"
+          ]
+        }
+      ],
+      "detailNote": "Le date e la disponibilità si riferiscono alle edizioni in inglese e alla comunicazione editoriale."
+    },
     {
       "id": "8673df68aa9790d8c6818989",
       "publisher": "MangaComicsMarket",
@@ -548,6 +708,41 @@
       "fullTextNote": "Testo editoriale estraibile dalla mail. Esclusi tracciamento, collegamenti personali, immagini e footer amministrativo."
     },
     {
+      "id": "53f618d6ffcfbed842f7978d",
+      "publisher": "Star Comics",
+      "language": "IT",
+      "tags": [
+        "Manga",
+        "Uscite",
+        "Ristampe",
+        "Promozioni"
+      ],
+      "subject": "Ultime novità dall'universo STAR COMICS",
+      "receivedAt": "2026-12-05T10:01:52.000Z",
+      "summary": "Segnalibri magnetici natalizi, contenuti dedicati a Solo Leveling e Manga Issho!, ristampe e prossime uscite.",
+      "highlights": [
+        "Segnalibro magnetico natalizio in omaggio con l’acquisto di due volumi",
+        "Contenuti social dedicati a Solo Leveling e Manga Issho!",
+        "Richiami alle ristampe e alle uscite del 1º dicembre 2026"
+      ],
+      "sourceUrl": "https://www.starcomics.com/",
+      "sourceType": "publisher-site",
+      "sections": [
+        {
+          "title": "Segnalazioni della newsletter",
+          "items": [
+            "Segnalibro magnetico natalizio in omaggio con l’acquisto di due volumi",
+            "Contenuti social dedicati a Solo Leveling e Manga Issho!",
+            "Richiami alle ristampe e alle uscite del 1º dicembre 2026"
+          ]
+        }
+      ],
+      "detailNote": "Comunicazione archiviata alla data di ricezione. Prezzi e condizioni sono quelli riportati nella newsletter e non certificano la disponibilità attuale.",
+      "fullText": "ULTIME NEWS DAL SITO\nSEGNALIBRI NATALIZI STAR COMICS: un segnalibro magnetico in omaggio con l’acquisto di 2 volumi qualsiasi!\nSEGNALIBRI NATALIZI STAR COMICS: un segnalibro magnetico in omaggio con l’acquisto di 2 volumi qualsiasi!\nScopri di più >\nIL MEGLIO DAI SOCIAL\nSolo Leveling!\nTutte le info qui >\nManga Issho!\nTutte le info qui >\nRISTAMPE\nUscite 01.12.2026\nTutte le info qui >\nSCOPRI LE PROSSIME USCITE",
+      "fullLinks": [],
+      "fullTextNote": "Testo editoriale originale. Rimossi footer amministrativo, dati del destinatario, markup e link di tracciamento. Per le immagini sono conservate le didascalie testuali disponibili; i contenuti privi di testo estraibile non sono ricostruiti."
+    },
+    {
       "id": "ab044ca7baa9c980623b3b9e",
       "publisher": "MangaComicsMarket",
       "language": "IT",
@@ -578,6 +773,39 @@
       "fullText": "<!DOCTYPE html>\n4 novità Bonelli questa settimana! 🤠\nBONELLI · 30 NOVEMBRE-6 DICEMBRE\n4 novità Bonelli questa settimana! 🤠\nL'Enciclopedia della Paura 2026 di Dylan Dog, Zagor Più 23, I Mondi di Dragonero 2 e I Mondi di Zagor: Il sorriso del diavolo.\nTUTTE LE USCITE BONELLI\nDylan Dog Presenta L'Enciclopedia Della Paura 2026\n€ 9,90\nVEDI LA SCHEDA\n\nZagor Più 23\n€ 7,90\nVEDI LA SCHEDA\n\nI Mondi Di Dragonero 2\n€ 7,90\nVEDI LA SCHEDA\n\nI Mondi Di Zagor 2026 1: Il Sorriso Del Diavolo\n€ 5,80\nVEDI LA SCHEDA\n\nTUTTE LE USCITE BONELLI",
       "fullLinks": [],
       "fullTextNote": "Testo editoriale estraibile dalla mail. Esclusi tracciamento, collegamenti personali, immagini e footer amministrativo."
+    },
+    {
+      "id": "a969a9f412ad4664e5b5bde5",
+      "publisher": "MangaComicsMarket",
+      "language": "IT",
+      "tags": [
+        "Manga",
+        "Uscite"
+      ],
+      "subject": "💫 Fool Night 11, Stella Next to Me 1 e le novità Dynit",
+      "receivedAt": "2026-12-04T13:28:22.000Z",
+      "summary": "Le sei novità Dynit segnalate dal negozio: Fool Night 11, And Then, She Became Mina 2, Honey Lemon Soda 9, Dealing With Mikadono Sisters 3 e Stella Next To Me 1 in due versioni.",
+      "highlights": [
+        "Fool Night 11 · € 12,90",
+        "And Then, She Became Mina 2 · € 12,90",
+        "Stella Next To Me 1, anche in variant · € 7,50"
+      ],
+      "sourceUrl": "https://www.mangacomicsmarket.it/",
+      "sourceType": "publisher-site",
+      "sections": [
+        {
+          "title": "Segnalazioni della newsletter",
+          "items": [
+            "Fool Night 11 · € 12,90",
+            "And Then, She Became Mina 2 · € 12,90",
+            "Stella Next To Me 1, anche in variant · € 7,50"
+          ]
+        }
+      ],
+      "detailNote": "Comunicazione archiviata alla data di ricezione. Prezzi e condizioni sono quelli riportati nella newsletter e non certificano la disponibilità attuale.",
+      "fullText": "6 novità Dynit questa settimana! 💫\nDYNIT · 30 NOVEMBRE-6 DICEMBRE\n6 novità Dynit questa settimana! 💫\nFool Night 11, And Then, She Became Mina 2, Honey Lemon Soda 9 e il primo volume di Stella Next to Me, anche in variant.\nTUTTE LE USCITE DYNIT\nFool Night 11\n€ 12,90\nVEDI LA SCHEDA\nAnd Then, She Became Mina 2 (Dynit)\n€ 12,90\nVEDI LA SCHEDA\nHoney Lemon Soda 9 (Dynit)\n€ 7,50\nVEDI LA SCHEDA\nDealing With Mikadono Sisters Is A Breeze 3 (Dynit)\n€ 7,50\nVEDI LA SCHEDA\nStella Next To Me 1 (Dynit)\n€ 7,50\nVEDI LA SCHEDA\nVARIANT\nStella Next To Me 1 (Dynit)\n€ 7,50\nVEDI LA SCHEDA\nTUTTE LE USCITE DYNIT",
+      "fullLinks": [],
+      "fullTextNote": "Testo editoriale originale. Rimossi footer amministrativo, dati del destinatario, markup e link di tracciamento. Per le immagini sono conservate le didascalie testuali disponibili; i contenuti privi di testo estraibile non sono ricostruiti."
     },
     {
       "id": "2e59e15c055f68f32cefb98e",
@@ -642,74 +870,6 @@
       "fullText": "<!DOCTYPE html>\n3 novità DC questa settimana! 🦇\nDC · 30 NOVEMBRE-6 DICEMBRE\n3 novità DC questa settimana! 🦇\nIl primo DC Omnibus di Lanterna Verde di Geoff Johns, The Nice House by the Sea 2: Gioco mortale e Vertigo Presenta 2.\nTUTTE LE USCITE DC\nVertigo Presenta 2\n€ 9,00\nACQUISTA\n\nDC Omnibus Lanterna Verde Di Geoff Johns 1\n€ 102,00\nVEDI LA SCHEDA\n\nThe Nice House By The Sea 2: Gioco Mortale\n€ 28,00\nVEDI LA SCHEDA\n\nTUTTE LE USCITE DC",
       "fullLinks": [],
       "fullTextNote": "Testo editoriale estraibile dalla mail. Esclusi tracciamento, collegamenti personali, immagini e footer amministrativo."
-    },
-    {
-      "id": "53f618d6ffcfbed842f7978d",
-      "publisher": "Star Comics",
-      "language": "IT",
-      "tags": [
-        "Manga",
-        "Uscite",
-        "Ristampe",
-        "Promozioni"
-      ],
-      "subject": "Ultime novità dall'universo STAR COMICS",
-      "receivedAt": "2026-12-05T10:01:52.000Z",
-      "summary": "Segnalibri magnetici natalizi, contenuti dedicati a Solo Leveling e Manga Issho!, ristampe e prossime uscite.",
-      "highlights": [
-        "Segnalibro magnetico natalizio in omaggio con l’acquisto di due volumi",
-        "Contenuti social dedicati a Solo Leveling e Manga Issho!",
-        "Richiami alle ristampe e alle uscite del 1º dicembre 2026"
-      ],
-      "sourceUrl": "https://www.starcomics.com/",
-      "sourceType": "publisher-site",
-      "sections": [
-        {
-          "title": "Segnalazioni della newsletter",
-          "items": [
-            "Segnalibro magnetico natalizio in omaggio con l’acquisto di due volumi",
-            "Contenuti social dedicati a Solo Leveling e Manga Issho!",
-            "Richiami alle ristampe e alle uscite del 1º dicembre 2026"
-          ]
-        }
-      ],
-      "detailNote": "Comunicazione archiviata alla data di ricezione. Prezzi e condizioni sono quelli riportati nella newsletter e non certificano la disponibilità attuale.",
-      "fullText": "ULTIME NEWS DAL SITO\nSEGNALIBRI NATALIZI STAR COMICS: un segnalibro magnetico in omaggio con l’acquisto di 2 volumi qualsiasi!\nSEGNALIBRI NATALIZI STAR COMICS: un segnalibro magnetico in omaggio con l’acquisto di 2 volumi qualsiasi!\nScopri di più >\nIL MEGLIO DAI SOCIAL\nSolo Leveling!\nTutte le info qui >\nManga Issho!\nTutte le info qui >\nRISTAMPE\nUscite 01.12.2026\nTutte le info qui >\nSCOPRI LE PROSSIME USCITE",
-      "fullLinks": [],
-      "fullTextNote": "Testo editoriale originale. Rimossi footer amministrativo, dati del destinatario, markup e link di tracciamento. Per le immagini sono conservate le didascalie testuali disponibili; i contenuti privi di testo estraibile non sono ricostruiti."
-    },
-    {
-      "id": "a969a9f412ad4664e5b5bde5",
-      "publisher": "MangaComicsMarket",
-      "language": "IT",
-      "tags": [
-        "Manga",
-        "Uscite"
-      ],
-      "subject": "💫 Fool Night 11, Stella Next to Me 1 e le novità Dynit",
-      "receivedAt": "2026-12-04T13:28:22.000Z",
-      "summary": "Le sei novità Dynit segnalate dal negozio: Fool Night 11, And Then, She Became Mina 2, Honey Lemon Soda 9, Dealing With Mikadono Sisters 3 e Stella Next To Me 1 in due versioni.",
-      "highlights": [
-        "Fool Night 11 · € 12,90",
-        "And Then, She Became Mina 2 · € 12,90",
-        "Stella Next To Me 1, anche in variant · € 7,50"
-      ],
-      "sourceUrl": "https://www.mangacomicsmarket.it/",
-      "sourceType": "publisher-site",
-      "sections": [
-        {
-          "title": "Segnalazioni della newsletter",
-          "items": [
-            "Fool Night 11 · € 12,90",
-            "And Then, She Became Mina 2 · € 12,90",
-            "Stella Next To Me 1, anche in variant · € 7,50"
-          ]
-        }
-      ],
-      "detailNote": "Comunicazione archiviata alla data di ricezione. Prezzi e condizioni sono quelli riportati nella newsletter e non certificano la disponibilità attuale.",
-      "fullText": "6 novità Dynit questa settimana! 💫\nDYNIT · 30 NOVEMBRE-6 DICEMBRE\n6 novità Dynit questa settimana! 💫\nFool Night 11, And Then, She Became Mina 2, Honey Lemon Soda 9 e il primo volume di Stella Next to Me, anche in variant.\nTUTTE LE USCITE DYNIT\nFool Night 11\n€ 12,90\nVEDI LA SCHEDA\nAnd Then, She Became Mina 2 (Dynit)\n€ 12,90\nVEDI LA SCHEDA\nHoney Lemon Soda 9 (Dynit)\n€ 7,50\nVEDI LA SCHEDA\nDealing With Mikadono Sisters Is A Breeze 3 (Dynit)\n€ 7,50\nVEDI LA SCHEDA\nStella Next To Me 1 (Dynit)\n€ 7,50\nVEDI LA SCHEDA\nVARIANT\nStella Next To Me 1 (Dynit)\n€ 7,50\nVEDI LA SCHEDA\nTUTTE LE USCITE DYNIT",
-      "fullLinks": [],
-      "fullTextNote": "Testo editoriale originale. Rimossi footer amministrativo, dati del destinatario, markup e link di tracciamento. Per le immagini sono conservate le didascalie testuali disponibili; i contenuti privi di testo estraibile non sono ricostruiti."
     },
     {
       "id": "efbcb41a3eb943379fdd958a",

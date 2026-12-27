@@ -23168,8 +23168,8 @@
       "streaming": [],
       "streamingSource": "",
       "checkedAt": "2026-10-26T19:28:55.173960+00:00",
-      "scheduleCheckedAt": "2026-12-05T15:11:46.213469+01:00",
-      "scheduleSource": "https://myanimelist.net/anime/season/2027/spring",
+      "scheduleCheckedAt": "2026-12-27T19:36:26.727Z",
+      "scheduleSource": "https://gundam-official.com/titles/rg-project/xarx-zero/",
       "releaseStatus": "Annunciato",
       "synopsisNote": "Breve sintesi editoriale della premessa o del progetto riportati da MAL.",
       "synopsisSource": "https://myanimelist.net/anime/64667/Kidou_Senshi_Gundam_RG__XARX-ZERO",
@@ -23178,7 +23178,7 @@
         "https://gundam-official.com/titles/rg-project/xarx-zero/"
       ],
       "releaseWindow": "Aprile – Giugno 2027",
-      "scheduleNote": "Presente nel palinsesto MAL Spring 2027. Giorno di debutto, episodi e streaming italiano sono indicati solo se già verificati; la programmazione può cambiare.",
+      "scheduleNote": "Aprile 2027 annunciato; giorno e mercato italiano da confermare.",
       "seasonListingCheckedAt": "2026-12-05T15:11:46.213469+01:00",
       "seasonListingSource": "https://myanimelist.net/anime/season/2027/spring"
     },
@@ -23399,8 +23399,8 @@
       "streaming": [],
       "streamingSource": "",
       "checkedAt": "2026-10-26T19:28:55.173960+00:00",
-      "scheduleCheckedAt": "2026-12-05T15:11:46.213469+01:00",
-      "scheduleSource": "https://myanimelist.net/anime/season/2027/spring",
+      "scheduleCheckedAt": "2026-12-27T19:36:26.727Z",
+      "scheduleSource": "https://the-vermilion-mask.com",
       "releaseStatus": "Annunciato",
       "synopsisNote": "Breve sintesi editoriale della premessa o del progetto riportati da MAL.",
       "synopsisSource": "https://myanimelist.net/anime/63811/Shuiro_no_Kamen_Part_2",
@@ -23409,7 +23409,7 @@
         "https://the-vermilion-mask.com"
       ],
       "releaseWindow": "Aprile – Giugno 2027",
-      "scheduleNote": "Presente nel palinsesto MAL Spring 2027. Giorno di debutto, episodi e streaming italiano sono indicati solo se già verificati; la programmazione può cambiare.",
+      "scheduleNote": "Secondo cour annunciato per aprile 2027; giorno e mercato italiano da confermare.",
       "seasonListingCheckedAt": "2026-12-05T15:11:46.213469+01:00",
       "seasonListingSource": "https://myanimelist.net/anime/season/2027/spring"
     },
@@ -24482,7 +24482,7 @@
       "source": "Manga",
       "episodes": null,
       "duration": "0 min",
-      "releaseDate": "2027-01",
+      "releaseDate": "2027-01-09",
       "score": "0",
       "image": "https://cdn.myanimelist.net/images/anime/1938/160631.jpg",
       "adult": false,
@@ -24490,8 +24490,8 @@
       "streaming": [],
       "streamingSource": "",
       "checkedAt": "2026-11-03T23:21:11.944519+00:00",
-      "scheduleCheckedAt": "2026-12-05T15:11:46.213469+01:00",
-      "scheduleSource": "https://myanimelist.net/anime/season/2027/winter",
+      "scheduleCheckedAt": "2026-12-27T19:36:26.727Z",
+      "scheduleSource": "https://www.murcielago-anime.com/",
       "detailsChecked": true,
       "synopsisNote": "Sintesi editoriale della premessa riportata nella scheda MAL; non anticipa contenuti o date non annunciati.",
       "synopsisSource": "https://myanimelist.net/anime/64555/Murciélago",
@@ -24499,8 +24499,8 @@
       "officialSources": [
         "https://www.murcielago-anime.com/"
       ],
-      "releaseWindow": "Gennaio – Marzo 2027",
-      "scheduleNote": "Presente nel palinsesto MAL Winter 2027, soggetto a variazioni. La collocazione stagionale non conferma un giorno di debutto o uno streaming italiano.",
+      "releaseWindow": "9 gennaio 2027 (Giappone)",
+      "scheduleNote": "Debutto televisivo giapponese 9 gennaio 2027, streaming italiano non confermato.",
       "seasonListingCheckedAt": "2026-12-05T15:11:46.213469+01:00",
       "seasonListingSource": "https://myanimelist.net/anime/season/2027/winter"
     },
@@ -27805,6 +27805,6 @@
       "scheduleNote": "Collocazione MAL soggetta a variazioni; streaming italiano solo se documentato separatamente."
     }
   },
-  "refreshNote": "Ultimo aggiornamento dei palinsesti MAL: 5 dicembre 2026. Verifica mirata del 13 dicembre su otto schede, con fonti ufficiali e distinzione tra debutto e streaming in Italia.",
-  "editorialCheckedAt": "2026-12-13"
+  "refreshNote": "Verifiche stagionali: conferme ufficiali e distinzione tra debutto e streaming in Italia; aggiornamenti editoriali del 27 dicembre in Seasons.",
+  "editorialCheckedAt": "2026-12-27"
 }

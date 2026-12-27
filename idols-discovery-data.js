@@ -43,7 +43,9 @@ Object.assign(sources,{
  fruitzipper:{label:'FRUITS ZIPPER · profili e social membri',url:'https://kawaiilab.asobisystem.com/news/2/',kind:'agenzia ufficiale'},
  candytune:{label:'CANDY TUNE · profili e social membri',url:'https://kawaiilab.asobisystem.com/news/2/',kind:'agenzia ufficiale'}
 });
+sources.raintree={label:'Rain Tree · profili ufficiali',url:'https://rt-official.jp/member/',kind:'sito ufficiale del gruppo'};
 const groups=[
+ ['music','raintree',`朝宮 日向 / Asamiya Hinata;綾瀬 ことり / Ayase Kotori;鈴野 みお / Suzuno Mio;葉山 莉瑚 / Hayama Rico;水野 乃愛 / Mizuno Noa;遠藤 莉乃 / Endo Rino`],
  ['gravure','shueisha',`吉井明子;小野真弓;上田操;水原ゆき;井口裕香;長谷川朋加;出口亜梨沙;宮前真樹;小貫莉奈;宮部のぞみ;坂巻有紗;松本麗世;小池里奈;安藤奈々子;長谷川かすみ;小寺結花;アンジェラ芽衣;宮澤雪;野崎萌香;松川星;加藤玲菜;新堂円子;すずら;冴島なな;宮越虹海;清埜きり;菊地姫奈;眞木花;月山鈴音;星名美津紀;入間ゆい;豊島心桜;藤嶌果歩;七瀬なな;溝端葵;西澤由夏;天羽希純;渡邊渚;山岡雅弥;石田千穂;佐藤綺星;小柳歩`],
  ['gravure','youngjump',`東雲うみ;みゃこ;山本栞;髙野真央;桃田うた;月城莉奈;谷口彩菜;山田あい;蓬莱舞;櫻井おとの;旭萌花;鶴田りお;望月風花;駒井優空;黒江こはる;みことね;小柴あいり;水野Reta;稲光亜依;宮藤あどね;Märmi;姫野ひなの;沖玲萌;宮﨑想乃;和内璃乃;美登りみ;由良朱合;仙北谷ハンナ;清埜きり;璃音;十味;緑川希星;片田陽依;豊島心桜;野村るな;ブラダ;森脇梨々夏;大原円香;織莉叶;林美希;宮川みやび;榎本彩乃;佐々木ちょこ;音琴なるみ;東条澪;倉田アンナ`],
  ['gravure','gravuresocial',`吉沢朱音;星乃紗良;溝端葵;華彩なな;太田麻美;日下部ほたる;柳瀬さき`],
