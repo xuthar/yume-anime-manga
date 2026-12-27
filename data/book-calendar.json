@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T12:53:52.233795+01:00",
+  "updatedAt": "2026-12-27T13:00:20.303730+01:00",
   "timezone": "Europe/Rome",
   "sources": [
     {
@@ -7,7 +7,7 @@
       "name": "Star Comics · novel IT",
       "url": "https://www.starcomics.com/testate-fumetti/novel",
       "language": "IT",
-      "checkedAt": "2026-12-26T12:53:52.233795+01:00",
+      "checkedAt": "2026-12-27T13:00:20.303730+01:00",
       "status": "ok"
     },
     {
@@ -15,7 +15,7 @@
       "name": "AnimeClick · manga IT",
       "url": "https://www.animeclick.it/calendario-manga",
       "language": "IT",
-      "checkedAt": "2026-12-26T12:53:52.233795+01:00",
+      "checkedAt": "2026-12-27T13:00:20.303730+01:00",
       "status": "ok"
     },
     {
@@ -23,7 +23,7 @@
       "name": "AnimeClick · novel IT",
       "url": "https://www.animeclick.it/calendario-novel",
       "language": "IT",
-      "checkedAt": "2026-12-26T12:53:52.233795+01:00",
+      "checkedAt": "2026-12-27T13:00:20.303730+01:00",
       "status": "ok"
     },
     {
@@ -31,15 +31,15 @@
       "name": "Seven Seas · EN",
       "url": "https://sevenseasentertainment.com/release-dates/",
       "language": "EN",
-      "checkedAt": "2026-12-25T13:33:20.075507+01:00",
-      "status": "error"
+      "checkedAt": "2026-12-27T13:00:20.303730+01:00",
+      "status": "ok"
     },
     {
       "id": "yen-press",
       "name": "Yen Press · EN",
       "url": "https://yenpress.com/calendar",
       "language": "EN",
-      "checkedAt": "2026-12-26T12:53:52.233795+01:00",
+      "checkedAt": "2026-12-27T13:00:20.303730+01:00",
       "status": "ok"
     },
     {
@@ -47,7 +47,7 @@
       "name": "J-Novel Club · ebook EN",
       "url": "https://j-novel.club/calendar",
       "language": "EN",
-      "checkedAt": "2026-12-26T12:53:52.233795+01:00",
+      "checkedAt": "2026-12-27T13:00:20.303730+01:00",
       "status": "ok"
     }
   ],
