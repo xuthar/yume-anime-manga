@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T19:37:04.045Z",
+  "generated": "2026-12-28T13:07:49.208Z",
   "stats": {
     "total": 1455,
     "sport": 299,
@@ -16,10 +16,10 @@
       "total": 602
     },
     "japan": {
-      "photos": 131,
+      "photos": 133,
       "total": 554
     }
   },
-  "apiRequests": 89,
-  "failedRequests": 224
+  "apiRequests": 110,
+  "failedRequests": 291
 }
