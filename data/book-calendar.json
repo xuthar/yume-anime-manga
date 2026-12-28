@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T13:00:20.303730+01:00",
+  "updatedAt": "2026-12-28T15:46:25.055882+01:00",
   "timezone": "Europe/Rome",
   "sources": [
     {
@@ -7,7 +7,7 @@
       "name": "Star Comics · novel IT",
       "url": "https://www.starcomics.com/testate-fumetti/novel",
       "language": "IT",
-      "checkedAt": "2026-12-27T13:00:20.303730+01:00",
+      "checkedAt": "2026-12-28T15:46:25.055882+01:00",
       "status": "ok"
     },
     {
@@ -15,7 +15,7 @@
       "name": "AnimeClick · manga IT",
       "url": "https://www.animeclick.it/calendario-manga",
       "language": "IT",
-      "checkedAt": "2026-12-27T13:00:20.303730+01:00",
+      "checkedAt": "2026-12-28T15:46:25.055882+01:00",
       "status": "ok"
     },
     {
@@ -23,7 +23,7 @@
       "name": "AnimeClick · novel IT",
       "url": "https://www.animeclick.it/calendario-novel",
       "language": "IT",
-      "checkedAt": "2026-12-27T13:00:20.303730+01:00",
+      "checkedAt": "2026-12-28T15:46:25.055882+01:00",
       "status": "ok"
     },
     {
@@ -31,7 +31,7 @@
       "name": "Seven Seas · EN",
       "url": "https://sevenseasentertainment.com/release-dates/",
       "language": "EN",
-      "checkedAt": "2026-12-27T13:00:20.303730+01:00",
+      "checkedAt": "2026-12-28T15:46:25.055882+01:00",
       "status": "ok"
     },
     {
@@ -39,7 +39,7 @@
       "name": "Yen Press · EN",
       "url": "https://yenpress.com/calendar",
       "language": "EN",
-      "checkedAt": "2026-12-27T13:00:20.303730+01:00",
+      "checkedAt": "2026-12-28T15:46:25.055882+01:00",
       "status": "ok"
     },
     {
@@ -47,7 +47,7 @@
       "name": "J-Novel Club · ebook EN",
       "url": "https://j-novel.club/calendar",
       "language": "EN",
-      "checkedAt": "2026-12-27T13:00:20.303730+01:00",
+      "checkedAt": "2026-12-28T15:46:25.055882+01:00",
       "status": "ok"
     }
   ],
@@ -11519,50 +11519,6 @@
     },
     {
       "date": "2026-12-30",
-      "title": "Blood Bank - Stagione III 4",
-      "series": "Blood Bank",
-      "publisher": "JPOP",
-      "language": "IT",
-      "kind": "manga",
-      "edition": "Edizione italiana",
-      "url": "https://www.animeclick.it/edizione/3111869/blood-bank-stagione-iii",
-      "sourceId": "animeclick-manga"
-    },
-    {
-      "date": "2026-12-30",
-      "title": "Don't Call it Mystery 16",
-      "series": "Don't Call it Mystery",
-      "publisher": "JPOP",
-      "language": "IT",
-      "kind": "manga",
-      "edition": "Edizione italiana",
-      "url": "https://www.animeclick.it/edizione/3113232/dont-call-it-mystery",
-      "sourceId": "animeclick-manga"
-    },
-    {
-      "date": "2026-12-30",
-      "title": "My dress-up darling - Bisque Doll Kiss",
-      "series": "My dress-up darling - Bisque Doll Kiss",
-      "publisher": "JPOP",
-      "language": "IT",
-      "kind": "manga",
-      "edition": "Edizione italiana",
-      "url": "https://www.animeclick.it/edizione/3112749/my-dress-up-darling-bisque-doll-kiss",
-      "sourceId": "animeclick-manga"
-    },
-    {
-      "date": "2026-12-30",
-      "title": "Pokémon: Mewtwo colpisce ancora – L'evoluzione",
-      "series": "Pokémon: Mewtwo colpisce ancora – L'evoluzione",
-      "publisher": "JPOP",
-      "language": "IT",
-      "kind": "manga",
-      "edition": "Edizione italiana",
-      "url": "https://www.animeclick.it/edizione/3112750/pok%C3%A9mon-mewtwo-colpisce-ancora-levoluzione",
-      "sourceId": "animeclick-manga"
-    },
-    {
-      "date": "2026-12-30",
       "title": "Shimazaki nella terra della pace 12",
       "series": "Shimazaki nella terra della pace",
       "publisher": "JPOP",
@@ -11592,28 +11548,6 @@
       "kind": "manga",
       "edition": "Edizione italiana",
       "url": "https://www.animeclick.it/edizione/3111633/the-rising-of-the-shield-hero",
-      "sourceId": "animeclick-manga"
-    },
-    {
-      "date": "2026-12-30",
-      "title": "Tokyo Ghoul:re Deluxe Box 2",
-      "series": "Tokyo Ghoul:re",
-      "publisher": "JPOP",
-      "language": "IT",
-      "kind": "manga",
-      "edition": "Edizione italiana",
-      "url": "https://www.animeclick.it/edizione/3113252/tokyo-ghoul-re-deluxe-box",
-      "sourceId": "animeclick-manga"
-    },
-    {
-      "date": "2026-12-30",
-      "title": "Una meteora tra i fiori 4",
-      "series": "Una meteora tra i fiori",
-      "publisher": "JPOP",
-      "language": "IT",
-      "kind": "manga",
-      "edition": "Edizione italiana",
-      "url": "https://www.animeclick.it/edizione/3112435/una-meteora-tra-i-fiori",
       "sourceId": "animeclick-manga"
     },
     {
