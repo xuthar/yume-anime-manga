@@ -1,6 +1,6 @@
 {
   "artist": "AVAM",
-  "checkedAt": "2026-11-02",
+  "checkedAt": "2026-12-28",
   "groupImage": "https://avam-fc.com/images/parts/%E8%BB%BD%E9%87%8F%E7%89%88_IMG_9125.jpg",
   "members": [
     {
@@ -245,15 +245,15 @@
       "title": "Lovely♡devil",
       "date": "2026-12-22",
       "kind": "ep",
-      "note": "ANNUNCIATO · primo mini-album CD, uscita prevista 22 dicembre 2026. 8 confezioni (AVAM + 7 individuali) riunite in una sola pubblicazione, non 8 album. Scaletta AVAM盤 secondo Rakuten Books; i bonus delle altre varianti non sono attribuiti senza conferma. Il singolo digitale omonimo del 6 agosto resta una pubblicazione storica distinta.",
-      "source": "https://avam-fc.com/news/detail/116",
-      "trackSource": "https://avam-fc.com/news/detail/116",
+      "note": "PUBBLICATO · primo mini-album CD, 22 dicembre 2026. Otto confezioni: AVAM e sette individuali, con la settima traccia sostituita dalla versione solista del brano omonimo nelle edizioni individuali. Il singolo digitale del 6 agosto resta distinto.",
+      "source": "https://prtimes.com/main/html/rd/p/000009406.000016756.html",
+      "trackSource": "https://prtimes.com/main/html/rd/p/000009406.000016756.html",
       "defaultEdition": 0,
       "editions": [
         {
           "label": "AVAM盤 · CD · 22/12/2026 · 7 brani",
           "cover": "",
-          "source": "https://books.rakuten.co.jp/rb/18798553/",
+          "source": "https://prtimes.com/main/html/rd/p/000009406.000016756.html",
           "sourceLabel": "Fonte della pubblicazione e della scaletta",
           "discs": [
             {
@@ -296,10 +296,374 @@
                   "spotify": "https://open.spotify.com/search/AVAM%20Lovely%E2%99%A1devil"
                 },
                 {
-                  "title": "Overture(SE)",
+                  "title": "Overture",
                   "youtube": "https://www.youtube.com/results?search_query=AVAM%20Overture(SE)%20official",
                   "youtubeType": "search",
                   "spotify": "https://open.spotify.com/search/AVAM%20Overture(SE)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": "大原乙葉盤 · CD",
+          "cover": "",
+          "source": "https://prtimes.com/main/html/rd/p/000009406.000016756.html",
+          "sourceLabel": "Fonte della pubblicazione e della scaletta",
+          "discs": [
+            {
+              "label": "Brani documentati",
+              "tracks": [
+                {
+                  "title": "ワルイレンアイ",
+                  "youtube": "https://www.youtube.com/results?search_query=AVAM%20%E3%83%AF%E3%83%AB%E3%82%A4%E3%83%AC%E3%83%B3%E3%82%A2%E3%82%A4%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/AVAM%20%E3%83%AF%E3%83%AB%E3%82%A4%E3%83%AC%E3%83%B3%E3%82%A2%E3%82%A4"
+                },
+                {
+                  "title": "Warning：Love you",
+                  "youtube": "https://www.youtube.com/results?search_query=AVAM%20Warning%EF%BC%9ALove%20you%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/AVAM%20Warning%EF%BC%9ALove%20you"
+                },
+                {
+                  "title": "I♡シズム",
+                  "youtube": "https://www.youtube.com/results?search_query=AVAM%20I%E2%99%A1%E3%82%B7%E3%82%BA%E3%83%A0%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/AVAM%20I%E2%99%A1%E3%82%B7%E3%82%BA%E3%83%A0"
+                },
+                {
+                  "title": "クレール",
+                  "youtube": "https://www.youtube.com/results?search_query=AVAM%20%E3%82%AF%E3%83%AC%E3%83%BC%E3%83%AB%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/AVAM%20%E3%82%AF%E3%83%AC%E3%83%BC%E3%83%AB"
+                },
+                {
+                  "title": "てれぱしい♡はあと",
+                  "youtube": "https://www.youtube.com/results?search_query=AVAM%20%E3%81%A6%E3%82%8C%E3%81%B1%E3%81%97%E3%81%84%E2%99%A1%E3%81%AF%E3%81%82%E3%81%A8%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/AVAM%20%E3%81%A6%E3%82%8C%E3%81%B1%E3%81%97%E3%81%84%E2%99%A1%E3%81%AF%E3%81%82%E3%81%A8"
+                },
+                {
+                  "title": "Lovely♡devil",
+                  "youtube": "https://www.youtube.com/results?search_query=AVAM%20Lovely%E2%99%A1devil%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/AVAM%20Lovely%E2%99%A1devil"
+                },
+                {
+                  "title": "Lovely♡devil (大原乙葉 solo ver.)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": "桔梗花香盤 · CD",
+          "cover": "",
+          "source": "https://prtimes.com/main/html/rd/p/000009406.000016756.html",
+          "sourceLabel": "Fonte della pubblicazione e della scaletta",
+          "discs": [
+            {
+              "label": "Brani documentati",
+              "tracks": [
+                {
+                  "title": "ワルイレンアイ",
+                  "youtube": "https://www.youtube.com/results?search_query=AVAM%20%E3%83%AF%E3%83%AB%E3%82%A4%E3%83%AC%E3%83%B3%E3%82%A2%E3%82%A4%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/AVAM%20%E3%83%AF%E3%83%AB%E3%82%A4%E3%83%AC%E3%83%B3%E3%82%A2%E3%82%A4"
+                },
+                {
+                  "title": "Warning：Love you",
+                  "youtube": "https://www.youtube.com/results?search_query=AVAM%20Warning%EF%BC%9ALove%20you%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/AVAM%20Warning%EF%BC%9ALove%20you"
+                },
+                {
+                  "title": "I♡シズム",
+                  "youtube": "https://www.youtube.com/results?search_query=AVAM%20I%E2%99%A1%E3%82%B7%E3%82%BA%E3%83%A0%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/AVAM%20I%E2%99%A1%E3%82%B7%E3%82%BA%E3%83%A0"
+                },
+                {
+                  "title": "クレール",
+                  "youtube": "https://www.youtube.com/results?search_query=AVAM%20%E3%82%AF%E3%83%AC%E3%83%BC%E3%83%AB%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/AVAM%20%E3%82%AF%E3%83%AC%E3%83%BC%E3%83%AB"
+                },
+                {
+                  "title": "てれぱしい♡はあと",
+                  "youtube": "https://www.youtube.com/results?search_query=AVAM%20%E3%81%A6%E3%82%8C%E3%81%B1%E3%81%97%E3%81%84%E2%99%A1%E3%81%AF%E3%81%82%E3%81%A8%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/AVAM%20%E3%81%A6%E3%82%8C%E3%81%B1%E3%81%97%E3%81%84%E2%99%A1%E3%81%AF%E3%81%82%E3%81%A8"
+                },
+                {
+                  "title": "Lovely♡devil",
+                  "youtube": "https://www.youtube.com/results?search_query=AVAM%20Lovely%E2%99%A1devil%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/AVAM%20Lovely%E2%99%A1devil"
+                },
+                {
+                  "title": "Lovely♡devil (桔梗花香 solo ver.)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": "佐伯七海盤 · CD",
+          "cover": "",
+          "source": "https://prtimes.com/main/html/rd/p/000009406.000016756.html",
+          "sourceLabel": "Fonte della pubblicazione e della scaletta",
+          "discs": [
+            {
+              "label": "Brani documentati",
+              "tracks": [
+                {
+                  "title": "ワルイレンアイ",
+                  "youtube": "https://www.youtube.com/results?search_query=AVAM%20%E3%83%AF%E3%83%AB%E3%82%A4%E3%83%AC%E3%83%B3%E3%82%A2%E3%82%A4%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/AVAM%20%E3%83%AF%E3%83%AB%E3%82%A4%E3%83%AC%E3%83%B3%E3%82%A2%E3%82%A4"
+                },
+                {
+                  "title": "Warning：Love you",
+                  "youtube": "https://www.youtube.com/results?search_query=AVAM%20Warning%EF%BC%9ALove%20you%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/AVAM%20Warning%EF%BC%9ALove%20you"
+                },
+                {
+                  "title": "I♡シズム",
+                  "youtube": "https://www.youtube.com/results?search_query=AVAM%20I%E2%99%A1%E3%82%B7%E3%82%BA%E3%83%A0%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/AVAM%20I%E2%99%A1%E3%82%B7%E3%82%BA%E3%83%A0"
+                },
+                {
+                  "title": "クレール",
+                  "youtube": "https://www.youtube.com/results?search_query=AVAM%20%E3%82%AF%E3%83%AC%E3%83%BC%E3%83%AB%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/AVAM%20%E3%82%AF%E3%83%AC%E3%83%BC%E3%83%AB"
+                },
+                {
+                  "title": "てれぱしい♡はあと",
+                  "youtube": "https://www.youtube.com/results?search_query=AVAM%20%E3%81%A6%E3%82%8C%E3%81%B1%E3%81%97%E3%81%84%E2%99%A1%E3%81%AF%E3%81%82%E3%81%A8%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/AVAM%20%E3%81%A6%E3%82%8C%E3%81%B1%E3%81%97%E3%81%84%E2%99%A1%E3%81%AF%E3%81%82%E3%81%A8"
+                },
+                {
+                  "title": "Lovely♡devil",
+                  "youtube": "https://www.youtube.com/results?search_query=AVAM%20Lovely%E2%99%A1devil%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/AVAM%20Lovely%E2%99%A1devil"
+                },
+                {
+                  "title": "Lovely♡devil (佐伯七海 solo ver.)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": "東雲青空盤 · CD",
+          "cover": "",
+          "source": "https://prtimes.com/main/html/rd/p/000009406.000016756.html",
+          "sourceLabel": "Fonte della pubblicazione e della scaletta",
+          "discs": [
+            {
+              "label": "Brani documentati",
+              "tracks": [
+                {
+                  "title": "ワルイレンアイ",
+                  "youtube": "https://www.youtube.com/results?search_query=AVAM%20%E3%83%AF%E3%83%AB%E3%82%A4%E3%83%AC%E3%83%B3%E3%82%A2%E3%82%A4%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/AVAM%20%E3%83%AF%E3%83%AB%E3%82%A4%E3%83%AC%E3%83%B3%E3%82%A2%E3%82%A4"
+                },
+                {
+                  "title": "Warning：Love you",
+                  "youtube": "https://www.youtube.com/results?search_query=AVAM%20Warning%EF%BC%9ALove%20you%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/AVAM%20Warning%EF%BC%9ALove%20you"
+                },
+                {
+                  "title": "I♡シズム",
+                  "youtube": "https://www.youtube.com/results?search_query=AVAM%20I%E2%99%A1%E3%82%B7%E3%82%BA%E3%83%A0%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/AVAM%20I%E2%99%A1%E3%82%B7%E3%82%BA%E3%83%A0"
+                },
+                {
+                  "title": "クレール",
+                  "youtube": "https://www.youtube.com/results?search_query=AVAM%20%E3%82%AF%E3%83%AC%E3%83%BC%E3%83%AB%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/AVAM%20%E3%82%AF%E3%83%AC%E3%83%BC%E3%83%AB"
+                },
+                {
+                  "title": "てれぱしい♡はあと",
+                  "youtube": "https://www.youtube.com/results?search_query=AVAM%20%E3%81%A6%E3%82%8C%E3%81%B1%E3%81%97%E3%81%84%E2%99%A1%E3%81%AF%E3%81%82%E3%81%A8%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/AVAM%20%E3%81%A6%E3%82%8C%E3%81%B1%E3%81%97%E3%81%84%E2%99%A1%E3%81%AF%E3%81%82%E3%81%A8"
+                },
+                {
+                  "title": "Lovely♡devil",
+                  "youtube": "https://www.youtube.com/results?search_query=AVAM%20Lovely%E2%99%A1devil%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/AVAM%20Lovely%E2%99%A1devil"
+                },
+                {
+                  "title": "Lovely♡devil (東雲青空 solo ver.)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": "小鳥遊あみ盤 · CD",
+          "cover": "",
+          "source": "https://prtimes.com/main/html/rd/p/000009406.000016756.html",
+          "sourceLabel": "Fonte della pubblicazione e della scaletta",
+          "discs": [
+            {
+              "label": "Brani documentati",
+              "tracks": [
+                {
+                  "title": "ワルイレンアイ",
+                  "youtube": "https://www.youtube.com/results?search_query=AVAM%20%E3%83%AF%E3%83%AB%E3%82%A4%E3%83%AC%E3%83%B3%E3%82%A2%E3%82%A4%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/AVAM%20%E3%83%AF%E3%83%AB%E3%82%A4%E3%83%AC%E3%83%B3%E3%82%A2%E3%82%A4"
+                },
+                {
+                  "title": "Warning：Love you",
+                  "youtube": "https://www.youtube.com/results?search_query=AVAM%20Warning%EF%BC%9ALove%20you%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/AVAM%20Warning%EF%BC%9ALove%20you"
+                },
+                {
+                  "title": "I♡シズム",
+                  "youtube": "https://www.youtube.com/results?search_query=AVAM%20I%E2%99%A1%E3%82%B7%E3%82%BA%E3%83%A0%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/AVAM%20I%E2%99%A1%E3%82%B7%E3%82%BA%E3%83%A0"
+                },
+                {
+                  "title": "クレール",
+                  "youtube": "https://www.youtube.com/results?search_query=AVAM%20%E3%82%AF%E3%83%AC%E3%83%BC%E3%83%AB%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/AVAM%20%E3%82%AF%E3%83%AC%E3%83%BC%E3%83%AB"
+                },
+                {
+                  "title": "てれぱしい♡はあと",
+                  "youtube": "https://www.youtube.com/results?search_query=AVAM%20%E3%81%A6%E3%82%8C%E3%81%B1%E3%81%97%E3%81%84%E2%99%A1%E3%81%AF%E3%81%82%E3%81%A8%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/AVAM%20%E3%81%A6%E3%82%8C%E3%81%B1%E3%81%97%E3%81%84%E2%99%A1%E3%81%AF%E3%81%82%E3%81%A8"
+                },
+                {
+                  "title": "Lovely♡devil",
+                  "youtube": "https://www.youtube.com/results?search_query=AVAM%20Lovely%E2%99%A1devil%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/AVAM%20Lovely%E2%99%A1devil"
+                },
+                {
+                  "title": "Lovely♡devil (小鳥遊あみ solo ver.)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": "月深乃絢盤 · CD",
+          "cover": "",
+          "source": "https://prtimes.com/main/html/rd/p/000009406.000016756.html",
+          "sourceLabel": "Fonte della pubblicazione e della scaletta",
+          "discs": [
+            {
+              "label": "Brani documentati",
+              "tracks": [
+                {
+                  "title": "ワルイレンアイ",
+                  "youtube": "https://www.youtube.com/results?search_query=AVAM%20%E3%83%AF%E3%83%AB%E3%82%A4%E3%83%AC%E3%83%B3%E3%82%A2%E3%82%A4%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/AVAM%20%E3%83%AF%E3%83%AB%E3%82%A4%E3%83%AC%E3%83%B3%E3%82%A2%E3%82%A4"
+                },
+                {
+                  "title": "Warning：Love you",
+                  "youtube": "https://www.youtube.com/results?search_query=AVAM%20Warning%EF%BC%9ALove%20you%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/AVAM%20Warning%EF%BC%9ALove%20you"
+                },
+                {
+                  "title": "I♡シズム",
+                  "youtube": "https://www.youtube.com/results?search_query=AVAM%20I%E2%99%A1%E3%82%B7%E3%82%BA%E3%83%A0%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/AVAM%20I%E2%99%A1%E3%82%B7%E3%82%BA%E3%83%A0"
+                },
+                {
+                  "title": "クレール",
+                  "youtube": "https://www.youtube.com/results?search_query=AVAM%20%E3%82%AF%E3%83%AC%E3%83%BC%E3%83%AB%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/AVAM%20%E3%82%AF%E3%83%AC%E3%83%BC%E3%83%AB"
+                },
+                {
+                  "title": "てれぱしい♡はあと",
+                  "youtube": "https://www.youtube.com/results?search_query=AVAM%20%E3%81%A6%E3%82%8C%E3%81%B1%E3%81%97%E3%81%84%E2%99%A1%E3%81%AF%E3%81%82%E3%81%A8%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/AVAM%20%E3%81%A6%E3%82%8C%E3%81%B1%E3%81%97%E3%81%84%E2%99%A1%E3%81%AF%E3%81%82%E3%81%A8"
+                },
+                {
+                  "title": "Lovely♡devil",
+                  "youtube": "https://www.youtube.com/results?search_query=AVAM%20Lovely%E2%99%A1devil%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/AVAM%20Lovely%E2%99%A1devil"
+                },
+                {
+                  "title": "Lovely♡devil (月深乃絢 solo ver.)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": "姫宮ゆか盤 · CD",
+          "cover": "",
+          "source": "https://prtimes.com/main/html/rd/p/000009406.000016756.html",
+          "sourceLabel": "Fonte della pubblicazione e della scaletta",
+          "discs": [
+            {
+              "label": "Brani documentati",
+              "tracks": [
+                {
+                  "title": "ワルイレンアイ",
+                  "youtube": "https://www.youtube.com/results?search_query=AVAM%20%E3%83%AF%E3%83%AB%E3%82%A4%E3%83%AC%E3%83%B3%E3%82%A2%E3%82%A4%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/AVAM%20%E3%83%AF%E3%83%AB%E3%82%A4%E3%83%AC%E3%83%B3%E3%82%A2%E3%82%A4"
+                },
+                {
+                  "title": "Warning：Love you",
+                  "youtube": "https://www.youtube.com/results?search_query=AVAM%20Warning%EF%BC%9ALove%20you%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/AVAM%20Warning%EF%BC%9ALove%20you"
+                },
+                {
+                  "title": "I♡シズム",
+                  "youtube": "https://www.youtube.com/results?search_query=AVAM%20I%E2%99%A1%E3%82%B7%E3%82%BA%E3%83%A0%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/AVAM%20I%E2%99%A1%E3%82%B7%E3%82%BA%E3%83%A0"
+                },
+                {
+                  "title": "クレール",
+                  "youtube": "https://www.youtube.com/results?search_query=AVAM%20%E3%82%AF%E3%83%AC%E3%83%BC%E3%83%AB%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/AVAM%20%E3%82%AF%E3%83%AC%E3%83%BC%E3%83%AB"
+                },
+                {
+                  "title": "てれぱしい♡はあと",
+                  "youtube": "https://www.youtube.com/results?search_query=AVAM%20%E3%81%A6%E3%82%8C%E3%81%B1%E3%81%97%E3%81%84%E2%99%A1%E3%81%AF%E3%81%82%E3%81%A8%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/AVAM%20%E3%81%A6%E3%82%8C%E3%81%B1%E3%81%97%E3%81%84%E2%99%A1%E3%81%AF%E3%81%82%E3%81%A8"
+                },
+                {
+                  "title": "Lovely♡devil",
+                  "youtube": "https://www.youtube.com/results?search_query=AVAM%20Lovely%E2%99%A1devil%20official",
+                  "youtubeType": "search",
+                  "spotify": "https://open.spotify.com/search/AVAM%20Lovely%E2%99%A1devil"
+                },
+                {
+                  "title": "Lovely♡devil (姫宮ゆか solo ver.)"
                 }
               ]
             }
