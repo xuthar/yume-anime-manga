@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T14:05:57.563860+01:00",
+  "updatedAt": "2026-12-31T14:25:56.232772+01:00",
   "timezone": "Europe/Rome",
   "sources": [
     {
@@ -7,7 +7,7 @@
       "name": "Star Comics · novel IT",
       "url": "https://www.starcomics.com/testate-fumetti/novel",
       "language": "IT",
-      "checkedAt": "2026-12-30T14:05:57.563860+01:00",
+      "checkedAt": "2026-12-31T14:25:56.232772+01:00",
       "status": "ok"
     },
     {
@@ -15,7 +15,7 @@
       "name": "AnimeClick · manga IT",
       "url": "https://www.animeclick.it/calendario-manga",
       "language": "IT",
-      "checkedAt": "2026-12-30T14:05:57.563860+01:00",
+      "checkedAt": "2026-12-31T14:25:56.232772+01:00",
       "status": "ok"
     },
     {
@@ -23,7 +23,7 @@
       "name": "AnimeClick · novel IT",
       "url": "https://www.animeclick.it/calendario-novel",
       "language": "IT",
-      "checkedAt": "2026-12-30T14:05:57.563860+01:00",
+      "checkedAt": "2026-12-31T14:25:56.232772+01:00",
       "status": "ok"
     },
     {
@@ -31,7 +31,7 @@
       "name": "Seven Seas · EN",
       "url": "https://sevenseasentertainment.com/release-dates/",
       "language": "EN",
-      "checkedAt": "2026-12-30T14:05:57.563860+01:00",
+      "checkedAt": "2026-12-31T14:25:56.232772+01:00",
       "status": "ok"
     },
     {
@@ -39,7 +39,7 @@
       "name": "Yen Press · EN",
       "url": "https://yenpress.com/calendar",
       "language": "EN",
-      "checkedAt": "2026-12-30T14:05:57.563860+01:00",
+      "checkedAt": "2026-12-31T14:25:56.232772+01:00",
       "status": "ok"
     },
     {
@@ -47,7 +47,7 @@
       "name": "J-Novel Club · ebook EN",
       "url": "https://j-novel.club/calendar",
       "language": "EN",
-      "checkedAt": "2026-12-30T14:05:57.563860+01:00",
+      "checkedAt": "2026-12-31T14:25:56.232772+01:00",
       "status": "ok"
     }
   ],
@@ -12612,6 +12612,17 @@
     },
     {
       "date": "2027-01-20",
+      "title": "My Tiny Senpai Volume 8",
+      "series": "My Tiny Senpai",
+      "publisher": "J-Novel Club",
+      "language": "EN",
+      "kind": "manga",
+      "edition": "Ebook completo · non prepubblicazione",
+      "url": "https://j-novel.club/series/my-tiny-senpai#volume-8",
+      "sourceId": "j-novel-club"
+    },
+    {
+      "date": "2027-01-20",
       "title": "Scooped Up by an S-Rank Adventurer! This White Mage Is One Heck of a Healer (Manga) Volume 7",
       "series": "Scooped Up by an S-Rank Adventurer! This White Mage Is One Heck of a Healer (Manga)",
       "publisher": "J-Novel Club",
@@ -12643,6 +12654,17 @@
       "isbn": "",
       "url": "https://sevenseasentertainment.com/books/a-serious-error-in-chihaya-chans-reputation-light-novel-vol-1-ebook/",
       "sourceId": "seven-seas"
+    },
+    {
+      "date": "2027-01-21",
+      "title": "Zero Damage Sword Saint: I Enrolled in a Magic School and Wound Up in a Contract with the Demon Queen: Volume 6",
+      "series": "Zero Damage Sword Saint: I Enrolled in a Magic School and Wound Up in a Contract with the Demon Queen",
+      "publisher": "J-Novel Club",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Ebook completo · non prepubblicazione",
+      "url": "https://j-novel.club/series/zero-damage-sword-saint-i-enrolled-in-a-magic-school-and-wound-up-in-a-contract-with-the-demon-queen#volume-6",
+      "sourceId": "j-novel-club"
     },
     {
       "date": "2027-01-26",
