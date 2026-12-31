@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-28T13:18:14.103Z",
+  "updated": "2026-12-31T13:41:58.222Z",
   "coverage": {
     "sport": {
       "photos": 135,
@@ -7036,11 +7036,13 @@
     "my:najwalatif": {
       "qid": "Q12698693",
       "name": "Najwa Latif",
-      "photo": "https://upload.wikimedia.org/wikipedia/ms/8/8e/NajwaLatif%28SemiMM26%29.jpg?utm_source=ms.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "alternates": [],
-      "file": null,
-      "source": "https://en.wikipedia.org/wiki/Najwa_Latif",
-      "license": "Wikimedia Commons / Wikipedia file: consultare la pagina del file per autore e condizioni",
+      "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Najwa_Latif_UM_2023.jpg/330px-Najwa_Latif_UM_2023.jpg",
+      "alternates": [
+        "https://upload.wikimedia.org/wikipedia/commons/8/84/Najwa_Latif_UM_2023.jpg"
+      ],
+      "file": "Najwa_Latif_UM_2023.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Najwa_Latif_UM_2023.jpg",
+      "license": "CC BY-SA 4.0",
       "verified": true,
       "identityCheck": {
         "qid": "Q12698693",
@@ -7048,7 +7050,12 @@
         "nameMatch": true,
         "portraitClaimMatches": false,
         "checkedAt": "2026-12-28T13:18:01.622Z"
-      }
+      },
+      "author": "PeaceSeekers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "width": 3765,
+      "height": 2701,
+      "rightsCheckedAt": "2026-12-31"
     },
     "np:bartikaeamrai": {
       "qid": "Q60256891",
