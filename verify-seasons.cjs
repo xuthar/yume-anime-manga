@@ -1,7 +1,7 @@
 const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
 const data=JSON.parse(fs.readFileSync('seasons.json'));
 assert.equal(data.region,'IT');assert(Object.keys(data.items).length>=587);
-const expected=new Set(['summer-2026','autumn-2026','winter-2026','winter-2027','spring-2027']);
+const expected=new Set(['summer-2026','autumn-2026','winter-2026','winter-2027','spring-2027','summer-2027']);
 assert.deepEqual(new Set(data.seasons.map(s=>s.key)),expected);
 for(const s of data.seasons){assert.equal(s.year,Number(s.key.split('-')[1]));assert(s.entries.length>0);assert.equal(new Set(s.entries.map(e=>e.id)).size,s.entries.length);for(const e of s.entries){assert(data.items[e.id]);assert.equal(typeof e.continuing,'boolean')}}
 let offers=0,plots=0;
@@ -18,7 +18,7 @@ assert.equal(vm.runInContext("safeUrl('javascript:alert(1)')",context),'');asser
 assert(!context.titleField('INGLESE','<img onerror=x>').includes('<img'));
 assert(context.titleField('INGLESE','').includes('Non indicato'));
 const parsed=fs.readFileSync('index.html','utf8');assert(parsed.includes('href="seasons.html"'));
-console.log(`PASS: 5 seasons including Winter and Spring 2027, verified seasonal IDs, ${plots} synopses/project notes, ${offers} Italian streaming offers; original titles, adult cover handling and safe rendering.`);
+console.log(`PASS: 6 seasons including Winter, Spring and Summer 2027, verified seasonal IDs, ${plots} synopses/project notes, ${offers} Italian streaming offers; original titles, adult cover handling and safe rendering.`);
 context.localStorage={getItem:key=>storage.get(key)||null,setItem:(key,value)=>storage.set(key,value)};
 assert.equal(vm.runInContext('Object.keys(readChoices()).length',context),0);
 storage.set('yume-season-choices','{"anime-1":"watch","anime-2":"skip","anime-3":"invalid","bad":"watch"}');
@@ -35,7 +35,7 @@ choice.children[0].onclick();assert.equal(vm.runInContext('readChoices()["anime-
 context.localStorage.setItem=()=>{throw Error('Storage blocked')};choice.children[1].onclick();assert.equal(vm.runInContext('seasonChoices["anime-1"]',context),'skip');
 console.log('PASS: choice validation, watch/skip exclusivity, undo, persistence and blocked-storage fallback.');
 
-assert.equal(context.releaseLabel({releaseDate:'2027-04'}),'aprile 2027 · giorno da annunciare');assert(!context.releaseLabel({releaseDate:'',releaseWindow:'Aprile – Giugno 2027'}).includes('Invalid'));for(const e of data.seasons.find(s=>s.key==='spring-2027').entries){const x=data.items[e.id];assert.equal(x.releaseStatus,'Annunciato');assert.equal(x.streaming.length,0);assert(!('progress' in x));assert(!('rating' in x));}
+assert.equal(context.releaseLabel({releaseDate:'2027-04'}),'aprile 2027 · giorno da annunciare');assert(!context.releaseLabel({releaseDate:'',releaseWindow:'Aprile – Giugno 2027'}).includes('Invalid'));for(const e of data.seasons.find(s=>s.key==='spring-2027').entries){const x=data.items[e.id];assert.equal(x.releaseStatus,'Annunciato');if(x.streaming.length)assert(x.streamingOfficialSource);assert(!('progress' in x));assert(!('rating' in x));}
 
 assert(context.matchesCategory({genres:['Hentai']},'hentai'));assert(!context.matchesCategory({genres:['Ecchi']},'hentai'));assert(!context.matchesCategory({genres:['Hentai']},'anime'));assert(context.matchesCategory({genres:['Hentai']},'all'));
 

@@ -45,7 +45,9 @@ Object.assign(sources,{
 });
 sources.raintree={label:'Rain Tree · profili ufficiali',url:'https://rt-official.jp/member/',kind:'sito ufficiale del gruppo'};
 sources.sayla={label:'SAY-LA · profili ufficiali',url:'https://www.say-la.jp/profile/',kind:'sito ufficiale del gruppo'};
+sources.juicejuice={label:'Juice=Juice · profili ufficiali Hello! Project',url:'https://helloproject.com/juicejuice/',kind:'agenzia ufficiale'};
 const groups=[
+ ['music','juicejuice',`段原瑠々 / Ruru Dambara;井上玲音 / Rei Inoue;工藤由愛 / Yume Kudo;松永里愛 / Riai Matsunaga;有澤一華 / Ichika Arisawa;入江里咲 / Risa Irie;江端妃咲 / Kisaki Ebata;石山咲良 / Sakura Ishiyama;遠藤彩加里 / Akari Endo;川嶋美楓 / Mifu Kawashima`],
  ['music','sayla',`小椋妃奈乃 / Hinano Ogura;わらび / WARABI;神崎セナ / Sena Kanzaki;芝咲智菜 / China Shibasaki;西村彩 / Aya Nishimura;星奈きょうか / Kyoka Hoshina`],
  ['music','raintree',`朝宮 日向 / Asamiya Hinata;綾瀬 ことり / Ayase Kotori;鈴野 みお / Suzuno Mio;葉山 莉瑚 / Hayama Rico;水野 乃愛 / Mizuno Noa;遠藤 莉乃 / Endo Rino`],
  ['gravure','shueisha',`吉井明子;小野真弓;上田操;水原ゆき;井口裕香;長谷川朋加;出口亜梨沙;宮前真樹;小貫莉奈;宮部のぞみ;坂巻有紗;松本麗世;小池里奈;安藤奈々子;長谷川かすみ;小寺結花;アンジェラ芽衣;宮澤雪;野崎萌香;松川星;加藤玲菜;新堂円子;すずら;冴島なな;宮越虹海;清埜きり;菊地姫奈;眞木花;月山鈴音;星名美津紀;入間ゆい;豊島心桜;藤嶌果歩;七瀬なな;溝端葵;西澤由夏;天羽希純;渡邊渚;山岡雅弥;石田千穂;佐藤綺星;小柳歩`],

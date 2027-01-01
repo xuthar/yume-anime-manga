@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T15:11:46.213469+01:00",
+  "updatedAt": "2027-01-01T22:00:00+01:00",
   "region": "IT",
   "seasons": [
     {
@@ -3293,6 +3293,39 @@
         }
       ],
       "checkedAt": "2026-11-03T23:21:11.944519+00:00"
+    },
+    {
+      "key": "summer-2027",
+      "label": "Summer",
+      "year": 2027,
+      "period": "Luglio – Settembre 2027",
+      "sourceUrl": "https://myanimelist.net/anime/season/2027/summer",
+      "entries": [
+        {
+          "id": "anime-63143",
+          "continuing": false
+        },
+        {
+          "id": "anime-62865",
+          "continuing": false
+        },
+        {
+          "id": "anime-63778",
+          "continuing": false
+        },
+        {
+          "id": "anime-65077",
+          "continuing": false
+        },
+        {
+          "id": "anime-64858",
+          "continuing": false
+        },
+        {
+          "id": "anime-59467",
+          "continuing": false
+        }
+      ]
     }
   ],
   "items": {
@@ -22851,27 +22884,37 @@
       "source": "Manga",
       "episodes": null,
       "duration": "0 min",
-      "releaseDate": "2027-04",
+      "releaseDate": "2027-04-03",
       "score": "0",
       "image": "https://cdn.myanimelist.net/images/anime/1653/157089.jpg",
       "adult": false,
       "synopsisIt": "Chihiro impugna la spada lasciata dal padre e cerca i responsabili della tragedia che ha distrutto la sua famiglia.",
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/news/latest/2026/6/26/kagurabachi-anime-april-2027-stream-crunchyroll",
+          "country": "IT",
+          "access": "Subscription"
+        }
+      ],
       "streamingSource": "",
       "checkedAt": "2026-10-26T19:28:55.173960+00:00",
-      "scheduleCheckedAt": "2026-12-05T15:11:46.213469+01:00",
-      "scheduleSource": "https://myanimelist.net/anime/season/2027/spring",
+      "scheduleCheckedAt": "2027-01-01",
+      "scheduleSource": "https://www.crunchyroll.com/news/latest/2026/12/19/kagurabachi-anime-april-3-2027-premiere-new-trailer-visual-cast",
       "releaseStatus": "Annunciato",
       "synopsisNote": "Breve sintesi editoriale della premessa o del progetto riportati da MAL.",
       "synopsisSource": "https://myanimelist.net/anime/64058/Kagurabachi",
       "detailsChecked": true,
       "officialSources": [
-        "https://anime.kagurabachi.jp/"
+        "https://anime.kagurabachi.jp/",
+        "https://www.crunchyroll.com/news/latest/2026/12/19/kagurabachi-anime-april-3-2027-premiere-new-trailer-visual-cast"
       ],
       "releaseWindow": "Aprile – Giugno 2027",
-      "scheduleNote": "Presente nel palinsesto MAL Spring 2027. Giorno di debutto, episodi e streaming italiano sono indicati solo se già verificati; la programmazione può cambiare.",
+      "scheduleNote": "Debutto televisivo giapponese annunciato; non equivale a data italiana. Crunchyroll annuncia streaming globale eccetto Giappone, Cina e Corea; data/lingua IT da confermare.",
       "seasonListingCheckedAt": "2026-12-05T15:11:46.213469+01:00",
-      "seasonListingSource": "https://myanimelist.net/anime/season/2027/spring"
+      "seasonListingSource": "https://myanimelist.net/anime/season/2027/spring",
+      "streamingOfficialSource": "https://www.crunchyroll.com/news/latest/2026/6/26/kagurabachi-anime-april-2027-stream-crunchyroll",
+      "streamingCheckedAt": "2027-01-01"
     },
     "anime-65070": {
       "id": "anime-65070",
@@ -22916,7 +22959,7 @@
       "malId": 62613,
       "title": "Youchien Wars",
       "japanese": "幼稚園WARS",
-      "english": "",
+      "english": "Kindergarten Wars",
       "italian": "",
       "url": "https://myanimelist.net/anime/62613/Youchien_Wars",
       "format": "TV",
@@ -22928,7 +22971,7 @@
       "source": "Manga",
       "episodes": null,
       "duration": "0 min",
-      "releaseDate": "2027-04",
+      "releaseDate": "2027-04-10",
       "score": "0",
       "image": "https://cdn.myanimelist.net/images/anime/1824/161375.jpg",
       "adult": false,
@@ -22936,17 +22979,18 @@
       "streaming": [],
       "streamingSource": "",
       "checkedAt": "2026-10-26T19:28:55.173960+00:00",
-      "scheduleCheckedAt": "2026-12-05T15:11:46.213469+01:00",
-      "scheduleSource": "https://myanimelist.net/anime/season/2027/spring",
+      "scheduleCheckedAt": "2027-01-01",
+      "scheduleSource": "https://www.crunchyroll.com/news/latest/2026/12/18/kindergarten-wars-anime-premiere-date",
       "releaseStatus": "Annunciato",
       "synopsisNote": "Breve sintesi editoriale della premessa o del progetto riportati da MAL.",
       "synopsisSource": "https://myanimelist.net/anime/62613/Youchien_Wars",
       "detailsChecked": true,
       "officialSources": [
-        "https://www.youchienwars.com/"
+        "https://www.youchienwars.com/",
+        "https://www.crunchyroll.com/news/latest/2026/12/18/kindergarten-wars-anime-premiere-date"
       ],
       "releaseWindow": "Aprile – Giugno 2027",
-      "scheduleNote": "Presente nel palinsesto MAL Spring 2027. Giorno di debutto, episodi e streaming italiano sono indicati solo se già verificati; la programmazione può cambiare.",
+      "scheduleNote": "Debutto televisivo giapponese annunciato; non equivale a data italiana.",
       "seasonListingCheckedAt": "2026-12-05T15:11:46.213469+01:00",
       "seasonListingSource": "https://myanimelist.net/anime/season/2027/spring"
     },
@@ -27929,8 +27973,250 @@
       "releaseStatus": "Annunciato",
       "releaseWindow": "Aprile – Giugno 2027",
       "scheduleNote": "Collocazione MAL soggetta a variazioni; streaming italiano solo se documentato separatamente."
+    },
+    "anime-63143": {
+      "id": "anime-63143",
+      "malId": 63143,
+      "title": "Chainsaw Man: Shikaku-hen",
+      "japanese": "チェンソーマン刺客篇",
+      "english": "Chainsaw Man: Assassins Arc",
+      "italian": "",
+      "url": "https://myanimelist.net/anime/63143/Chainsaw_Man__Shikaku-hen",
+      "format": "TV",
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Gore",
+        "Urban Fantasy",
+        "Shounen"
+      ],
+      "studio": "MAPPA",
+      "source": "Manga",
+      "episodes": null,
+      "duration": "",
+      "releaseDate": "",
+      "releaseWindow": "Luglio – Settembre 2027",
+      "releaseStatus": "Annunciato",
+      "score": "",
+      "image": "https://cdn.myanimelist.net/images/anime/1432/154522.jpg",
+      "adult": false,
+      "synopsisIt": "La saga degli assassini prosegue dopo il film Reze.",
+      "streaming": [],
+      "streamingSource": "",
+      "checkedAt": "2027-01-01",
+      "detailsChecked": true,
+      "synopsisSource": "https://www.crunchyroll.com/news/latest/2026/12/20/chainsaw-man-assassins-arc-tv-anime-summer-2027-premiere-teaser-trailer",
+      "scheduleSource": "https://www.crunchyroll.com/news/latest/2026/12/20/chainsaw-man-assassins-arc-tv-anime-summer-2027-premiere-teaser-trailer",
+      "scheduleCheckedAt": "2027-01-01",
+      "scheduleNote": "Annuncio verificato sul sito ufficiale/distributore; giorno esatto e disponibilità IT solo dove documentati.",
+      "officialSources": [
+        "https://www.crunchyroll.com/news/latest/2026/12/20/chainsaw-man-assassins-arc-tv-anime-summer-2027-premiere-teaser-trailer"
+      ],
+      "seasonListingCheckedAt": "2027-01-01",
+      "seasonListingSource": "https://www.crunchyroll.com/news/latest/2026/12/20/chainsaw-man-assassins-arc-tv-anime-summer-2027-premiere-teaser-trailer"
+    },
+    "anime-62865": {
+      "id": "anime-62865",
+      "malId": 62865,
+      "title": "Dark Gathering 2nd Season",
+      "japanese": "ダークギャザリング 第2期",
+      "english": "Dark Gathering Season 2",
+      "italian": "",
+      "url": "https://myanimelist.net/anime/62865/Dark_Gathering_2nd_Season",
+      "format": "TV",
+      "genres": [
+        "Horror",
+        "Supernatural",
+        "Gore",
+        "Shounen"
+      ],
+      "studio": "OLM",
+      "source": "Manga",
+      "episodes": null,
+      "duration": "",
+      "releaseDate": "2027-07",
+      "releaseWindow": "Luglio – Settembre 2027",
+      "releaseStatus": "Annunciato",
+      "score": "",
+      "image": "https://cdn.myanimelist.net/images/anime/1584/160350.jpg",
+      "adult": false,
+      "synopsisIt": "La seconda stagione entra nell'arco di Kyoto.",
+      "streaming": [],
+      "streamingSource": "",
+      "checkedAt": "2027-01-01",
+      "detailsChecked": true,
+      "synopsisSource": "https://www.crunchyroll.com/news/latest/2026/12/20/dark-gathering-season-2-kyoto-operation-bellflower-regicide-arc-anime-july-2027-premiere-teaser-trailer",
+      "scheduleSource": "https://www.crunchyroll.com/news/latest/2026/12/20/dark-gathering-season-2-kyoto-operation-bellflower-regicide-arc-anime-july-2027-premiere-teaser-trailer",
+      "scheduleCheckedAt": "2027-01-01",
+      "scheduleNote": "Annuncio verificato sul sito ufficiale/distributore; giorno esatto e disponibilità IT solo dove documentati.",
+      "officialSources": [
+        "https://www.crunchyroll.com/news/latest/2026/12/20/dark-gathering-season-2-kyoto-operation-bellflower-regicide-arc-anime-july-2027-premiere-teaser-trailer"
+      ],
+      "seasonListingCheckedAt": "2027-01-01",
+      "seasonListingSource": "https://www.crunchyroll.com/news/latest/2026/12/20/dark-gathering-season-2-kyoto-operation-bellflower-regicide-arc-anime-july-2027-premiere-teaser-trailer"
+    },
+    "anime-63778": {
+      "id": "anime-63778",
+      "malId": 63778,
+      "title": "Yuusha Party wo Oidasareta Kiyoubinbou 2nd Season",
+      "japanese": "勇者パーティを追い出された器用貧乏 2期",
+      "english": "Jack-of-All-Trades, Party of None Season 2",
+      "italian": "",
+      "url": "https://myanimelist.net/anime/63778/Yuusha_Party_wo_Oidasareta_Kiyoubinbou_2nd_Season",
+      "format": "TV",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "studio": "animation studio42",
+      "source": "Light novel",
+      "episodes": null,
+      "duration": "",
+      "releaseDate": "2027-07",
+      "releaseWindow": "Luglio – Settembre 2027",
+      "releaseStatus": "Annunciato",
+      "score": "",
+      "image": "https://cdn.myanimelist.net/images/anime/1817/156236.jpg",
+      "adult": false,
+      "synopsisIt": "Seconda stagione delle avventure di Orhun Dura.",
+      "streaming": [],
+      "streamingSource": "",
+      "checkedAt": "2027-01-01",
+      "detailsChecked": true,
+      "synopsisSource": "https://www.crunchyroll.com/news/latest/2026/12/31/jack-of-all-trades-party-of-none-season-2-anime-july-2027-premiere",
+      "scheduleSource": "https://www.crunchyroll.com/news/latest/2026/12/31/jack-of-all-trades-party-of-none-season-2-anime-july-2027-premiere",
+      "scheduleCheckedAt": "2027-01-01",
+      "scheduleNote": "Annuncio verificato sul sito ufficiale/distributore; giorno esatto e disponibilità IT solo dove documentati.",
+      "officialSources": [
+        "https://www.crunchyroll.com/news/latest/2026/12/31/jack-of-all-trades-party-of-none-season-2-anime-july-2027-premiere"
+      ],
+      "seasonListingCheckedAt": "2027-01-01",
+      "seasonListingSource": "https://www.crunchyroll.com/news/latest/2026/12/31/jack-of-all-trades-party-of-none-season-2-anime-july-2027-premiere"
+    },
+    "anime-65077": {
+      "id": "anime-65077",
+      "malId": 65077,
+      "title": "Mushoku Tensei III: Isekai Ittara Honki Dasu Part 2",
+      "japanese": "無職転生 III ～異世界行ったら本気だす～第2クール",
+      "english": "Mushoku Tensei: Jobless Reincarnation Season 3 Part 2",
+      "italian": "",
+      "url": "https://myanimelist.net/anime/65077/Mushoku_Tensei_III__Isekai_Ittara_Honki_Dasu_Part_2",
+      "format": "TV",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Isekai",
+        "Reincarnation",
+        "School"
+      ],
+      "studio": "Studio Bind",
+      "source": "Light novel",
+      "episodes": null,
+      "duration": "",
+      "releaseDate": "2027-07",
+      "releaseWindow": "Luglio – Settembre 2027",
+      "releaseStatus": "Annunciato",
+      "score": "",
+      "image": "https://cdn.myanimelist.net/images/anime/1216/160273.jpg",
+      "adult": false,
+      "synopsisIt": "Secondo cour della terza stagione, con Orsted al centro della nuova anteprima.",
+      "streaming": [],
+      "streamingSource": "",
+      "checkedAt": "2027-01-01",
+      "detailsChecked": true,
+      "synopsisSource": "https://mushokutensei.jp/news/20270101_01/",
+      "scheduleSource": "https://mushokutensei.jp/news/20270101_01/",
+      "scheduleCheckedAt": "2027-01-01",
+      "scheduleNote": "Annuncio verificato sul sito ufficiale/distributore; giorno esatto e disponibilità IT solo dove documentati.",
+      "officialSources": [
+        "https://mushokutensei.jp/news/20270101_01/"
+      ],
+      "seasonListingCheckedAt": "2027-01-01",
+      "seasonListingSource": "https://mushokutensei.jp/news/20270101_01/"
+    },
+    "anime-64858": {
+      "id": "anime-64858",
+      "malId": 64858,
+      "title": "One Piece Film: God Valley",
+      "japanese": "ONE PIECE FILM GOD VALLEY",
+      "english": "One Piece Film: God Valley",
+      "italian": "",
+      "url": "https://myanimelist.net/anime/64858/One_Piece_Film__God_Valley",
+      "format": "Film",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Shounen"
+      ],
+      "studio": "",
+      "source": "Manga",
+      "episodes": 1,
+      "duration": "",
+      "releaseDate": "2027-08-06",
+      "releaseWindow": "Luglio – Settembre 2027",
+      "releaseStatus": "Annunciato",
+      "score": "",
+      "image": "https://cdn.myanimelist.net/images/anime/1170/159705.jpg",
+      "adult": false,
+      "synopsisIt": "Film dedicato all'incidente di God Valley; data dei cinema giapponesi.",
+      "streaming": [],
+      "streamingSource": "",
+      "checkedAt": "2027-01-01",
+      "detailsChecked": true,
+      "synopsisSource": "https://www.toei-animation.com/one-piece-film-god-valley-released-date-2027/",
+      "scheduleSource": "https://www.toei-animation.com/one-piece-film-god-valley-released-date-2027/",
+      "scheduleCheckedAt": "2027-01-01",
+      "scheduleNote": "Annuncio verificato sul sito ufficiale/distributore; giorno esatto e disponibilità IT solo dove documentati.",
+      "officialSources": [
+        "https://www.toei-animation.com/one-piece-film-god-valley-released-date-2027/"
+      ],
+      "seasonListingCheckedAt": "2027-01-01",
+      "seasonListingSource": "https://www.toei-animation.com/one-piece-film-god-valley-released-date-2027/"
+    },
+    "anime-59467": {
+      "id": "anime-59467",
+      "malId": 59467,
+      "title": "Chiyu Mahou no Machigatta Tsukaikata 2nd Season",
+      "japanese": "治癒魔法の間違った使い方 第2期",
+      "english": "The Wrong Way to Use Healing Magic Season 2",
+      "italian": "",
+      "url": "https://myanimelist.net/anime/59467/Chiyu_Mahou_no_Machigatta_Tsukaikata_2nd_Season",
+      "format": "TV",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Isekai"
+      ],
+      "studio": "Shin-Ei Animation, Studio Add",
+      "source": "Light novel",
+      "episodes": null,
+      "duration": "",
+      "releaseDate": "2027-07",
+      "releaseWindow": "Luglio – Settembre 2027",
+      "releaseStatus": "Annunciato",
+      "score": "",
+      "image": "https://cdn.myanimelist.net/images/anime/1737/144634.jpg",
+      "adult": false,
+      "synopsisIt": "Seconda stagione del viaggio di Usato. Crunchyroll ha annunciato il ritorno; dettagli territoriali da verificare.",
+      "streaming": [],
+      "streamingSource": "",
+      "checkedAt": "2027-01-01",
+      "detailsChecked": true,
+      "synopsisSource": "https://www.crunchyroll.com/news/latest/2026/12/17/the-wrong-way-to-use-healing-magic-season-2-anime-july-2027-release-date-teaser-trailer-visual",
+      "scheduleSource": "https://www.crunchyroll.com/news/latest/2026/12/17/the-wrong-way-to-use-healing-magic-season-2-anime-july-2027-release-date-teaser-trailer-visual",
+      "scheduleCheckedAt": "2027-01-01",
+      "scheduleNote": "Annuncio verificato sul sito ufficiale/distributore; giorno esatto e disponibilità IT solo dove documentati.",
+      "officialSources": [
+        "https://www.crunchyroll.com/news/latest/2026/12/17/the-wrong-way-to-use-healing-magic-season-2-anime-july-2027-release-date-teaser-trailer-visual"
+      ],
+      "seasonListingCheckedAt": "2027-01-01",
+      "seasonListingSource": "https://www.crunchyroll.com/news/latest/2026/12/17/the-wrong-way-to-use-healing-magic-season-2-anime-july-2027-release-date-teaser-trailer-visual"
     }
   },
-  "refreshNote": "Verifiche stagionali: conferme ufficiali e distinzione tra debutto e streaming in Italia; aggiornamenti editoriali del 27 dicembre in Seasons. Verifica editoriale 31/12/2026: 14 titoli con palinsesto Crunchyroll Italia; date giapponesi conservate.",
-  "editorialCheckedAt": "2026-12-31"
+  "refreshNote": "Verifica editoriale delle fonti ufficiali e dati identificativi del catalogo Yume. Anteprima Summer 2027 parziale; le altre opere sono in annunci, non duplicare ID.",
+  "editorialCheckedAt": "2027-01-01"
 }
