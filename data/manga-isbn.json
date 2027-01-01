@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T13:54:47.757473+00:00",
+  "updatedAt": "2027-01-01T20:55:25.195317+00:00",
   "note": "ISBN del volume nell’edizione commerciale a catalogo. La ristampa della copia fisica non è certificata. Corrispondenze ambigue escluse; nessun acquisto o possesso dedotto.",
   "records": [
     {
@@ -19693,6 +19693,300 @@
       "workId": "manga-ac-20028",
       "language": "IT",
       "key": "la principessa senza palle le mie palle special edizione speciale|2|magic press"
+    },
+    {
+      "workId": "manga-ac-58739",
+      "edition": "Appuntamento con il serial killer",
+      "number": "3",
+      "publisher": "Dynit",
+      "language": "IT",
+      "key": "appuntamento con il serial killer|3|dynit",
+      "isbn": "9788833558479",
+      "isbnSource": "https://mangamaniafirenze.it/prodotto/appuntamento-con-il-serial-killer-n-3/",
+      "isbnCheckedAt": "2027-01-01T20:55:25.195317+00:00",
+      "isbnStatus": "Catalogo verificato; ristampa da accertare"
+    },
+    {
+      "workId": "manga-ac-14465",
+      "edition": "Kizumonogatari",
+      "number": "3",
+      "publisher": "Dokusho Edizioni",
+      "language": "IT",
+      "key": "kizumonogatari|3|dokusho edizioni",
+      "isbnStatus": "ISBN non verificabile",
+      "isbnCheckedAt": "2027-01-01T20:55:25.195317+00:00"
+    },
+    {
+      "workId": "manga-ac-28155",
+      "edition": "Blue Lock",
+      "number": "36",
+      "publisher": "Panini Comics",
+      "language": "IT",
+      "key": "blue lock|36|panini comics",
+      "isbn": "9791221963298",
+      "isbnSource": "https://mangamaniafirenze.it/prodotto/blue-lock-n-36/",
+      "isbnCheckedAt": "2027-01-01T20:55:25.195317+00:00",
+      "isbnStatus": "Catalogo verificato; ristampa da accertare"
+    },
+    {
+      "workId": "manga-ac-26055",
+      "edition": "Candy & Cigarettes",
+      "number": "1",
+      "publisher": "Goen",
+      "language": "IT",
+      "key": "candy cigarettes|1|goen",
+      "isbnStatus": "ISBN non verificabile",
+      "isbnCheckedAt": "2027-01-01T20:55:25.195317+00:00"
+    },
+    {
+      "workId": "manga-ac-21469",
+      "edition": "Classroom of the Elite",
+      "number": "9",
+      "publisher": "Dokusho Edizioni",
+      "language": "IT",
+      "key": "classroom of the elite|9|dokusho edizioni",
+      "isbnStatus": "ISBN non verificabile",
+      "isbnCheckedAt": "2027-01-01T20:55:25.195317+00:00"
+    },
+    {
+      "workId": "manga-ac-21469",
+      "edition": "Classroom of the Elite Limited Edition",
+      "number": "9",
+      "publisher": "Dokusho Edizioni",
+      "language": "IT",
+      "key": "classroom of the elite limited edition|9|dokusho edizioni",
+      "isbnStatus": "ISBN non verificabile",
+      "isbnCheckedAt": "2027-01-01T20:55:25.195317+00:00"
+    },
+    {
+      "workId": "manga-ac-27016",
+      "edition": "Demon Slave",
+      "number": "21",
+      "publisher": "Panini Comics",
+      "language": "IT",
+      "key": "demon slave|21|panini comics",
+      "isbnStatus": "ISBN non verificabile",
+      "isbnCheckedAt": "2027-01-01T20:55:25.195317+00:00"
+    },
+    {
+      "workId": "manga-ac-37167",
+      "edition": "Fool Night",
+      "number": "11",
+      "publisher": "Dynit",
+      "language": "IT",
+      "key": "fool night|11|dynit",
+      "isbn": "9788833559193",
+      "isbnSource": "https://mangamaniafirenze.it/prodotto/fool-night-n-11/",
+      "isbnCheckedAt": "2027-01-01T20:55:25.195317+00:00",
+      "isbnStatus": "Catalogo verificato; ristampa da accertare"
+    },
+    {
+      "workId": "manga-ac-24274",
+      "edition": "Gigant Omnibus",
+      "number": "2",
+      "publisher": "Panini Comics",
+      "language": "IT",
+      "key": "gigant omnibus|2|panini comics",
+      "isbnStatus": "ISBN non verificabile",
+      "isbnCheckedAt": "2027-01-01T20:55:25.195317+00:00"
+    },
+    {
+      "workId": "manga-ac-15753",
+      "edition": "Grand Blue",
+      "number": "4",
+      "publisher": "J-Pop",
+      "language": "IT",
+      "key": "grand blue|4|j pop",
+      "isbn": "9788834949085",
+      "isbnSource": "https://mangamaniafirenze.it/prodotto/grand-blue-n-4/",
+      "isbnCheckedAt": "2027-01-01T20:55:25.195317+00:00",
+      "isbnStatus": "Catalogo verificato; ristampa da accertare"
+    },
+    {
+      "workId": "manga-ac-15753",
+      "edition": "Grand Blue Variant Edition Cut Price",
+      "number": "1",
+      "publisher": "J-Pop",
+      "language": "IT",
+      "key": "grand blue variant edition cut price|1|j pop",
+      "isbnStatus": "ISBN non verificabile",
+      "isbnCheckedAt": "2027-01-01T20:55:25.195317+00:00"
+    },
+    {
+      "workId": "manga-ac-15753",
+      "edition": "Grand Blue Variant Edition Cut Price",
+      "number": "3",
+      "publisher": "J-Pop",
+      "language": "IT",
+      "key": "grand blue variant edition cut price|3|j pop",
+      "isbnStatus": "ISBN non verificabile",
+      "isbnCheckedAt": "2027-01-01T20:55:25.195317+00:00"
+    },
+    {
+      "workId": "manga-ac-23235",
+      "edition": "Il monologo della speziale",
+      "number": "10",
+      "publisher": "Dokusho Edizioni",
+      "language": "IT",
+      "key": "il monologo della speziale|10|dokusho edizioni",
+      "isbn": "9791281493711",
+      "isbnSource": "https://mangamaniafirenze.it/prodotto/il-monologo-della-speziale-n-10/",
+      "isbnCheckedAt": "2027-01-01T20:55:25.195317+00:00",
+      "isbnStatus": "Catalogo verificato; ristampa da accertare"
+    },
+    {
+      "workId": "manga-ac-23235",
+      "edition": "Il monologo della speziale - Limited Edition",
+      "number": "10",
+      "publisher": "Dokusho Edizioni",
+      "language": "IT",
+      "key": "il monologo della speziale limited edition|10|dokusho edizioni",
+      "isbnStatus": "ISBN non verificabile",
+      "isbnCheckedAt": "2027-01-01T20:55:25.195317+00:00"
+    },
+    {
+      "workId": "manga-ac-43705",
+      "edition": "L'epica ascesa del domatore fuorilegge e della sua donna gatto avventuriera di classe S",
+      "number": "8",
+      "publisher": "Magic Press",
+      "language": "IT",
+      "key": "l epica ascesa del domatore fuorilegge e della sua donna gatto avventuriera di classe s|8|magic press",
+      "isbnStatus": "ISBN non verificabile",
+      "isbnCheckedAt": "2027-01-01T20:55:25.195317+00:00"
+    },
+    {
+      "workId": "manga-ac-32244",
+      "edition": "Le 100 ragazze che ti amano tanto tanto tanto tanto tanto",
+      "number": "23",
+      "publisher": "J-Pop",
+      "language": "IT",
+      "key": "le 100 ragazze che ti amano tanto tanto tanto tanto tanto|23|j pop",
+      "isbn": "9788834944912",
+      "isbnSource": "https://mangamaniafirenze.it/prodotto/le-100-ragazze-che-ti-amano-tanto-tanto-tanto-tanto-tanto-n-23/",
+      "isbnCheckedAt": "2027-01-01T20:55:25.195317+00:00",
+      "isbnStatus": "Catalogo verificato; ristampa da accertare"
+    },
+    {
+      "workId": "manga-ac-19815",
+      "edition": "Mi sono reincarnato in uno slime - Limited Edition",
+      "number": "1",
+      "publisher": "Dokusho Edizioni",
+      "language": "IT",
+      "key": "mi sono reincarnato in uno slime limited edition|1|dokusho edizioni",
+      "isbnStatus": "ISBN non verificabile",
+      "isbnCheckedAt": "2027-01-01T20:55:25.195317+00:00"
+    },
+    {
+      "workId": "manga-ac-19815",
+      "edition": "Mi sono reincarnato in uno slime - Limited Edition",
+      "number": "6",
+      "publisher": "Dokusho Edizioni",
+      "language": "IT",
+      "key": "mi sono reincarnato in uno slime limited edition|6|dokusho edizioni",
+      "isbnStatus": "ISBN non verificabile",
+      "isbnCheckedAt": "2027-01-01T20:55:25.195317+00:00"
+    },
+    {
+      "workId": "manga-ac-19815",
+      "edition": "Mi sono reincarnato in uno slime - Limited Edition",
+      "number": "10",
+      "publisher": "Dokusho Edizioni",
+      "language": "IT",
+      "key": "mi sono reincarnato in uno slime limited edition|10|dokusho edizioni",
+      "isbnStatus": "ISBN non verificabile",
+      "isbnCheckedAt": "2027-01-01T20:55:25.195317+00:00"
+    },
+    {
+      "workId": "manga-ac-22536",
+      "edition": "Mushoku Tensei - Nel nuovo mondo darò il massimo",
+      "number": "5",
+      "publisher": "Dokusho Edizioni",
+      "language": "IT",
+      "key": "mushoku tensei nel nuovo mondo daro il massimo|5|dokusho edizioni",
+      "isbnStatus": "ISBN non verificabile",
+      "isbnCheckedAt": "2027-01-01T20:55:25.195317+00:00"
+    },
+    {
+      "workId": "manga-ac-14502",
+      "edition": "No Game No Life",
+      "number": "2",
+      "publisher": "Dokusho Edizioni",
+      "language": "IT",
+      "key": "no game no life|2|dokusho edizioni",
+      "isbnStatus": "ISBN non verificabile",
+      "isbnCheckedAt": "2027-01-01T20:55:25.195317+00:00"
+    },
+    {
+      "workId": "manga-ac-14502",
+      "edition": "No Game No Life",
+      "number": "3",
+      "publisher": "Dokusho Edizioni",
+      "language": "IT",
+      "key": "no game no life|3|dokusho edizioni",
+      "isbnStatus": "ISBN non verificabile",
+      "isbnCheckedAt": "2027-01-01T20:55:25.195317+00:00"
+    },
+    {
+      "workId": "manga-ac-24588",
+      "edition": "Redo of Healer",
+      "number": "18",
+      "publisher": "Magic Press",
+      "language": "IT",
+      "key": "redo of healer|18|magic press",
+      "isbn": "9791256723997",
+      "isbnSource": "https://mangamaniafirenze.it/prodotto/redo-of-healer-n-18/",
+      "isbnCheckedAt": "2027-01-01T20:55:25.195317+00:00",
+      "isbnStatus": "Catalogo verificato; ristampa da accertare"
+    },
+    {
+      "workId": "manga-ac-10070",
+      "edition": "Silent Möbius 00",
+      "number": "Unico",
+      "publisher": "Magic Press",
+      "language": "IT",
+      "key": "silent mobius 00|unico|magic press",
+      "isbnStatus": "ISBN non verificabile",
+      "isbnCheckedAt": "2027-01-01T20:55:25.195317+00:00"
+    },
+    {
+      "workId": "manga-ac-10070",
+      "edition": "Silent Möbius Complete Edition – Tales",
+      "number": "13",
+      "publisher": "Magic Press",
+      "language": "IT",
+      "key": "silent mobius complete edition tales|13|magic press",
+      "isbnStatus": "ISBN non verificabile",
+      "isbnCheckedAt": "2027-01-01T20:55:25.195317+00:00"
+    },
+    {
+      "workId": "manga-collection-secrets-silent-witch-it",
+      "edition": "Secrets of the Silent Witch",
+      "number": "1",
+      "publisher": "J-Pop",
+      "language": "IT",
+      "key": "secrets of the silent witch|1|j pop",
+      "isbnStatus": "Fonte non raggiungibile",
+      "isbnCheckedAt": "2027-01-01T20:55:25.195317+00:00"
+    },
+    {
+      "workId": "manga-collection-love-hina-new-edition-it",
+      "edition": "Love Hina New Edition",
+      "number": "1",
+      "publisher": "Panini Comics",
+      "language": "IT",
+      "key": "love hina new edition|1|panini comics",
+      "isbnStatus": "Fonte non raggiungibile",
+      "isbnCheckedAt": "2027-01-01T20:55:25.195317+00:00"
+    },
+    {
+      "workId": "manga-collection-love-hina-new-edition-it",
+      "edition": "Love Hina New Edition",
+      "number": "2",
+      "publisher": "Panini Comics",
+      "language": "IT",
+      "key": "love hina new edition|2|panini comics",
+      "isbnStatus": "Fonte non raggiungibile",
+      "isbnCheckedAt": "2027-01-01T20:55:25.195317+00:00"
     }
   ]
 }
