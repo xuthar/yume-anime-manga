@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-30T12:53:02.307802+01:00",
+  "updatedAt": "2027-01-01T13:49:25.500800+01:00",
   "timezone": "Europe/Rome",
   "source": "https://www.animeclick.it/calendario-anime",
   "coverageStart": "2026-10-20",
-  "coverageEnd": "2026-12-30",
+  "coverageEnd": "2027-01-31",
   "events": [
     {
       "date": "2026-10-20",
@@ -5914,6 +5914,296 @@
       "platform": "Crunchyroll [DUB ITA]",
       "sourceUrl": "https://www.animeclick.it/episodio/426486/desiderio-incrollabile",
       "itemId": "anime-59204"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "16:30",
+      "start": "2027-01-01T16:30:00+01:00",
+      "title": "Il monologo della Speziale",
+      "episode": "3x59",
+      "platform": "Crunchyroll [DUB ITA]",
+      "sourceUrl": "https://www.animeclick.it/episodio/430040/il-banchetto",
+      "itemId": null
+    },
+    {
+      "date": "2027-01-01",
+      "time": "18:00",
+      "start": "2027-01-01T18:00:00+01:00",
+      "title": "Firefly Wedding",
+      "episode": "10",
+      "platform": "Crunchyroll [DUB ITA]",
+      "sourceUrl": "https://www.animeclick.it/episodio/428256/convinzione",
+      "itemId": null
+    },
+    {
+      "date": "2027-01-02",
+      "time": "17:00",
+      "start": "2027-01-02T17:00:00+01:00",
+      "title": "Black Clover",
+      "episode": "2x181",
+      "platform": "Crunchyroll [DUB ITA]",
+      "sourceUrl": "https://www.animeclick.it/episodio/430077/un-compagno",
+      "itemId": "anime-61967"
+    },
+    {
+      "date": "2027-01-05",
+      "time": "15:30",
+      "start": "2027-01-05T15:30:00+01:00",
+      "title": "Suikoden: The Anime",
+      "episode": "14",
+      "platform": "Anime Generation",
+      "sourceUrl": "https://www.animeclick.it/episodio/432599",
+      "itemId": null
+    },
+    {
+      "date": "2027-01-06",
+      "time": "16:15",
+      "start": "2027-01-06T16:15:00+01:00",
+      "title": "Magic Knight Rayearth (2026)",
+      "episode": "11",
+      "platform": "Crunchyroll",
+      "sourceUrl": "https://www.animeclick.it/episodio/426487",
+      "itemId": "anime-59204"
+    },
+    {
+      "date": "2027-01-06",
+      "time": "17:00",
+      "start": "2027-01-06T17:00:00+01:00",
+      "title": "The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend",
+      "episode": "02",
+      "platform": "Crunchyroll",
+      "sourceUrl": "https://www.animeclick.it/episodio/433330",
+      "itemId": null
+    },
+    {
+      "date": "2027-01-06",
+      "time": "17:30",
+      "start": "2027-01-06T17:30:00+01:00",
+      "title": "Magic Knight Rayearth (2026)",
+      "episode": "11",
+      "platform": "Crunchyroll [DUB ITA]",
+      "sourceUrl": "https://www.animeclick.it/episodio/426487",
+      "itemId": "anime-59204"
+    },
+    {
+      "date": "2027-01-08",
+      "time": "10:00",
+      "start": "2027-01-08T10:00:00+01:00",
+      "title": "Spirit Circle",
+      "episode": "08",
+      "platform": "Crunchyroll",
+      "sourceUrl": "https://www.animeclick.it/episodio/433838",
+      "itemId": null
+    },
+    {
+      "date": "2027-01-08",
+      "time": "16:30",
+      "start": "2027-01-08T16:30:00+01:00",
+      "title": "Il monologo della Speziale",
+      "episode": "3x60",
+      "platform": "Crunchyroll [DUB ITA]",
+      "sourceUrl": "https://www.animeclick.it/episodio/430041/il-principe-e-la-nobile-erede-dei-luo",
+      "itemId": null
+    },
+    {
+      "date": "2027-01-08",
+      "time": "18:00",
+      "start": "2027-01-08T18:00:00+01:00",
+      "title": "Firefly Wedding",
+      "episode": "11",
+      "platform": "Crunchyroll [DUB ITA]",
+      "sourceUrl": "https://www.animeclick.it/episodio/428257/a-shinpei.",
+      "itemId": null
+    },
+    {
+      "date": "2027-01-09",
+      "time": "17:00",
+      "start": "2027-01-09T17:00:00+01:00",
+      "title": "Black Clover",
+      "episode": "2x182",
+      "platform": "Crunchyroll [DUB ITA]",
+      "sourceUrl": "https://www.animeclick.it/episodio/430078/il-re-dei-demoni-e-il-ragazzo-senza-potere-magico",
+      "itemId": "anime-61967"
+    },
+    {
+      "date": "2027-01-10",
+      "time": "02:30",
+      "start": "2027-01-10T02:30:00+01:00",
+      "title": "Star Detective Precure!",
+      "episode": "48",
+      "platform": "Crunchyroll",
+      "sourceUrl": "https://www.animeclick.it/episodio/430565",
+      "itemId": null
+    },
+    {
+      "date": "2027-01-10",
+      "time": "18:00",
+      "start": "2027-01-10T18:00:00+01:00",
+      "title": "Dragon Ball Super: Beerus",
+      "episode": "13",
+      "platform": "Crunchyroll, Anime Generation",
+      "sourceUrl": "https://www.animeclick.it/episodio/434341",
+      "itemId": "anime-63367"
+    },
+    {
+      "date": "2027-01-12",
+      "time": "15:30",
+      "start": "2027-01-12T15:30:00+01:00",
+      "title": "Suikoden: The Anime",
+      "episode": "15",
+      "platform": "Anime Generation",
+      "sourceUrl": "https://www.animeclick.it/episodio/432600",
+      "itemId": null
+    },
+    {
+      "date": "2027-01-13",
+      "time": "16:15",
+      "start": "2027-01-13T16:15:00+01:00",
+      "title": "Magic Knight Rayearth (2026)",
+      "episode": "12",
+      "platform": "Crunchyroll",
+      "sourceUrl": "https://www.animeclick.it/episodio/426488",
+      "itemId": "anime-59204"
+    },
+    {
+      "date": "2027-01-13",
+      "time": "17:00",
+      "start": "2027-01-13T17:00:00+01:00",
+      "title": "The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend",
+      "episode": "03",
+      "platform": "Crunchyroll",
+      "sourceUrl": "https://www.animeclick.it/episodio/433331",
+      "itemId": null
+    },
+    {
+      "date": "2027-01-13",
+      "time": "17:30",
+      "start": "2027-01-13T17:30:00+01:00",
+      "title": "Magic Knight Rayearth (2026)",
+      "episode": "12",
+      "platform": "Crunchyroll [DUB ITA]",
+      "sourceUrl": "https://www.animeclick.it/episodio/426488",
+      "itemId": "anime-59204"
+    },
+    {
+      "date": "2027-01-15",
+      "time": "10:00",
+      "start": "2027-01-15T10:00:00+01:00",
+      "title": "Spirit Circle",
+      "episode": "09",
+      "platform": "Crunchyroll",
+      "sourceUrl": "https://www.animeclick.it/episodio/433839",
+      "itemId": null
+    },
+    {
+      "date": "2027-01-15",
+      "time": "18:00",
+      "start": "2027-01-15T18:00:00+01:00",
+      "title": "Firefly Wedding",
+      "episode": "12",
+      "platform": "Crunchyroll [DUB ITA]",
+      "sourceUrl": "https://www.animeclick.it/episodio/428258/voglio-renderlo-felice",
+      "itemId": null
+    },
+    {
+      "date": "2027-01-16",
+      "time": "17:00",
+      "start": "2027-01-16T17:00:00+01:00",
+      "title": "Black Clover",
+      "episode": "2x183",
+      "platform": "Crunchyroll [DUB ITA]",
+      "sourceUrl": "https://www.animeclick.it/episodio/434257/lultima-dichiarazione",
+      "itemId": "anime-61967"
+    },
+    {
+      "date": "2027-01-17",
+      "time": "18:00",
+      "start": "2027-01-17T18:00:00+01:00",
+      "title": "Dragon Ball Super: Beerus",
+      "episode": "14",
+      "platform": "Crunchyroll, Anime Generation",
+      "sourceUrl": "https://www.animeclick.it/episodio/434342",
+      "itemId": "anime-63367"
+    },
+    {
+      "date": "2027-01-19",
+      "time": "15:30",
+      "start": "2027-01-19T15:30:00+01:00",
+      "title": "Suikoden: The Anime",
+      "episode": "16",
+      "platform": "Anime Generation",
+      "sourceUrl": "https://www.animeclick.it/episodio/432601",
+      "itemId": null
+    },
+    {
+      "date": "2027-01-20",
+      "time": "17:00",
+      "start": "2027-01-20T17:00:00+01:00",
+      "title": "The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend",
+      "episode": "04",
+      "platform": "Crunchyroll",
+      "sourceUrl": "https://www.animeclick.it/episodio/433332",
+      "itemId": null
+    },
+    {
+      "date": "2027-01-22",
+      "time": "10:00",
+      "start": "2027-01-22T10:00:00+01:00",
+      "title": "Spirit Circle",
+      "episode": "10",
+      "platform": "Crunchyroll",
+      "sourceUrl": "https://www.animeclick.it/episodio/433840",
+      "itemId": null
+    },
+    {
+      "date": "2027-01-24",
+      "time": "18:00",
+      "start": "2027-01-24T18:00:00+01:00",
+      "title": "Dragon Ball Super: Beerus",
+      "episode": "15",
+      "platform": "Crunchyroll, Anime Generation",
+      "sourceUrl": "https://www.animeclick.it/episodio/434343",
+      "itemId": "anime-63367"
+    },
+    {
+      "date": "2027-01-26",
+      "time": "15:30",
+      "start": "2027-01-26T15:30:00+01:00",
+      "title": "Suikoden: The Anime",
+      "episode": "17",
+      "platform": "Anime Generation",
+      "sourceUrl": "https://www.animeclick.it/episodio/432602",
+      "itemId": null
+    },
+    {
+      "date": "2027-01-27",
+      "time": "17:00",
+      "start": "2027-01-27T17:00:00+01:00",
+      "title": "The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend",
+      "episode": "05",
+      "platform": "Crunchyroll",
+      "sourceUrl": "https://www.animeclick.it/episodio/433333",
+      "itemId": null
+    },
+    {
+      "date": "2027-01-29",
+      "time": "10:00",
+      "start": "2027-01-29T10:00:00+01:00",
+      "title": "Spirit Circle",
+      "episode": "11",
+      "platform": "Crunchyroll",
+      "sourceUrl": "https://www.animeclick.it/episodio/433841",
+      "itemId": null
+    },
+    {
+      "date": "2027-01-31",
+      "time": "18:00",
+      "start": "2027-01-31T18:00:00+01:00",
+      "title": "Dragon Ball Super: Beerus",
+      "episode": "16",
+      "platform": "Crunchyroll, Anime Generation",
+      "sourceUrl": "https://www.animeclick.it/episodio/434344",
+      "itemId": "anime-63367"
     }
   ]
 }
