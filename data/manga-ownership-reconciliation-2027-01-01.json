@@ -172,5 +172,39 @@
       "number": "2",
       "publisher": "Panini Comics"
     }
-  ]
+  ],
+  "correctedNotOwned": [
+    {
+      "id": "manga-ac-10485",
+      "edition": "Golden Boy",
+      "number": 2,
+      "reason": "Elenco Da Acquistare verificato il 01/01/2027; il precedente record di possesso era derivato dall'allineamento generale del 24/10/2026."
+    },
+    {
+      "id": "manga-ac-10485",
+      "edition": "Golden Boy",
+      "number": 3,
+      "reason": "Elenco Da Acquistare verificato il 01/01/2027; il precedente record di possesso era derivato dall'allineamento generale del 24/10/2026."
+    },
+    {
+      "id": "manga-ac-11746",
+      "edition": "Golden Boy II",
+      "number": 2,
+      "reason": "Elenco Da Acquistare verificato il 01/01/2027; il precedente record di possesso era derivato dall'allineamento generale del 24/10/2026."
+    },
+    {
+      "id": "manga-ac-54418",
+      "edition": "Greaseberries",
+      "number": 4,
+      "reason": "Elenco Da Acquistare verificato il 01/01/2027; il precedente record di possesso era derivato dall'allineamento generale del 24/10/2026."
+    },
+    {
+      "id": "manga-ac-63580",
+      "edition": "Lovely · Black Magic",
+      "number": "Unico",
+      "reason": "AnimeClick scheda 63580 conferma che il numero 1 è il volume unico dell'opera; wishlist 01/01/2027 lo classifica da acquistare, e non compare nei PDF.",
+      "source": "https://www.animeclick.it/manga/63580/lovely"
+    }
+  ],
+  "wishlistCount": 18
 }
