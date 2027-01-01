@@ -120,7 +120,29 @@ def parse_star_novel(doc):
  if not result:raise ValueError('Nessuna uscita Novel Star Comics riconosciuta')
  return result
 
+def fetch_yen_annual():
+ # Publisher exposes month/year controls. Query every remaining month independently.
+ # Validate the selected month using returned dates, never assign a day to an undated title.
+ today=datetime.now(ZoneInfo('Europe/Rome')).date()
+ results=[]
+ for year in range(today.year, today.year+1):
+  for month in range(today.month if year==today.year else 1,13):
+   url=f'https://yenpress.com/calendar?month={month}&year={year}'
+   try:
+    req=urllib.request.Request(url,headers={'User-Agent':'Mozilla/5.0 (Yume publisher calendar)'})
+    with urllib.request.urlopen(req,timeout=20) as r:doc=html.fromstring(r.read())
+    observed=parse_yen(doc)
+    expected=f'{year:04}-{month:02}'
+    if not observed or any(e['date'][:7]!=expected for e in observed):
+     raise ValueError('Selected month not confirmed')
+    results.extend(observed)
+   except Exception as exc:
+    print('Yen Press',year,month,'unavailable:',exc,flush=True)
+ if not results:raise ValueError('No verified month of Yen Press annual calendar')
+ return results
+
 def fetch(key):
+ if key=='yen-press':return fetch_yen_annual()
  label,url,lang=SOURCES[key]
  req=urllib.request.Request(url,headers={'User-Agent':'Mozilla/5.0 (Yume weekly book releases)'})
  with urllib.request.urlopen(req,timeout=45) as r:doc=html.fromstring(r.read())
@@ -142,7 +164,11 @@ def main():
     # All current/future listings for this source are replaced, including cancellations.
     for e in events:e['sourceId']=key
     observed.extend(events)
-    events=[x for x in prior if x['date']<today.isoformat()]+events
+    if key=='yen-press':
+     # A missing month may be unpublished or unreachable; retain previously observed rows.
+     observed_months={x['date'][:7] for x in events}
+     events=[x for x in prior if x['date']<today.isoformat() or x['date'][:7] not in observed_months]+events
+    else:events=[x for x in prior if x['date']<today.isoformat()]+events
     sources.append({'id':key,'name':label,'url':url,'language':lang,'checkedAt':now.isoformat(),'status':'ok'})
    except Exception as exc:
     print(key,'FAILED:',exc);events=prior

@@ -16,7 +16,7 @@ flight='7:'+json.dumps(['$',{'events':events}]);page=html.fromstring('<html><scr
 # Yen Press extras released as individual episodes are not complete volumes.
 yen=html.fromstring('<html><select id="year"><option selected value="2026">2026</option></select><a href="/titles/one"><div class="released-box"><span class="white-label">Manga</span><h3>A Manga Vol. 2</h3><p class="label-date">27<span class="month">Oct</span></p></div></a><a href="/titles/extra"><div class="released-box"><span class="white-label">Manga</span><h3>A Manga Extra Episode 1</h3><p class="label-date">27<span class="month">Oct</span></p></div></a></html>')
 assert len(m.parse_yen(yen))==1
-d=json.loads(Path('data/book-calendar.json').read_text());assert len(d['sources'])==5
+d=json.loads(Path('data/book-calendar.json').read_text());assert len(d['sources'])>=6
 assert any(x['language']=='IT' for x in d['releases']);assert any(x['publisher']=='J-Novel Club' and x['kind']=='novel' for x in d['releases'])
 keys=[]
 for x in d['releases']:
