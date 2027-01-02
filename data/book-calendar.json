@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T21:55:10.298932+01:00",
+  "updatedAt": "2027-01-02T13:35:54.013298+01:00",
   "timezone": "Europe/Rome",
   "sources": [
     {
@@ -7,7 +7,7 @@
       "name": "Star Comics · novel IT",
       "url": "https://www.starcomics.com/testate-fumetti/novel",
       "language": "IT",
-      "checkedAt": "2027-01-01T21:55:10.298932+01:00",
+      "checkedAt": "2027-01-02T13:35:54.013298+01:00",
       "status": "ok"
     },
     {
@@ -15,7 +15,7 @@
       "name": "AnimeClick · manga IT",
       "url": "https://www.animeclick.it/calendario-manga",
       "language": "IT",
-      "checkedAt": "2027-01-01T21:55:10.298932+01:00",
+      "checkedAt": "2027-01-02T13:35:54.013298+01:00",
       "status": "ok"
     },
     {
@@ -23,7 +23,7 @@
       "name": "AnimeClick · novel IT",
       "url": "https://www.animeclick.it/calendario-novel",
       "language": "IT",
-      "checkedAt": "2027-01-01T21:55:10.298932+01:00",
+      "checkedAt": "2027-01-02T13:35:54.013298+01:00",
       "status": "ok"
     },
     {
@@ -39,7 +39,7 @@
       "name": "Yen Press · EN",
       "url": "https://yenpress.com/calendar",
       "language": "EN",
-      "checkedAt": "2027-01-01T21:55:10.298932+01:00",
+      "checkedAt": "2027-01-02T13:35:54.013298+01:00",
       "status": "ok"
     },
     {
@@ -47,7 +47,7 @@
       "name": "J-Novel Club · ebook EN",
       "url": "https://j-novel.club/calendar",
       "language": "EN",
-      "checkedAt": "2027-01-01T21:55:10.298932+01:00",
+      "checkedAt": "2027-01-02T13:35:54.013298+01:00",
       "status": "ok"
     }
   ],
@@ -15201,6 +15201,50 @@
       "edition": "Edizione italiana",
       "url": "https://www.animeclick.it/edizione/3113106/what-about-tomorrow-ashita-wa-docchida",
       "sourceId": "animeclick-manga"
+    },
+    {
+      "date": "2027-01-27",
+      "title": "Déjà Vute: Betrayal Begets New Beginnings: Volume 2",
+      "series": "Déjà Vute: Betrayal Begets New Beginnings",
+      "publisher": "J-Novel Club",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Ebook completo · non prepubblicazione",
+      "url": "https://j-novel.club/series/d-j-vute-betrayal-begets-new-beginnings#volume-2",
+      "sourceId": "j-novel-club"
+    },
+    {
+      "date": "2027-01-27",
+      "title": "Genius in the Library: This Bookish Rookie Will Save the Day! Volume 2",
+      "series": "Genius in the Library: This Bookish Rookie Will Save the Day!",
+      "publisher": "J-Novel Club",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Ebook completo · non prepubblicazione",
+      "url": "https://j-novel.club/series/genius-in-the-library-this-bookish-rookie-will-save-the-day#volume-2",
+      "sourceId": "j-novel-club"
+    },
+    {
+      "date": "2027-01-27",
+      "title": "The Reincarnated Mastermind: Sundering Fate with Magic Swords Volume 3",
+      "series": "The Reincarnated Mastermind: Sundering Fate with Magic Swords",
+      "publisher": "J-Novel Club",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Ebook completo · non prepubblicazione",
+      "url": "https://j-novel.club/series/the-reincarnated-mastermind-sundering-fate-with-magic-swords#volume-3",
+      "sourceId": "j-novel-club"
+    },
+    {
+      "date": "2027-01-27",
+      "title": "Worthless at Home, Whiz to the World: Volume 8",
+      "series": "Worthless at Home, Whiz to the World",
+      "publisher": "J-Novel Club",
+      "language": "EN",
+      "kind": "novel",
+      "edition": "Ebook completo · non prepubblicazione",
+      "url": "https://j-novel.club/series/worthless-at-home-whiz-to-the-world#volume-8",
+      "sourceId": "j-novel-club"
     },
     {
       "date": "2027-01-27",
